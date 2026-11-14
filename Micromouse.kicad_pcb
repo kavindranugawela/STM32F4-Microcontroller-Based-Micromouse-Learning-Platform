@@ -30124,7 +30124,7 @@
 		(uuid "ccab5317-99fb-4cc8-999b-5af79119e923")
 	)
 	(via
-		(at 152.9 94.2)
+		(at 152.5 91.8)
 		(size 0.7)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -36976,35 +36976,6 @@
 		(uuid "3b0a2ec3-46ec-4374-a32f-6e5c497b0edf")
 	)
 	(zone
-		(net "Net-(U4-CS)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30001)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 143.15 66.725) (xy 142.95 66.725) (xy 142.881661 66.954015) (xy 143.05 67.651) (xy 143.218339 66.954015)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 143.15 66.725) (xy 142.95 66.725) (xy 142.881661 66.954015) (xy 143.05 67.651) (xy 143.218339 66.954015)
-			)
-		)
-	)
-	(zone
 		(net "/SDA_I2CBUS2")
 		(layer "F.Cu")
 		(hatch none 0.1)
@@ -37036,10 +37007,10 @@
 		)
 	)
 	(zone
-		(net "/SCL_I2CBUS2")
+		(net "Net-(U4-CS)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30003)
+		(priority 30001)
 		(attr
 			(teardrop
 				(type padvia)
@@ -37054,13 +37025,13 @@
 		)
 		(polygon
 			(pts
-				(xy 142.65 66.725) (xy 142.45 66.725) (xy 142.381661 66.954015) (xy 142.55 67.651) (xy 142.718339 66.954015)
+				(xy 143.15 66.725) (xy 142.95 66.725) (xy 142.881661 66.954015) (xy 143.05 67.651) (xy 143.218339 66.954015)
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 142.65 66.725) (xy 142.45 66.725) (xy 142.381661 66.954015) (xy 142.55 67.651) (xy 142.718339 66.954015)
+				(xy 143.15 66.725) (xy 142.95 66.725) (xy 142.881661 66.954015) (xy 143.05 67.651) (xy 143.218339 66.954015)
 			)
 		)
 	)
@@ -37093,6 +37064,35 @@
 			(pts
 				(xy 148.33 67.81) (xy 148.33 74.81) (xy 139.83 74.81) (xy 136.83 71.81) (xy 136.83 69.31) (xy 136.83 67.81)
 				(xy 140.33 67.81) (xy 141.83 66.31) (xy 146.83 66.31)
+			)
+		)
+	)
+	(zone
+		(net "/SCL_I2CBUS2")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30003)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 142.65 66.725) (xy 142.45 66.725) (xy 142.381661 66.954015) (xy 142.55 67.651) (xy 142.718339 66.954015)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 142.65 66.725) (xy 142.45 66.725) (xy 142.381661 66.954015) (xy 142.55 67.651) (xy 142.718339 66.954015)
 			)
 		)
 	)

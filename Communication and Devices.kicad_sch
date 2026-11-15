@@ -3421,7 +3421,7 @@
 			(uuid "5f3a4393-fe9e-4836-948f-0aad2614f42e")
 		)
 		(instances
-			(project "Micromouse V2"
+			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
 					(reference "Q9")
 					(unit 1)
@@ -3520,7 +3520,7 @@
 			(uuid "df7196a6-e32b-4356-92bd-6ffbf1a65deb")
 		)
 		(instances
-			(project "Micromouse V2"
+			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
 					(reference "R29")
 					(unit 1)
@@ -3641,7 +3641,7 @@
 			(uuid "2ce5f21b-2019-4746-86a9-2ec1268c6a29")
 		)
 		(instances
-			(project "Micromouse V2"
+			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
 					(reference "C18")
 					(unit 1)
@@ -3799,7 +3799,7 @@
 			(uuid "799ae110-c5bb-49de-857b-eabd8bdf0258")
 		)
 		(instances
-			(project "Micromouse V2"
+			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
 					(reference "U4")
 					(unit 1)
@@ -3920,7 +3920,7 @@
 			(uuid "f4e6f4eb-8b8e-4c0c-9501-02c5e83b7d3c")
 		)
 		(instances
-			(project "Micromouse V2"
+			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
 					(reference "C17")
 					(unit 1)
@@ -4054,7 +4054,7 @@
 			(uuid "845cd5a5-177c-42fe-bf32-04086e570637")
 		)
 		(instances
-			(project "Micromouse V2"
+			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
 					(reference "J4")
 					(unit 1)
@@ -4172,7 +4172,7 @@
 			(uuid "b9e04735-36ad-4feb-9f5b-03d504f33647")
 		)
 		(instances
-			(project "Micromouse V2"
+			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
 					(reference "R20")
 					(unit 1)
@@ -4297,7 +4297,7 @@
 			(uuid "0aef1a4a-5a0e-493c-b5dd-9ebb9f9940bb")
 		)
 		(instances
-			(project "Micromouse V2"
+			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
 					(reference "J5")
 					(unit 1)
@@ -4402,7 +4402,7 @@
 			(uuid "bf2dfc3e-e0db-4a18-a67c-f8c0ef21c830")
 		)
 		(instances
-			(project "Micromouse V2"
+			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
 					(reference "J1")
 					(unit 1)
@@ -4520,7 +4520,7 @@
 			(uuid "f3c98585-3a07-4e72-9b33-76d8af9b19e6")
 		)
 		(instances
-			(project "Micromouse V2"
+			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
 					(reference "R27")
 					(unit 1)
@@ -4619,7 +4619,7 @@
 			(uuid "94a26406-8376-4e49-8cb1-9ce99023ad48")
 		)
 		(instances
-			(project "Micromouse V2"
+			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
 					(reference "R28")
 					(unit 1)
@@ -4740,7 +4740,7 @@
 			(uuid "73061740-a91c-4b70-9fa5-c1a2fa8ebed9")
 		)
 		(instances
-			(project "Micromouse V2"
+			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
 					(reference "C19")
 					(unit 1)
@@ -4858,7 +4858,7 @@
 			(uuid "8c5d1591-2e5b-4be6-8efb-b83143b50c5e")
 		)
 		(instances
-			(project "Micromouse V2"
+			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
 					(reference "R19")
 					(unit 1)
@@ -4955,7 +4955,7 @@
 			(uuid "357808b8-4a2b-421b-a93f-922b7a3d388e")
 		)
 		(instances
-			(project "Micromouse V2"
+			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
 					(reference "D8")
 					(unit 1)
@@ -4974,5 +4974,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )

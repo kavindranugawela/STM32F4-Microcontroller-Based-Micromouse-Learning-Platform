@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+
+  (lib (name "Custom Switching Converters") (type "KiCad") (uri "C:/Users/kavin/Documents/Work/SLIIT/Work/2026 Feb/MDP 2 2026/CAD/PCB Projects/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/Library/Custom Switching Converters.kicad_sym") (options "") (descr ""))
+)

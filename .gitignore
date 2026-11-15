@@ -48,3 +48,5 @@ fp-info-cache
 /Trash/
 /bom/
 /*-backups/
+/.pcb-work/
+/.vscode/

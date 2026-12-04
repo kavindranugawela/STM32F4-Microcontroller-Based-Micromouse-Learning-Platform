@@ -44,9 +44,14 @@ fp-info-cache
 
 
 # other folders
+/Datasheets/
+/Library/
 /Exports/
 /Trash/
 /bom/
 /*-backups/
 /.pcb-work/
 /.vscode/
+
+# Local PDF exports; the published guide is kept under docs/.
+/STM32CubeIDE Setup Guide*.pdf

@@ -8,7 +8,6 @@
 		(title "MOTOR DRIVERS (DRV8871)")
 		(date "2026-02-17")
 		(rev "V1.0")
-		(company "SLIIT")
 		(comment 1 "DRAWN BY : KAVINDRA NUGAWELA")
 	)
 	(lib_symbols

@@ -7,12 +7,12 @@ A compact hardware platform for learning micromouse sensing, motor control, and 
 | Hardware version | Design | Status |
 |---|---|---|
 | [V1.0](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/tree/v1.0) | Original PCB, with components on both faces | Archived version |
-| [V1.1](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/tree/v1.1) | Single-sided component placement | Approved; current `main` |
+| [V1.1](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/tree/v1.1) | Single-sided SMT components | Approved; current `main` |
 | V1.2 | BMS addition | In development locally; not released |
 
 ## PCB
 
-KiCad renders of the current board, with the controller and peripheral connections above the 2S LiPo battery compartment. Component models are shown where available.
+KiCad renders of the current board, with the controller and peripheral connections above the 2S LiPo battery compartment. SMT components are placed on one face; through-hole components may occupy either face. Component models are shown where available.
 
 | Front | Back |
 |---|---|

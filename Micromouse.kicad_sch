@@ -8,7 +8,6 @@
 		(title "MAIN SHEET (STM32F411CEU MCU DEVBOARD BASED)")
 		(date "2026-02-17")
 		(rev "V1.0")
-		(company "SLIIT")
 		(comment 1 "DRAWN BY : KAVINDRA NUGAWELA")
 	)
 	(lib_symbols
@@ -3143,6 +3142,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 116.84) (xy 97.79 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01ef30e3-ab18-497c-86e1-8cf512a08d92")
+	)
+	(wire
+		(pts
 			(xy 73.66 36.83) (xy 73.66 43.18)
 		)
 		(stroke
@@ -3536,16 +3545,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 99.06) (xy 149.86 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2abd9172-0352-46bf-84d4-257ed694f511")
-	)
-	(wire
-		(pts
 			(xy 80.01 68.58) (xy 80.01 66.04)
 		)
 		(stroke
@@ -3779,16 +3778,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 119.38) (xy 97.79 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ba79c92-e501-45b9-a85a-9b1a6fd8ae7c")
-	)
-	(wire
-		(pts
 			(xy 45.72 33.02) (xy 39.37 33.02)
 		)
 		(stroke
@@ -3847,6 +3836,16 @@
 			(type default)
 		)
 		(uuid "52ae73ec-49de-4211-9f8d-cfcce63e4d29")
+	)
+	(wire
+		(pts
+			(xy 81.28 129.54) (xy 97.79 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53db888e-dc0c-45ae-9d54-5d6f0b4a6aff")
 	)
 	(wire
 		(pts
@@ -4092,6 +4091,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 127) (xy 97.79 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d5e4dd5-b149-428a-91ed-ee441a2c58c1")
+	)
+	(wire
+		(pts
 			(xy 73.66 53.34) (xy 73.66 50.8)
 		)
 		(stroke
@@ -4109,6 +4118,16 @@
 			(type default)
 		)
 		(uuid "80cb5b02-df22-4e25-9f18-0cc3846c5d65")
+	)
+	(wire
+		(pts
+			(xy 149.86 99.06) (xy 160.02 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "823205af-dffb-412f-a99b-c7b8db12578f")
 	)
 	(polyline
 		(pts
@@ -4396,13 +4415,13 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 127) (xy 97.79 127)
+			(xy 81.28 119.38) (xy 97.79 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b2785113-ab62-473c-82a8-acbe4e7df60f")
+		(uuid "b319b418-0db8-48a4-b354-cc43cb4fa2d5")
 	)
 	(wire
 		(pts
@@ -4839,16 +4858,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 129.54) (xy 97.79 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e60c32db-0915-4c6b-9927-a3a0075341e2")
-	)
-	(wire
-		(pts
 			(xy 91.44 109.22) (xy 81.28 109.22)
 		)
 		(stroke
@@ -4906,16 +4915,6 @@
 			(type default)
 		)
 		(uuid "f6042f4d-e48d-469a-996f-a93c9dfd8880")
-	)
-	(wire
-		(pts
-			(xy 81.28 116.84) (xy 97.79 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7b26e60-d7dc-4b22-a9e2-17ae2fe5e6e0")
 	)
 	(wire
 		(pts
@@ -5058,7 +5057,7 @@
 		(uuid "35df7a53-431c-449c-90c6-6f55f244ce1c")
 	)
 	(label "M2_IN1"
-		(at 97.79 129.54 180)
+		(at 97.79 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5138,7 +5137,7 @@
 		(uuid "68c52865-f90f-4467-8ea8-2e02a40ee815")
 	)
 	(label "M1_IN1"
-		(at 97.79 116.84 180)
+		(at 97.79 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5158,7 +5157,7 @@
 		(uuid "74eebbdb-5708-45e4-9cee-a8ee8571806f")
 	)
 	(label "M2_IN2"
-		(at 97.79 127 180)
+		(at 97.79 129.54 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5458,7 +5457,7 @@
 		(uuid "e559a4ee-c886-4691-a2cb-8b733f5c57b4")
 	)
 	(label "M1_IN2"
-		(at 97.79 119.38 180)
+		(at 97.79 116.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)

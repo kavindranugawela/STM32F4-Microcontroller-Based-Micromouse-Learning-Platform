@@ -1,12 +1,18 @@
 # STM32F4 Micromouse Learning Platform
 
-A compact hardware platform for learning micromouse sensing, motor control, and embedded-system integration. The PCB brings together an STM32F411 Black Pill development board, four infrared sensor pairs, two motor drivers, an inertial sensor, and display and communication connectors.
+A compact hardware platform for learning micromouse sensing, motor control, and embedded-system integration. The **70 × 100 mm PCB** brings together an STM32F411 Black Pill development board, four infrared sensor pairs, two motor drivers, an inertial sensor, and display and communication connectors.
 
-**By Kavindra Nugawela** · Hardware branch: `main`
+**By Kavindra Nugawela** · Approved hardware: **V1.1** · Current hardware branch: `main`
+
+| Hardware version | Design | Status |
+|---|---|---|
+| [V1.0](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/tree/v1.0) | Original PCB, with components on both faces | Archived version |
+| [V1.1](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/tree/v1.1) | Single-sided component placement | Approved; current `main` |
+| V1.2 | BMS addition | In development locally; not released |
 
 ## PCB
 
-KiCad renders generated from the PCB on `main`, with the controller and peripheral connections above the 2S LiPo battery compartment. Components are fitted on both faces. Component models are shown where available; plug-in modules are not represented as complete assemblies.
+KiCad renders of the current board, with the controller and peripheral connections above the 2S LiPo battery compartment. Component models are shown where available.
 
 | Front | Back |
 |---|---|
@@ -71,8 +77,4 @@ Three push buttons provide user inputs. Blue and red status LEDs, together with 
 - [STM32CubeIDE Setup Guide v5.0 — PDF](docs/STM32CubeIDE-Setup-Guide-v5.0.pdf) · [Editable Word document](STM32CubeIDE%20Setup%20Guide.docx)
 - [KiCad project](Micromouse.kicad_pro) · [PCB layout](Micromouse.kicad_pcb)
 
-The images and schematic PDF document this branch’s hardware. The alternative layout is maintained on [V1.1-Single-side-components](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/tree/V1.1-Single-side-components).
-
-Open `Micromouse.kicad_pro` in KiCad to inspect the design. Custom library and 3D model paths may need configuring on another computer.
-
-See [documentation sources and export notes](docs/hardware/README.md) for the source revision and regeneration commands.
+Datasheets, BOMs, manufacturing exports, custom libraries, and backups are kept locally and excluded from version control.

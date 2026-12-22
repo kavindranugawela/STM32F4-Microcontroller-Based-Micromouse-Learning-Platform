@@ -4,6 +4,8 @@ The schematic PDF, schematic illustrations and PCB views in this directory's par
 
 The documentation update preserves all `.kicad_pcb`, `.kicad_sch` and `.kicad_pro` files byte for byte. Images from `V1.1-Single-side-components` were not reused. Section illustrations are crops of the newly exported main-branch schematic sheets.
 
+The shared STM32CubeIDE Setup Guide v5.0 is included as PDF and editable Word, matching the single-sided branch. It covers firmware setup and peripheral configuration rather than a branch-specific PCB layout.
+
 ## Regenerating exports
 
 Run from a checkout of the branch whose hardware you intend to document. Do not overwrite these images with exports from another branch.

@@ -68,6 +68,7 @@ Three push buttons provide user inputs. Blue and red status LEDs, together with 
 ## Design files and documents
 
 - [Complete schematics — PDF](docs/hardware/Micromouse-Schematics.pdf)
+- [STM32CubeIDE Setup Guide v5.0 — PDF](docs/STM32CubeIDE-Setup-Guide-v5.0.pdf) · [Editable Word document](STM32CubeIDE%20Setup%20Guide.docx)
 - [KiCad project](Micromouse.kicad_pro) · [PCB layout](Micromouse.kicad_pcb)
 
 The images and schematic PDF document this branch’s hardware. The alternative layout is maintained on [V1.1-Single-side-components](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/tree/V1.1-Single-side-components).

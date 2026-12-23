@@ -1,0 +1,22 @@
+Reference,Value,MPN,Manufacturer,Supplier,Footprint,Voltage,Dielectric,Tolerance,Power
+C20,100nF,CL10B104KB8NNNC,Samsung Electro-Mechanics,https://www.lcsc.com/product-detail/C1591.html,Capacitor_SMD:C_0603_1608Metric,50V,X7R,10%,
+C21,100nF,CL10B104KB8NNNC,Samsung Electro-Mechanics,https://www.lcsc.com/product-detail/C1591.html,Capacitor_SMD:C_0603_1608Metric,50V,X7R,10%,
+C22,100nF,CL10B104KB8NNNC,Samsung Electro-Mechanics,https://www.lcsc.com/product-detail/C1591.html,Capacitor_SMD:C_0603_1608Metric,50V,X7R,10%,
+C23,100nF,CL10B104KB8NNNC,Samsung Electro-Mechanics,https://www.lcsc.com/product-detail/C1591.html,Capacitor_SMD:C_0603_1608Metric,50V,X7R,10%,
+Q10,AO4406A,AO4406A,AOS,https://www.lcsc.com/product-detail/C3279852.html,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,,,
+Q11,AO4406A,AO4406A,AOS,https://www.lcsc.com/product-detail/C3279852.html,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,,,
+Q12,AO3400A,AO3400A,AOS,https://www.lcsc.com/product-detail/C20917.html,Package_TO_SOT_SMD:SOT-23,,,,
+Q13,AO3400A,AO3400A,AOS,https://www.lcsc.com/product-detail/C20917.html,Package_TO_SOT_SMD:SOT-23,,,,
+R30,330R,0603WAF3300T5E,UNI-ROYAL,https://www.lcsc.com/product-detail/C23138.html,Resistor_SMD:R_0603_1608Metric,,,1%,0.1W
+R31,330R,0603WAF3300T5E,UNI-ROYAL,https://www.lcsc.com/product-detail/C23138.html,Resistor_SMD:R_0603_1608Metric,,,1%,0.1W
+R32,2K,0603WAF2001T5E,UNI-ROYAL,https://www.lcsc.com/product-detail/C22975.html,Resistor_SMD:R_0603_1608Metric,,,1%,0.1W
+R33,5mR / 1W,HoLR1206-1W-5mR-1%-75ppm,Milliohm,https://www.lcsc.com/product-detail/C601096.html,BMS:R_Milliohm_HoLR1206_5mR,,,1%,1W
+R34,100R,0603WAF1000T5E,UNI-ROYAL,https://www.lcsc.com/product-detail/C22775.html,Resistor_SMD:R_0603_1608Metric,,,1%,0.1W
+R35,43R / 1W,25121WF430JT4E,UNI-ROYAL,https://www.lcsc.com/product-detail/C620884.html,Resistor_SMD:R_2512_6332Metric,,,1%,1W
+R36,100R,0603WAF1000T5E,UNI-ROYAL,https://www.lcsc.com/product-detail/C22775.html,Resistor_SMD:R_0603_1608Metric,,,1%,0.1W
+R37,43R / 1W,25121WF430JT4E,UNI-ROYAL,https://www.lcsc.com/product-detail/C620884.html,Resistor_SMD:R_2512_6332Metric,,,1%,1W
+U7,HY2120-CB,HY2120-CB,HYCON,https://www.lcsc.com/product-detail/C116509.html,Package_TO_SOT_SMD:SOT-23-6,,,,
+U8,HY2213-BB3A,HY2213-BB3A,HYCON,https://www.lcsc.com/product-detail/C113632.html,Package_TO_SOT_SMD:SOT-23-6,,,,
+U9,HY2213-BB3A,HY2213-BB3A,HYCON,https://www.lcsc.com/product-detail/C113632.html,Package_TO_SOT_SMD:SOT-23-6,,,,
+J8,1S CELL 1,B2B-PH-K-S(LF)(SN),JST,https://www.lcsc.com/product-detail/C131337.html,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,,,,
+J9,1S CELL 2,B2B-PH-K-S(LF)(SN),JST,https://www.lcsc.com/product-detail/C131337.html,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,,,,

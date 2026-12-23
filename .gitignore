@@ -44,8 +44,21 @@ fp-info-cache
 
 
 # other folders
-/Datasheets/
-/Library/
+/Datasheets/*
+/Library/*
+# Keep portable copies of custom KiCad libraries and models.
+!/Library/README.md
+!/Library/*.3dshapes/
+!/Library/*.3dshapes/*.step
+!/Library/*.kicad_sym
+!/Library/*.pretty/
+/Library/*.pretty/*
+!/Library/*.pretty/*.kicad_mod
+!/Datasheets/2S_BMS_Implementation.md
+!/Datasheets/2S_BMS_Implemented_BOM.csv
+!/Datasheets/BMS_Component_Datasheets/
+!/Datasheets/BMS_Component_Datasheets/HoLR1206.pdf
+!/Datasheets/BMS_Component_Datasheets/LTC1206TS.pdf
 /Exports/
 /Trash/
 /bom/

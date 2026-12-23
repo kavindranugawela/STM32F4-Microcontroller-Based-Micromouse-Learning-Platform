@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.95,
-          "height": 1.95,
-          "width": 1.7
+          "drill": 0.2,
+          "height": 0.5,
+          "width": 0.5
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -272,7 +272,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "V1.0"
+      "sch_revision": "V1.2"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -726,6 +726,54 @@
           "label": "Price",
           "name": "Price",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Power",
+          "name": "Power",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Tolerance",
+          "name": "Tolerance",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "TCR",
+          "name": "TCR",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Voltage",
+          "name": "Voltage",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Dielectric",
+          "name": "Dielectric",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -784,7 +832,7 @@
         "uuid": "3b699167-54ac-4dc9-bd65-9a3f5898ee16"
       }
     ],
-    "used_designators": "U7",
+    "used_designators": "TP5-6,U7",
     "variants": []
   },
   "sheets": [
@@ -798,11 +846,15 @@
     ],
     [
       "5056fa1b-d9e4-43c5-adec-0ed9ff2b3fe6",
-      "Motor Drivers"
+      "Drivers"
     ],
     [
       "5eb78848-6554-4478-8734-941645631b1e",
-      "Communication and Devices"
+      "Communications and I/O"
+    ],
+    [
+      "ebd291a0-0708-42f6-8053-75d2287f4285",
+      "Power Supply"
     ]
   ],
   "text_variables": {},

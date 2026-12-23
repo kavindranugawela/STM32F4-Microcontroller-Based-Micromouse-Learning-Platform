@@ -5,9 +5,9 @@
 	(uuid "0310874f-9804-430d-9641-138c6a36e59d")
 	(paper "A4")
 	(title_block
-		(title "MOTOR DRIVERS (DRV8871)")
+		(title "DUAL MOTOR DRIVER (DRV8411)")
 		(date "2026-02-17")
-		(rev "V1.0")
+		(rev "V1.2")
 		(comment 1 "DRAWN BY : KAVINDRA NUGAWELA")
 	)
 	(lib_symbols
@@ -356,344 +356,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "DRV8871DDAR:DRV8871DDAR"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -12.7 16.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "DRV8871DDAR"
-				(at -12.7 -19.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "DRV8871DDAR:VREG_LM5017MR_NOPB"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MF" "Texas Instruments"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Description_1" "50-V, 3.6-A H-bridge motor driver with integrated current sensing"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Package" "HSOIC-8 Texas Instruments"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Price" "None"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "SnapEDA_Link" "https://www.snapeda.com/parts/DRV8871DDAR/Texas+Instruments/view-part/?ref=snap"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MP" "DRV8871DDAR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Availability" "In Stock"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Check_prices" "https://www.snapeda.com/parts/DRV8871DDAR/Texas+Instruments/view-part/?ref=eda"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "DRV8871DDAR_0_0"
-				(rectangle
-					(start -12.7 -15.24)
-					(end 12.7 15.24)
-					(stroke
-						(width 0.41)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_in line
-					(at 17.78 -10.16 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -17.78 0 0)
-					(length 5.08)
-					(name "IN2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -17.78 2.54 0)
-					(length 5.08)
-					(name "IN1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -17.78 5.08 0)
-					(length 5.08)
-					(name "ILIM"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 17.78 12.7 180)
-					(length 5.08)
-					(name "VM"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 17.78 5.08 180)
-					(length 5.08)
-					(name "OUT1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 17.78 -7.62 180)
-					(length 5.08)
-					(name "PGND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 17.78 2.54 180)
-					(length 5.08)
-					(name "OUT2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 17.78 10.16 180)
-					(length 5.08)
-					(name "PAD"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -810,183 +472,6 @@
 				)
 			)
 			(symbol "C_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:C_Polarized"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_Polarized"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Polarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CP_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_Polarized_0_1"
-				(rectangle
-					(start -2.286 0.508)
-					(end 2.286 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 2.286) (xy -0.762 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.794) (xy -1.27 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.286 -0.508)
-					(end -2.286 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "C_Polarized_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.794)
@@ -1166,8 +651,429 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "MotorDrivers:DRV8411PWP"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 11.43 20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "DRV8411PWP"
+				(at 11.43 17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "MotorDrivers:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv8411.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Dual H-bridge with current regulation, HTSSOP-16 PowerPAD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "motor PWM dual bridge TI"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "HTSSOP*16*EP3.4x5mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DRV8411PWP_0_1"
+				(rectangle
+					(start -12.7 15.24)
+					(end 12.7 -15.24)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "DRV8411PWP_1_1"
+				(pin input line
+					(at -17.78 12.7 0)
+					(length 5.08)
+					(name "~{SLEEP}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 12.7 180)
+					(length 5.08)
+					(name "AOUT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 2.54 180)
+					(length 5.08)
+					(name "AISEN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 7.62 180)
+					(length 5.08)
+					(name "AOUT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -7.62 180)
+					(length 5.08)
+					(name "BOUT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -12.7 180)
+					(length 5.08)
+					(name "BISEN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -2.54 180)
+					(length 5.08)
+					(name "BOUT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at -17.78 -10.16 0)
+					(length 5.08)
+					(name "~{FAULT}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -2.54 0)
+					(length 5.08)
+					(name "BIN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -7.62 0)
+					(length 5.08)
+					(name "BIN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -5.08 -20.32 90)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 20.32 270)
+					(length 5.08)
+					(name "VM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -20.32 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -10.16 -20.32 90)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "AIN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 7.62 0)
+					(length 5.08)
+					(name "AIN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -20.32 90)
+					(length 5.08)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
-	(text "DRV8871 Motor Drivers\n"
+	(text "R17/R18: 0.20 ohm per bridge. 0.20 V / 0.20 ohm = 1 A nominal, 0.20 W (TI pp. 6, 25)."
+		(exclude_from_sim no)
+		(at 63.5 96.52 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "2c3c51c8-5950-42cd-85dd-91a12457330c")
+	)
+	(text "DRV8411 Dual Motor Driver\n"
 		(exclude_from_sim no)
 		(at 145.796 33.02 0)
 		(effects
@@ -1176,6 +1082,18 @@
 			)
 		)
 		(uuid "39188692-07e1-4fb6-afcb-45f0ad34dcf4")
+	)
+	(text "C13: 100 nF VM bypass. C14: 10 uF bulk (TI p. 11). Check motor stall current and VM ripple."
+		(exclude_from_sim no)
+		(at 63.5 101.6 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "df7026e3-0899-41cc-b09e-55da3578019b")
 	)
 	(text "Motor Connectors\n"
 		(exclude_from_sim no)
@@ -1187,7 +1105,7 @@
 		)
 		(uuid "e1673861-438a-4f53-bbdf-ca4367564903")
 	)
-	(text "MICROMOUSE PCB V1.0"
+	(text "MICROMOUSE PCB V1.2"
 		(exclude_from_sim no)
 		(at 234.188 172.466 0)
 		(effects
@@ -1201,65 +1119,17 @@
 		)
 		(uuid "e30230df-5507-4cce-bfe0-4cda5024a8d8")
 	)
-	(junction
-		(at 186.69 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "17d94fe5-c63e-426a-b4d9-1c95308b7dd9")
+	(no_connect
+		(at 119.38 78.74)
+		(uuid "364829b7-022f-49f7-8965-db80207cf54f")
 	)
-	(junction
-		(at 134.62 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5c1dd73b-1066-46ac-b476-6544f08ff05d")
+	(no_connect
+		(at 127 88.9)
+		(uuid "4a4f6ffa-00c2-4f20-b9cf-5b76c4a104b8")
 	)
-	(junction
-		(at 214.63 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "611ecf01-5fd9-44b3-8a20-52125baf72fd")
-	)
-	(junction
-		(at 214.63 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "78aa5e25-063f-4c9e-8a27-6dae39d971a8")
-	)
-	(junction
-		(at 134.62 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8357d83c-806a-40dd-a5e1-7f481a39cdc2")
-	)
-	(junction
-		(at 120.65 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "86e69bc0-205d-4647-bb24-8ae0f544c048")
-	)
-	(junction
-		(at 106.68 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "89e58066-3aea-477e-9ec3-98b473ed615a")
-	)
-	(junction
-		(at 214.63 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a208f255-4572-46cc-b009-d74cdb0c7ad0")
-	)
-	(junction
-		(at 134.62 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aafd7ecc-d068-45da-a403-46c1319e9175")
-	)
-	(junction
-		(at 200.66 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e099a02e-8483-4815-a014-0878986d6788")
+	(no_connect
+		(at 132.08 88.9)
+		(uuid "8c604e1e-c0b5-4190-a31e-db12699ccfcd")
 	)
 	(polyline
 		(pts
@@ -1274,23 +1144,23 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 86.36) (xy 214.63 86.36)
+			(xy 154.94 81.28) (xy 205.74 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "04a9e42d-c5c0-4acc-b040-e33b14506f20")
+		(uuid "0bc210a7-67c7-4a50-a976-800daaa799a3")
 	)
 	(wire
 		(pts
-			(xy 214.63 86.36) (xy 214.63 88.9)
+			(xy 119.38 60.96) (xy 114.3 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "05fa026f-e217-42c5-8bcb-5017407a11f7")
+		(uuid "10773247-ab20-4998-b052-f26a1638d496")
 	)
 	(wire
 		(pts
@@ -1304,6 +1174,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 69.85) (xy 76.2 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15c2c3ae-f4bf-4bd5-8131-eb5262006d33")
+	)
+	(wire
+		(pts
 			(xy 132.08 129.54) (xy 127 129.54)
 		)
 		(stroke
@@ -1311,16 +1191,6 @@
 			(type default)
 		)
 		(uuid "15d1dedc-5e6f-4890-ace0-90bf007c0714")
-	)
-	(wire
-		(pts
-			(xy 134.62 88.9) (xy 134.62 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "171a0359-af16-4461-9b66-6c57afb6c0cb")
 	)
 	(polyline
 		(pts
@@ -1335,73 +1205,13 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 87.63) (xy 157.48 100.33)
+			(xy 154.94 55.88) (xy 160.02 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "18b30627-03f9-456b-83f5-a5743dff0f6c")
-	)
-	(wire
-		(pts
-			(xy 132.08 88.9) (xy 134.62 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a5e316c-4fba-45f7-a7f0-a3780cf3492f")
-	)
-	(wire
-		(pts
-			(xy 172.72 76.2) (xy 176.53 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b3bb0a9-f6d4-47a5-9a8c-7584b94491bc")
-	)
-	(wire
-		(pts
-			(xy 214.63 66.04) (xy 212.09 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e03bc4c-d7b3-4780-b68b-89d3ef497090")
-	)
-	(wire
-		(pts
-			(xy 214.63 39.37) (xy 214.63 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e272099-2254-4791-942f-72df252e80b9")
-	)
-	(wire
-		(pts
-			(xy 212.09 68.58) (xy 214.63 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e7a7363-22b7-453c-ac52-5d9038597d0b")
-	)
-	(wire
-		(pts
-			(xy 134.62 66.04) (xy 132.08 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f01285c-b5f2-4120-b5c4-0eeae0b209e9")
+		(uuid "1bcdcc96-4718-4089-a0f1-b8233cabe7dc")
 	)
 	(polyline
 		(pts
@@ -1416,16 +1226,6 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 43.18) (xy 120.65 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f87cab0-f189-4fba-946e-78fe9860fb1b")
-	)
-	(wire
-		(pts
 			(xy 179.07 137.16) (xy 170.18 137.16)
 		)
 		(stroke
@@ -1433,16 +1233,6 @@
 			(type default)
 		)
 		(uuid "34106ef4-7a9d-4947-82c1-45898b8b4758")
-	)
-	(wire
-		(pts
-			(xy 176.53 73.66) (xy 157.48 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34b9febf-8775-414e-93f5-63c1c101123c")
 	)
 	(polyline
 		(pts
@@ -1457,26 +1247,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 39.37) (xy 134.62 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "358a4815-813e-4371-a027-d1c77e59697b")
-	)
-	(wire
-		(pts
-			(xy 106.68 45.72) (xy 106.68 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36230495-4d02-4830-887f-18caecf81806")
-	)
-	(wire
-		(pts
 			(xy 175.26 129.54) (xy 170.18 129.54)
 		)
 		(stroke
@@ -1487,26 +1257,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 53.34) (xy 106.68 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d43333f-4eae-425d-8ca2-64768e1113ee")
-	)
-	(wire
-		(pts
-			(xy 92.71 76.2) (xy 96.52 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4293fc89-3ad0-441c-a143-411cbd34be3b")
-	)
-	(wire
-		(pts
 			(xy 170.18 132.08) (xy 176.53 132.08)
 		)
 		(stroke
@@ -1514,6 +1264,16 @@
 			(type default)
 		)
 		(uuid "47ab8945-757d-4cfd-a83c-85a3584cfc4b")
+	)
+	(wire
+		(pts
+			(xy 185.42 76.2) (xy 182.88 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47c9e2e7-c2d4-4091-9a2a-b16e530726f3")
 	)
 	(polyline
 		(pts
@@ -1528,33 +1288,43 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 55.88) (xy 200.66 53.34)
+			(xy 119.38 76.2) (xy 114.3 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4b3daa3e-4261-4141-84e2-b041b6602e23")
+		(uuid "4b8b1680-2d8b-4467-838e-fd066a676ded")
 	)
 	(wire
 		(pts
-			(xy 92.71 78.74) (xy 96.52 78.74)
+			(xy 119.38 71.12) (xy 114.3 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "553c2a5f-2ed6-4a0c-90bc-2cb43000cb3d")
+		(uuid "4e05a429-8726-438f-8e1e-3f11b6da0d57")
 	)
 	(wire
 		(pts
-			(xy 200.66 43.18) (xy 214.63 43.18)
+			(xy 182.88 76.2) (xy 182.88 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "596547e0-9245-4455-93a2-279fbdf71afc")
+		(uuid "55c279ea-de41-49e7-87c2-175f56a7c3b2")
+	)
+	(wire
+		(pts
+			(xy 140.97 43.18) (xy 137.16 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58779cc9-1729-4462-841c-bc7d2ee8f5e3")
 	)
 	(wire
 		(pts
@@ -1575,36 +1345,6 @@
 			(type default)
 		)
 		(uuid "637063fe-70b6-42ec-944e-7758a0ea5c5d")
-	)
-	(wire
-		(pts
-			(xy 161.29 100.33) (xy 157.48 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "653a802e-3474-4c37-833d-2028097b5e28")
-	)
-	(wire
-		(pts
-			(xy 132.08 73.66) (xy 142.24 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66265e3d-1336-4b19-b79c-e395402246e7")
-	)
-	(wire
-		(pts
-			(xy 212.09 88.9) (xy 214.63 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6719b39b-83b9-42e0-bc33-a49291880edd")
 	)
 	(polyline
 		(pts
@@ -1649,63 +1389,13 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 43.18) (xy 120.65 43.18)
+			(xy 137.16 43.18) (xy 137.16 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6d86ecba-87bb-43b6-811b-a0e2c7fda226")
-	)
-	(wire
-		(pts
-			(xy 77.47 73.66) (xy 77.47 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f7827f5-5202-408f-8aa6-4894f810cb32")
-	)
-	(wire
-		(pts
-			(xy 219.71 99.06) (xy 214.63 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73615d2d-38dc-465a-88bb-71efa3564165")
-	)
-	(wire
-		(pts
-			(xy 132.08 68.58) (xy 134.62 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74e1a263-2bd2-4545-a59c-f417c73ec6a3")
-	)
-	(wire
-		(pts
-			(xy 214.63 43.18) (xy 214.63 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82dc6492-bae3-455a-a5bd-19789e610005")
-	)
-	(wire
-		(pts
-			(xy 95.25 55.88) (xy 95.25 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83e62288-ecde-41e2-8009-dcda7907afcb")
+		(uuid "7b9350d3-a1fa-44d4-a0b1-dbb60e7a81eb")
 	)
 	(polyline
 		(pts
@@ -1720,63 +1410,13 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 43.18) (xy 134.62 43.18)
+			(xy 154.94 60.96) (xy 160.02 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "85bc632d-afd7-422a-8221-3e197bcee7f4")
-	)
-	(wire
-		(pts
-			(xy 186.69 43.18) (xy 200.66 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88e79382-2165-45a3-9b01-5cc619a20957")
-	)
-	(wire
-		(pts
-			(xy 134.62 39.37) (xy 134.62 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91e95d88-3b16-48d4-b429-f4be420fcf9c")
-	)
-	(wire
-		(pts
-			(xy 134.62 43.18) (xy 134.62 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94f3012f-4acb-4922-a80d-28a01b2b9dd4")
-	)
-	(wire
-		(pts
-			(xy 106.68 55.88) (xy 120.65 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9579957a-c2f2-4db2-9158-63d74a2c9c9b")
-	)
-	(wire
-		(pts
-			(xy 175.26 55.88) (xy 175.26 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99e60f38-45ea-4561-99eb-817c8318107f")
+		(uuid "847d7494-a971-4109-9be8-da4031a142e7")
 	)
 	(polyline
 		(pts
@@ -1801,63 +1441,63 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 55.88) (xy 106.68 55.88)
+			(xy 119.38 55.88) (xy 114.3 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a90fe10f-1106-4503-a0e1-59b5ecfce7be")
+		(uuid "9d67eb6a-7b50-45fd-83da-ca200de2c4aa")
 	)
 	(wire
 		(pts
-			(xy 96.52 60.96) (xy 95.25 60.96)
+			(xy 205.74 91.44) (xy 205.74 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a9c0d59b-4bdd-4629-8f94-e3d2382d5f05")
+		(uuid "a9b72a94-5032-4464-890c-f9008fb7ba46")
 	)
 	(wire
 		(pts
-			(xy 177.8 60.96) (xy 175.26 60.96)
+			(xy 142.24 88.9) (xy 137.16 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "adcc9f09-fcfc-4af8-8be6-e76d3ec3912b")
+		(uuid "b37497da-d235-4328-8b6c-3e8405e0642d")
 	)
 	(wire
 		(pts
-			(xy 212.09 73.66) (xy 220.98 73.66)
+			(xy 76.2 62.23) (xy 76.2 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "aec32292-c9d7-44fd-a212-86ae0e9ad666")
+		(uuid "b3cf9fab-6ec2-4923-9478-5b91f099f2b1")
 	)
 	(wire
 		(pts
-			(xy 77.47 99.06) (xy 83.82 99.06)
+			(xy 137.16 88.9) (xy 137.16 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "af804126-b048-4b73-9064-ab438d9c6270")
+		(uuid "bf6f1687-63d5-4c88-9cae-b90d5381c22a")
 	)
 	(wire
 		(pts
-			(xy 186.69 45.72) (xy 186.69 43.18)
+			(xy 95.25 69.85) (xy 95.25 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "becec120-5d7a-412e-8b7e-3073856e0676")
+		(uuid "c09e305b-ae76-4966-96aa-b74fef86a0bd")
 	)
 	(wire
 		(pts
@@ -1871,16 +1511,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 86.36) (xy 134.62 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5b32ab2-644d-4cd8-a651-379ad5e50f13")
-	)
-	(wire
-		(pts
 			(xy 179.07 121.92) (xy 182.88 121.92)
 		)
 		(stroke
@@ -1888,26 +1518,6 @@
 			(type default)
 		)
 		(uuid "c5c870dc-f107-4cf0-86cb-f7f6689cd4cf")
-	)
-	(wire
-		(pts
-			(xy 77.47 87.63) (xy 77.47 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c64ef3da-473d-4b3f-869a-b1d907d7fc06")
-	)
-	(wire
-		(pts
-			(xy 134.62 86.36) (xy 134.62 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c94bba9c-fb7e-4ccf-884d-51085187d5ee")
 	)
 	(wire
 		(pts
@@ -1921,16 +1531,6 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 68.58) (xy 134.62 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce395e8a-6660-4edf-a89d-480ad3c6d517")
-	)
-	(wire
-		(pts
 			(xy 175.26 129.54) (xy 175.26 151.13)
 		)
 		(stroke
@@ -1938,6 +1538,26 @@
 			(type default)
 		)
 		(uuid "cefb3e17-875c-4764-a3b4-641d706d06e1")
+	)
+	(wire
+		(pts
+			(xy 208.28 91.44) (xy 205.74 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf3e592c-2039-4056-9ac9-ac060534a24c")
+	)
+	(wire
+		(pts
+			(xy 154.94 66.04) (xy 182.88 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d666d96a-95a1-4b30-b203-52f47e342bde")
 	)
 	(wire
 		(pts
@@ -1951,23 +1571,13 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 68.58) (xy 214.63 86.36)
+			(xy 119.38 66.04) (xy 114.3 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d76c3fc7-e10d-4e5a-9938-c54ce19d8cfb")
-	)
-	(wire
-		(pts
-			(xy 186.69 55.88) (xy 200.66 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d869bf79-ade4-44ce-8772-0062ce20d443")
+		(uuid "d93ed670-b96f-48d0-a480-ac6972f3adb8")
 	)
 	(wire
 		(pts
@@ -1981,56 +1591,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 73.66) (xy 77.47 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dbc43cda-33bf-46a0-b803-a8a83b9da26e")
-	)
-	(wire
-		(pts
-			(xy 172.72 78.74) (xy 176.53 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dff9e83e-14e6-4a47-b174-ee567277edb5")
-	)
-	(wire
-		(pts
-			(xy 214.63 88.9) (xy 214.63 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e02b95d2-1a1a-4725-b6c8-ecadbc9b0521")
-	)
-	(wire
-		(pts
-			(xy 120.65 55.88) (xy 120.65 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0a70ccc-4c16-4f95-a699-a5ff245b77f3")
-	)
-	(wire
-		(pts
-			(xy 212.09 76.2) (xy 220.98 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e402bf55-7113-4440-8aa2-cec7b6a8f11c")
-	)
-	(wire
-		(pts
 			(xy 170.18 139.7) (xy 186.69 139.7)
 		)
 		(stroke
@@ -2038,16 +1598,6 @@
 			(type default)
 		)
 		(uuid "ead4f80e-48bc-4133-a5e1-395a40447dc1")
-	)
-	(wire
-		(pts
-			(xy 217.17 39.37) (xy 214.63 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eca3f1e3-cc2c-4ad3-bc1c-188089917ce4")
 	)
 	(wire
 		(pts
@@ -2061,63 +1611,33 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 100.33) (xy 134.62 100.33)
+			(xy 154.94 71.12) (xy 160.02 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f0c08749-8c15-4077-923b-ed53e8429f34")
+		(uuid "f02df16a-df31-4cd9-a532-7176aedab6c2")
 	)
 	(wire
 		(pts
-			(xy 132.08 76.2) (xy 142.24 76.2)
+			(xy 154.94 76.2) (xy 160.02 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f548d8b5-5e0b-4e3a-b67d-8fecc83d5193")
+		(uuid "f53e95db-7d91-4d37-9b31-5f717a0a7d36")
 	)
 	(wire
 		(pts
-			(xy 157.48 73.66) (xy 157.48 80.01)
+			(xy 95.25 62.23) (xy 95.25 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f5a2aa74-862c-460f-830f-55fca381eef3")
-	)
-	(wire
-		(pts
-			(xy 175.26 55.88) (xy 186.69 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f76b3ade-f2f8-4bdf-a4e9-459530d4f9d2")
-	)
-	(wire
-		(pts
-			(xy 200.66 43.18) (xy 200.66 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa543b3f-206d-461f-a4f2-44b269104897")
-	)
-	(wire
-		(pts
-			(xy 186.69 53.34) (xy 186.69 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb72ea94-1bf7-455d-927b-d56d24df2c2b")
+		(uuid "f5674137-efe6-47b6-be7f-527ed6821aa9")
 	)
 	(wire
 		(pts
@@ -2129,15 +1649,15 @@
 		)
 		(uuid "fb798bc5-2f05-43f6-99ca-2a0772d5ff68")
 	)
-	(label "M1_OUT1"
-		(at 142.24 73.66 0)
+	(label "M1_OUT2"
+		(at 160.02 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "365e43d5-b04c-4abc-be45-ec52d5bd90ca")
+		(uuid "0d845d5c-3349-4a0a-9bc1-1b85fcb5d9e9")
 	)
 	(label "M1_OUT1"
 		(at 143.51 139.7 0)
@@ -2160,6 +1680,16 @@
 		(uuid "62e4a0b8-dc00-4b51-8145-a687069f7a84")
 	)
 	(label "M2_OUT2"
+		(at 160.02 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "98950fb3-9c2a-4256-9730-5254729e2d3d")
+	)
+	(label "M2_OUT2"
 		(at 186.69 127 0)
 		(effects
 			(font
@@ -2169,35 +1699,25 @@
 		)
 		(uuid "9d31d353-aec2-40e1-9306-98b70517d7e6")
 	)
-	(label "M2_OUT2"
-		(at 220.98 76.2 0)
+	(label "M1_OUT1"
+		(at 160.02 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "b8bf7311-5a29-4776-ac76-9a54c93cde57")
-	)
-	(label "M1_OUT2"
-		(at 142.24 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ca1eb370-f382-4018-9200-b2cc81b31670")
+		(uuid "a325b83f-83fc-455e-afd7-a90e83dc7303")
 	)
 	(label "M2_OUT1"
-		(at 220.98 73.66 0)
+		(at 160.02 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "dd0cc675-1a7e-4dc3-a6e4-68adb2af682f")
+		(uuid "e140e213-bfb9-408e-8513-9278942b02eb")
 	)
 	(label "M2_OUT1"
 		(at 186.69 139.7 0)
@@ -2209,16 +1729,16 @@
 		)
 		(uuid "ecd4aeb6-d616-44af-a9cd-9c9128b8fc91")
 	)
-	(hierarchical_label "GND"
+	(hierarchical_label "+3V3"
 		(shape input)
-		(at 96.52 60.96 0)
+		(at 114.3 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "065fcc4c-b84c-456c-bf8f-4c945104c0cb")
+		(uuid "03a68485-82f3-4445-814c-4b7fc82e6934")
 	)
 	(hierarchical_label "M1_ENC1"
 		(shape input)
@@ -2231,16 +1751,27 @@
 		)
 		(uuid "153168a3-b7ae-4ee0-981d-469d39a6c3d9")
 	)
-	(hierarchical_label "M2_IN2"
+	(hierarchical_label "GND"
 		(shape input)
-		(at 172.72 78.74 180)
+		(at 137.16 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "1cf87418-be95-4b6b-8bd6-10bbd237a1a9")
+		(uuid "200d7126-e507-45f8-99f8-573d695d99d8")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 208.28 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "217d7321-d55f-4ff1-b3ec-ca99da063f34")
 	)
 	(hierarchical_label "M2_ENC1"
 		(shape input)
@@ -2264,28 +1795,6 @@
 		)
 		(uuid "2ac1bc20-6ec6-4d97-8897-60b303e54457")
 	)
-	(hierarchical_label "M1_IN2"
-		(shape input)
-		(at 92.71 78.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2b401fee-fd87-42d3-8a75-13d955a98ce4")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 83.82 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2c2a20fc-aa5d-4b87-9fff-afe5567eda39")
-	)
 	(hierarchical_label "GND"
 		(shape input)
 		(at 133.35 151.13 0)
@@ -2297,16 +1806,27 @@
 		)
 		(uuid "2c8da627-7dbd-4b38-ad0b-cb33ef565b01")
 	)
-	(hierarchical_label "M2_IN1"
+	(hierarchical_label "+VM"
 		(shape input)
-		(at 172.72 76.2 180)
+		(at 140.97 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "51dc317e-bb43-45ea-a516-ade0eaf744d5")
+		(uuid "3e1d93d3-44fb-4694-af2b-78b9ce355106")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 95.25 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4dd3bcb4-2d77-42ca-9b21-4400fc3316e3")
 	)
 	(hierarchical_label "M1_ENC2"
 		(shape input)
@@ -2330,27 +1850,16 @@
 		)
 		(uuid "6df1178a-7ecb-4bce-a08b-df0baa3f9f5f")
 	)
-	(hierarchical_label "M1_IN1"
-		(shape input)
-		(at 92.71 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7040838d-c32b-4cae-9094-650e4fabc458")
-	)
 	(hierarchical_label "+VM"
 		(shape input)
-		(at 138.43 39.37 0)
+		(at 76.2 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "75c2271d-1a63-40ab-967f-1dbd23d155c1")
+		(uuid "713859de-1550-4b62-ad5c-fe71abd31bde")
 	)
 	(hierarchical_label "M2_ENC2"
 		(shape input)
@@ -2363,27 +1872,38 @@
 		)
 		(uuid "7d581584-9676-4799-9274-a744cf3e4081")
 	)
+	(hierarchical_label "M2_IN2"
+		(shape input)
+		(at 114.3 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7d97bcd4-f241-443c-bd43-a16c1b12a254")
+	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 177.8 60.96 0)
+		(at 76.2 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "8a0fddae-d270-4ed9-a3a4-6e20bd2cf50e")
+		(uuid "9afaf268-6ebe-430e-ab1c-0751974c4b04")
 	)
 	(hierarchical_label "+VM"
 		(shape input)
-		(at 217.17 39.37 0)
+		(at 95.25 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "9de2a517-e286-4396-8c9e-361ac0f41e01")
+		(uuid "a06354fd-2d19-4b0f-a39d-c66d2a42df09")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -2398,271 +1918,51 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 135.89 100.33 0)
+		(at 185.42 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "c4d67f01-b201-416e-bc6f-d6a1c46b8b5e")
+		(uuid "b7666d05-1804-4a06-addc-9365706a3f1d")
 	)
-	(hierarchical_label "GND"
+	(hierarchical_label "M1_IN1"
 		(shape input)
-		(at 219.71 99.06 0)
+		(at 114.3 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "dcc766aa-9cde-4c86-bf07-51327943a225")
+		(uuid "e0275777-e594-4181-bb09-759eabbce0be")
 	)
-	(hierarchical_label "GND"
+	(hierarchical_label "M1_IN2"
 		(shape input)
-		(at 161.29 100.33 0)
+		(at 114.3 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "e1c98aa4-d4e0-4ce9-a902-792245d1f63a")
+		(uuid "e160447c-c1b2-4419-9d8c-956c60aca4a4")
 	)
-	(symbol
-		(lib_id "DRV8871DDAR:DRV8871DDAR")
-		(at 114.3 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0b2adc10-ccce-4046-924a-baee27ab6afd")
-		(property "Reference" "U3"
-			(at 114.3 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+	(hierarchical_label "M2_IN1"
+		(shape input)
+		(at 114.3 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "DRV8871DDAR"
-			(at 114.3 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "DRV8871DDAR:VREG_LM5017MR_NOPB"
-			(at 114.3 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 114.3 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MF" "Texas Instruments"
-			(at 114.3 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description_1" "50-V, 3.6-A H-bridge motor driver with integrated current sensing"
-			(at 114.3 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "HSOIC-8 Texas Instruments"
-			(at 114.3 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Price" "None"
-			(at 114.3 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/DRV8871DDAR/Texas+Instruments/view-part/?ref=snap"
-			(at 114.3 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MP" "DRV8871DDAR"
-			(at 114.3 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 114.3 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/DRV8871DDAR/Texas+Instruments/view-part/?ref=eda"
-			(at 114.3 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DigiKey_Part_Number" ""
-			(at 114.3 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 114.3 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.lcsc.com/product-detail/C75864.html"
-			(at 114.3 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "f0013de9-19c7-4dff-a8f0-dbd6548ee98c")
-		)
-		(pin "2"
-			(uuid "9100830e-9360-4c03-9100-723dbf1b99cd")
-		)
-		(pin "5"
-			(uuid "8bfaec80-81f1-4ccd-bbe8-b49dc49c82fa")
-		)
-		(pin "8"
-			(uuid "c668ba0a-a739-427e-ae7a-b7b463451702")
-		)
-		(pin "9"
-			(uuid "9df5ace2-e23d-4d96-bac1-e7fb8b943f8d")
-		)
-		(pin "7"
-			(uuid "c8f21462-bab1-4f8c-8a9a-e4f5e0f5452d")
-		)
-		(pin "6"
-			(uuid "ab795d4a-e3de-4a7f-97e8-6a1e758138c9")
-		)
-		(pin "4"
-			(uuid "555f2e20-a314-4813-907c-2b0787320261")
-		)
-		(pin "1"
-			(uuid "edc9df80-cce3-426a-8776-6265954b1e45")
-		)
-		(instances
-			(project "Micromouse"
-				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5056fa1b-d9e4-43c5-adec-0ed9ff2b3fe6"
-					(reference "U3")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "eab9f636-5e8e-4ef8-a710-e7523c5dc80d")
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 186.69 49.53 0)
+		(at 76.2 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2670,10 +1970,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2ba1eb7e-61a1-403f-95cc-b4314adbfc01")
-		(property "Reference" "C15"
-			(at 190.5 48.2599 0)
+		(uuid "00664188-7b63-42e9-a80c-a35a4837289f")
+		(property "Reference" "C13"
+			(at 81.28 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2684,7 +1983,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 190.5 50.7999 0)
+			(at 81.28 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2694,8 +1993,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 187.6552 53.34 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 76.2 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2705,8 +2004,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 186.69 49.53 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1591.pdf"
+			(at 76.2 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2717,40 +2016,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 186.69 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Number" ""
-			(at 186.69 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DigiKey_Part_Number" ""
-			(at 186.69 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 186.69 49.53 0)
+			(at 76.2 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2761,7 +2027,7 @@
 			)
 		)
 		(property "Supplier" "https://www.lcsc.com/product-detail/C1591.html"
-			(at 186.69 49.53 0)
+			(at 76.2 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2771,16 +2037,278 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "45ccf903-a036-4c53-846e-bbbc062bbd3b")
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 76.2 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "237e1b93-ef2b-4714-b8aa-e0a18fbab742")
+			(uuid "0ed26dca-a7fb-46db-a1ef-7a0f1223a209")
+		)
+		(pin "2"
+			(uuid "30e879b8-2238-4019-a08b-15641fe57f9c")
 		)
 		(instances
 			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5056fa1b-d9e4-43c5-adec-0ed9ff2b3fe6"
-					(reference "C15")
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 182.88 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "461856c9-b038-430d-8405-b75af67a315c")
+		(property "Reference" "R17"
+			(at 187.96 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.2R / 1W"
+			(at 187.96 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 182.88 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2932839.pdf"
+			(at 182.88 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 182.88 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C2932839.html"
+			(at 182.88 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HoYH1206-1W-200mR-1%"
+			(at 182.88 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3b9fa6e-f11d-4992-b78f-437c13ec6d47")
+		)
+		(pin "2"
+			(uuid "88b547b9-ca0e-4e84-b709-661fb27e4828")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5056fa1b-d9e4-43c5-adec-0ed9ff2b3fe6"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MotorDrivers:DRV8411PWP")
+		(at 137.16 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "51fb1502-ee06-4a6a-ab87-b840db85d37b")
+		(property "Reference" "U3"
+			(at 120.65 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DRV8411PWP"
+			(at 120.65 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MotorDrivers:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias"
+			(at 137.16 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv8411.pdf"
+			(at 137.16 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual H-bridge with current regulation, HTSSOP-16 PowerPAD"
+			(at 137.16 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C18212622.html"
+			(at 137.16 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DRV8411PWPR"
+			(at 137.16 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "935776ed-980e-46a6-9320-5f230dba2245")
+		)
+		(pin "16"
+			(uuid "7a1555ae-1d3f-4320-8353-64cfb9851bbf")
+		)
+		(pin "15"
+			(uuid "46fa8486-4d65-4348-b143-e01fb6800a81")
+		)
+		(pin "9"
+			(uuid "18f39685-93a5-4f63-95e1-540ce08b7e70")
+		)
+		(pin "10"
+			(uuid "04b0e8a4-b491-4fa0-8ccb-f1c616c28529")
+		)
+		(pin "8"
+			(uuid "e4c392ce-bac0-4784-876a-46547ddf99d7")
+		)
+		(pin "2"
+			(uuid "a6bba8cc-6611-429f-8eed-1dda86780067")
+		)
+		(pin "4"
+			(uuid "0c991c6c-39d6-4089-9dce-e33880a19c59")
+		)
+		(pin "3"
+			(uuid "591a8505-2f2d-44c2-b788-275e272efe31")
+		)
+		(pin "7"
+			(uuid "85ddc8ca-ce3c-4dcf-b54e-f51cbbc4f635")
+		)
+		(pin "5"
+			(uuid "ca2d2eef-2a7f-4c2e-8e32-cb570973a17a")
+		)
+		(pin "6"
+			(uuid "23125bdc-70de-4268-a67f-1fcd7b1daaa9")
+		)
+		(pin "12"
+			(uuid "e80819c8-3bcd-48b4-8cd5-5ff8ff3e4e35")
+		)
+		(pin "13"
+			(uuid "b1f3e6c1-63c1-4e4e-bb9e-d75a287a9337")
+		)
+		(pin "17"
+			(uuid "abf82541-9597-4020-917e-4600127150ee")
+		)
+		(pin "11"
+			(uuid "de20746d-f062-46af-aeac-cc3beb947dab")
+		)
+		(pin "14"
+			(uuid "2ac49890-dec8-413e-b1bc-9b4e26775575")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5056fa1b-d9e4-43c5-adec-0ed9ff2b3fe6"
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -2913,7 +2441,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 77.47 83.82 0)
+		(at 205.74 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2921,9 +2449,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "60b7c13d-555c-43b5-814b-280df069025c")
-		(property "Reference" "R17"
-			(at 80.01 82.5499 0)
+		(uuid "5b66e7ca-cce3-43ae-8b8e-8f8b8b873d05")
+		(property "Reference" "R18"
+			(at 210.82 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2933,8 +2461,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "30K"
-			(at 80.01 85.0899 0)
+		(property "Value" "0.2R / 1W"
+			(at 210.82 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2944,8 +2472,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 75.692 83.82 90)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 205.74 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2955,8 +2483,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 77.47 83.82 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2932839.pdf"
+			(at 205.74 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2967,7 +2495,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 77.47 83.82 0)
+			(at 205.74 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2977,8 +2505,8 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" ""
-			(at 77.47 83.82 0)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C2932839.html"
+			(at 205.74 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2988,30 +2516,8 @@
 				)
 			)
 		)
-		(property "DigiKey_Part_Number" ""
-			(at 77.47 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 77.47 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.lcsc.com/product-detail/C2907025.html"
-			(at 77.47 83.82 0)
+		(property "MPN" "HoYH1206-1W-200mR-1%"
+			(at 205.74 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3022,246 +2528,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "a1792d5f-fc16-43a4-ae9f-cc8e688d7be8")
+			(uuid "b9846f7b-44a8-421b-b9f1-6bd82b5d9ec2")
 		)
 		(pin "2"
-			(uuid "fcb57f31-f032-4417-829c-2c6914b9110d")
+			(uuid "63e823c9-8424-427b-9c70-4111ce3c965a")
 		)
 		(instances
 			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5056fa1b-d9e4-43c5-adec-0ed9ff2b3fe6"
-					(reference "R17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "DRV8871DDAR:DRV8871DDAR")
-		(at 194.31 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "62d3451e-98d2-4540-9525-612c937e9eaa")
-		(property "Reference" "U6"
-			(at 194.31 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "DRV8871DDAR"
-			(at 194.31 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "DRV8871DDAR:VREG_LM5017MR_NOPB"
-			(at 194.31 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.31 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 194.31 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MF" "Texas Instruments"
-			(at 194.31 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description_1" "50-V, 3.6-A H-bridge motor driver with integrated current sensing"
-			(at 194.31 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "HSOIC-8 Texas Instruments"
-			(at 194.31 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Price" "None"
-			(at 194.31 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/DRV8871DDAR/Texas+Instruments/view-part/?ref=snap"
-			(at 194.31 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MP" "DRV8871DDAR"
-			(at 194.31 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 194.31 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/DRV8871DDAR/Texas+Instruments/view-part/?ref=eda"
-			(at 194.31 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DigiKey_Part_Number" ""
-			(at 194.31 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 194.31 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.lcsc.com/product-detail/C75864.html"
-			(at 194.31 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "8"
-			(uuid "e2b06c1c-80ed-40c3-acc8-07f17511e47d")
-		)
-		(pin "4"
-			(uuid "afb74da4-b949-4078-9acb-ee6755fe3de7")
-		)
-		(pin "6"
-			(uuid "9e2e1512-65f9-4e73-a34f-a63bb17fede1")
-		)
-		(pin "7"
-			(uuid "19842860-fbbb-4528-98a2-94e185c05668")
-		)
-		(pin "5"
-			(uuid "5f12bd41-e00b-4bab-a8f1-501708315d05")
-		)
-		(pin "3"
-			(uuid "2704fcd4-fd9e-48f5-a9b0-61e4d30dd740")
-		)
-		(pin "2"
-			(uuid "de0400b4-931f-478a-a608-bd1b1573de54")
-		)
-		(pin "9"
-			(uuid "751478b2-73d0-4441-93ca-eaff7d9eea00")
-		)
-		(pin "1"
-			(uuid "4417645d-f3f7-4841-bc68-f25a99242427")
-		)
-		(instances
-			(project "Micromouse"
-				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5056fa1b-d9e4-43c5-adec-0ed9ff2b3fe6"
-					(reference "U6")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -3393,133 +2668,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 157.48 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a55899f1-79b4-4c76-b068-8e5ce5e79157")
-		(property "Reference" "R18"
-			(at 160.02 82.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "30K"
-			(at 160.02 85.0899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 155.702 83.82 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 157.48 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Number" ""
-			(at 157.48 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DigiKey_Part_Number" ""
-			(at 157.48 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 157.48 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.lcsc.com/product-detail/C2907025.html"
-			(at 157.48 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "022c3957-6c0b-430e-b77a-c5f54c7ff664")
-		)
-		(pin "2"
-			(uuid "04bf324f-c7e1-4155-baa6-76f1ea215f41")
-		)
-		(instances
-			(project "Micromouse"
-				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5056fa1b-d9e4-43c5-adec-0ed9ff2b3fe6"
-					(reference "R18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 106.68 49.53 0)
+		(at 95.25 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3527,10 +2677,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c6d802b0-dfe7-4907-9129-8150916bc272")
-		(property "Reference" "C13"
-			(at 110.49 48.2599 0)
+		(uuid "e5d48143-6077-43f0-b875-02faea36c936")
+		(property "Reference" "C14"
+			(at 100.33 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3540,8 +2689,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 110.49 50.7999 0)
+		(property "Value" "10uF"
+			(at 100.33 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3551,8 +2700,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 107.6452 53.34 0)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 95.25 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3562,8 +2711,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 106.68 49.53 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C89632.pdf"
+			(at 95.25 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3574,7 +2723,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 106.68 49.53 0)
+			(at 95.25 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3584,8 +2733,8 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" ""
-			(at 106.68 49.53 0)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C89632.html"
+			(at 95.25 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3595,156 +2744,8 @@
 				)
 			)
 		)
-		(property "DigiKey_Part_Number" ""
-			(at 106.68 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 106.68 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.lcsc.com/product-detail/C1591.html"
-			(at 106.68 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "369973c2-5753-4ebc-97c4-53dddf832291")
-		)
-		(pin "1"
-			(uuid "a5907f25-86b0-4b70-b6ad-824851164af1")
-		)
-		(instances
-			(project "Micromouse"
-				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5056fa1b-d9e4-43c5-adec-0ed9ff2b3fe6"
-					(reference "C13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 120.65 49.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ca9588ce-407b-48e4-87ff-381696ace32f")
-		(property "Reference" "C14"
-			(at 124.46 47.3709 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 124.46 49.9109 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A_HandSolder"
-			(at 121.6152 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 120.65 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 120.65 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Number" ""
-			(at 120.65 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DigiKey_Part_Number" ""
-			(at 120.65 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 120.65 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.lcsc.com/product-detail/C11366.html"
-			(at 120.65 49.53 0)
+		(property "MPN" "CL31B106KBHNNNE"
+			(at 95.25 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3755,141 +2756,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "6efff5a8-db05-42e1-927e-d7e37b56b470")
+			(uuid "44f52960-88d7-4a63-8712-881be046b924")
 		)
 		(pin "2"
-			(uuid "222f0827-33ef-4c32-98b6-89972aa8ae6e")
+			(uuid "438f7323-968d-4ddc-9571-853b9101fe30")
 		)
 		(instances
 			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5056fa1b-d9e4-43c5-adec-0ed9ff2b3fe6"
 					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 200.66 49.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ff1a890b-40d9-4d9d-b794-a2d20ac4f561")
-		(property "Reference" "C16"
-			(at 204.47 47.3709 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 204.47 49.9109 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A_HandSolder"
-			(at 201.6252 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 200.66 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Number" ""
-			(at 200.66 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DigiKey_Part_Number" ""
-			(at 200.66 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 200.66 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.lcsc.com/product-detail/C11366.html"
-			(at 200.66 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ac797299-ea8d-4c42-86bd-2652b45bad2e")
-		)
-		(pin "2"
-			(uuid "a1bde7c0-5d9f-4483-8aa3-924b338324a3")
-		)
-		(instances
-			(project "Micromouse"
-				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5056fa1b-d9e4-43c5-adec-0ed9ff2b3fe6"
-					(reference "C16")
 					(unit 1)
 				)
 			)

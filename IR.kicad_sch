@@ -7,7 +7,7 @@
 	(title_block
 		(title "IR SENSOR CIRCUITS")
 		(date "2026-02-17")
-		(rev "V1.0")
+		(rev "V1.2")
 		(comment 1 "DRAWN BY : KAVINDRA NUGAWELA")
 	)
 	(lib_symbols
@@ -645,7 +645,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.635 1.905) (xy 0.635 -1.905) (xy 0.635 -1.905)
+						(xy 0.635 1.905) (xy 0.635 -1.905)
 					)
 					(stroke
 						(width 0.508)
@@ -669,7 +669,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.635 -0.635) (xy 2.54 -2.54) (xy 2.54 -2.54)
+						(xy 0.635 -0.635) (xy 2.54 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -692,7 +692,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778) (xy 1.27 -1.778)
+						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
 					)
 					(stroke
 						(width 0)
@@ -745,6 +745,7 @@
 		)
 		(symbol "Transistor_FET:BSS138"
 			(pin_names
+				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -976,7 +977,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+						(xy 2.921 0.381) (xy 3.683 0.381)
 					)
 					(stroke
 						(width 0)
@@ -1058,7 +1059,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "MICROMOUSE PCB V1.0"
+	(text "MICROMOUSE PCB V1.2"
 		(exclude_from_sim no)
 		(at 231.394 171.704 0)
 		(effects
@@ -3494,7 +3495,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm"
+		(property "Footprint" "IR_Optics:LED_D5.0mm_Trim_D4"
 			(at 245.11 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -3620,7 +3621,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 113.03 67.945 0)
 			(hide yes)
 			(show_name no)
@@ -4199,7 +4200,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm_Clear"
+		(property "Footprint" "IR_Optics:LED_D5.0mm_Clear_Trim_Q5"
 			(at 106.172 126.746 0)
 			(hide yes)
 			(show_name no)
@@ -4429,7 +4430,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 177.8 70.485 0)
 			(hide yes)
 			(show_name no)
@@ -5010,7 +5011,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 247.65 67.945 0)
 			(hide yes)
 			(show_name no)
@@ -5131,7 +5132,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm_Clear"
+		(property "Footprint" "IR_Optics:LED_D5.0mm_Clear_Trim_Q7"
 			(at 179.832 126.746 0)
 			(hide yes)
 			(show_name no)
@@ -5476,7 +5477,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm"
+		(property "Footprint" "IR_Optics:LED_D5.0mm_Trim_D2"
 			(at 110.49 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5829,7 +5830,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm_Clear"
+		(property "Footprint" "IR_Optics:LED_D5.0mm_Clear_Trim_Q8"
 			(at 212.852 126.746 0)
 			(hide yes)
 			(show_name no)
@@ -6059,7 +6060,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 50.8 67.945 0)
 			(hide yes)
 			(show_name no)
@@ -6637,7 +6638,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm_Clear"
+		(property "Footprint" "IR_Optics:LED_D5.0mm_Clear_Trim_Q6"
 			(at 146.812 126.746 0)
 			(hide yes)
 			(show_name no)
@@ -6752,7 +6753,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm"
+		(property "Footprint" "IR_Optics:LED_D5.0mm_Trim_D1"
 			(at 48.26 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -6993,7 +6994,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm"
+		(property "Footprint" "IR_Optics:LED_D5.0mm_Trim_D3"
 			(at 175.26 48.26 0)
 			(hide yes)
 			(show_name no)

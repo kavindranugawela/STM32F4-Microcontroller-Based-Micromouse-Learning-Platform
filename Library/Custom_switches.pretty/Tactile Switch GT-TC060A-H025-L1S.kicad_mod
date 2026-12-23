@@ -1,0 +1,177 @@
+(footprint "Tactile Switch GT-TC060A-H025-L1S"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 4.8 -4 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ced10f94-1d4d-4b06-b9d6-d6dfa2233d1b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "GT-TC060A-H025-L1S"
+		(at 3.9 3.3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e3efe2fd-f011-47be-a71e-8bbfce90e828")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3d5c561c-4241-408a-be40-8850253292b6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Tactile Switch SPST 160gf 2.5mm SMD (SMT) Tab 6.05mm x 3.5mm Surface Mount"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "beeeb0b1-2145-41ed-aac3-89c0ef6f227e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start 0.8 -2.1)
+		(end 0.8 -1.1)
+		(stroke
+			(width 0.19)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f5112dda-5b29-4c66-ae83-199343d49132")
+	)
+	(fp_line
+		(start 0.8 -2.1)
+		(end 6.95 -2.1)
+		(stroke
+			(width 0.19)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6e592154-82f2-44cf-a031-1169f6c1e7fb")
+	)
+	(fp_line
+		(start 0.8 2.1)
+		(end 0.8 1.1)
+		(stroke
+			(width 0.19)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1105d4e2-9f7f-4575-a36f-1d59730cf03a")
+	)
+	(fp_line
+		(start 0.8 2.1)
+		(end 6.95 2.1)
+		(stroke
+			(width 0.19)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5e1393d4-26b5-4f73-8fec-1c938d170d40")
+	)
+	(fp_line
+		(start 6.95 -2.1)
+		(end 6.95 -1.1)
+		(stroke
+			(width 0.19)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1a92ce24-5d96-4c35-997a-b46537ff586e")
+	)
+	(fp_line
+		(start 6.95 2.1)
+		(end 6.95 1.1)
+		(stroke
+			(width 0.19)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0b303fbd-0b45-4f7e-b80d-9c0b14433543")
+	)
+	(fp_rect
+		(start 1.8 -1)
+		(end 6 1)
+		(stroke
+			(width 0.19)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "3c143f0d-2e33-4134-9cb1-4185543515b4")
+	)
+	(fp_rect
+		(start -1 -2.5)
+		(end 9 2.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "115e4bcc-9da7-4a30-8357-1a2ee65343cf")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.9 5.3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f45c2fb7-34af-4bf2-8dd9-43af45586ff2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0 0)
+		(size 1.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "042938d3-76c3-41f7-a90c-1d3614756a41")
+	)
+	(pad "2" smd rect
+		(at 7.75 0)
+		(size 1.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "4352c582-7197-4db9-81c6-aed3c3ba0f22")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3RD_PARTY}/Custom_switches.3dshapes/G73 button.STEP"
+		(offset
+			(xyz 4 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

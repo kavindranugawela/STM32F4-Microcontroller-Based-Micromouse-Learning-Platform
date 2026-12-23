@@ -84,4 +84,4 @@ Custom symbols, footprints and STEP models are archived in `Library`. Install th
 - [Front copper and silkscreen](docs/images/pcb/pcb-front.svg) · [Back copper and silkscreen](docs/images/pcb/pcb-back.svg)
 - [V1.2 design checks and remaining warnings](docs/hardware/V1.2-validation.md)
 
-V1.2 passes ERC and has zero DRC errors, zero unconnected items and zero schematic-to-PCB mismatches. **54 placement and silkscreen warnings remain**, including the IR/header courtyard interactions and the R24/SW2 courtyard overlap. Load, thermal and fault testing remain to be completed.
+V1.2 passes ERC and has zero DRC errors, zero unconnected items and zero schematic-to-PCB mismatches. **54 placement and silkscreen warnings remain**, including the IR/header courtyard interactions and the R24/SW2 courtyard overlap. Board fabrication and hardware testing are pending. Stitching wires remain to be implemented.

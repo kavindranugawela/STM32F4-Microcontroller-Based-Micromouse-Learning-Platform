@@ -4,14 +4,13 @@
 
 | Version | Main changes | Status |
 |---|---|---|
-| [V1.2.1](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.2.1) | Symmetric staggered GND stitching vias and learning-focused documentation | Latest release |
-| [V1.2](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.2) | Added BMS and magnetometer, updated motor driver, component placement and routing | Previous release |
+| [V1.2](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.2) | Added BMS and magnetometer, updated motor driver, component placement and routing | Latest release |
 | [V1.1](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.1) | Single-sided SMT components, improved placement and routing | Previous release |
 | [V1.0](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.0) | Initial repository and original PCB | First release |
 
 [All releases](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases) · [V1.1 source](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/tree/v1.1) · [V1.0 source](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/tree/v1.0)
 
-## V1.2.1
+## V1.2
 
 The **70 × 100 mm** STM32F411 platform is for learning PCB design, electronics, sensors and sensor fusion. Component and footprint choices prioritize approachable SMT soldering, easy assembly and straightforward implementation. It is not intended for competitive micromouse use.
 
@@ -23,15 +22,9 @@ SMT components occupy the front face. The IR emitters and receivers are fitted o
 
 | Front | Back |
 |---|---|
-| ![V1.2.1 front 3D PCB render](docs/images/pcb/pcb-top-3d.png) | ![V1.2.1 back 3D PCB render](docs/images/pcb/pcb-bottom-3d.png) |
+| ![V1.2 front 3D PCB render](docs/images/pcb/pcb-top-3d.png) | ![V1.2 back 3D PCB render](docs/images/pcb/pcb-bottom-3d.png) |
 
-![V1.2.1 angled 3D PCB render](docs/images/pcb/pcb-isometric-3d.png)
-
-### Ground-plane stitching
-
-**25 additional GND stitching vias** join the top and bottom ground planes with solid connections. Each via uses a **0.7 mm diameter and 0.3 mm drill**.
-
-The pattern starts at the bottom and uses staggered rows with **10 mm horizontal pitch**, **5 mm alternate-row offset** and **8.66 mm row spacing**. Positions are mirrored about the centerline. Where either side lacks clearance or ground copper on both faces, both corresponding positions are skipped.
+![V1.2 angled 3D PCB render](docs/images/pcb/pcb-isometric-3d.png)
 
 ### Power and battery management
 
@@ -89,6 +82,6 @@ Custom symbols, footprints and STEP models are archived in `Library`. Install th
 - [STM32CubeIDE Setup Guide v5.0 — PDF](docs/STM32CubeIDE-Setup-Guide-v5.0.pdf) · [Editable Word document](STM32CubeIDE%20Setup%20Guide.docx)
 - [KiCad project](Micromouse.kicad_pro) · [PCB layout](Micromouse.kicad_pcb)
 - [Front copper and silkscreen](docs/images/pcb/pcb-front.svg) · [Back copper and silkscreen](docs/images/pcb/pcb-back.svg)
-- [V1.2.1 design checks and remaining warnings](docs/hardware/V1.2.1-validation.md)
+- [V1.2 design checks and remaining warnings](docs/hardware/V1.2-validation.md)
 
-V1.2.1 passes ERC and has zero DRC errors, zero unconnected items and zero schematic-to-PCB mismatches. **54 placement and silkscreen warnings remain**, including the IR/header courtyard interactions and the R24/SW2 courtyard overlap. Board fabrication and hardware testing are pending.
+V1.2 passes ERC and has zero DRC errors, zero unconnected items and zero schematic-to-PCB mismatches. **54 placement and silkscreen warnings remain**, including the IR/header courtyard interactions and the R24/SW2 courtyard overlap. Board fabrication and hardware testing are pending.

@@ -7,7 +7,7 @@
 	(title_block
 		(title "DUAL MOTOR DRIVER (DRV8411)")
 		(date "2026-02-17")
-		(rev "V1.3")
+		(rev "V1.3.1")
 		(comment 1 "DRAWN BY : KAVINDRA NUGAWELA")
 	)
 	(lib_symbols
@@ -1105,7 +1105,7 @@
 		)
 		(uuid "e1673861-438a-4f53-bbdf-ca4367564903")
 	)
-	(text "MICROMOUSE PCB V1.3"
+	(text "MICROMOUSE PCB V1.3.1"
 		(exclude_from_sim no)
 		(at 234.188 172.466 0)
 		(effects

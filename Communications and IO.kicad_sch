@@ -7,7 +7,7 @@
 	(title_block
 		(title "COMMUNICATIONS AND I/O")
 		(date "2026-02-17")
-		(rev "V1.3")
+		(rev "V1.3.1")
 		(comment 1 "DRAWN BY : KAVINDRA NUGAWELA")
 	)
 	(lib_symbols
@@ -667,515 +667,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector:Conn_01x10_Pin"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x10_Pin"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x10, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x10_Pin_1_1"
-				(rectangle
-					(start 0.8636 10.287)
-					(end 0 10.033)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 7.747)
-					(end 0 7.493)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -7.493)
-					(end 0 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -10.033)
-					(end 0 -10.287)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -12.573)
-					(end 0 -12.827)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 10.16) (xy 0.8636 10.16)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 7.62) (xy 0.8636 7.62)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 5.08) (xy 0.8636 5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 0.8636 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0.8636 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -5.08) (xy 0.8636 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -7.62) (xy 0.8636 -7.62)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -10.16) (xy 0.8636 -10.16)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -12.7) (xy 0.8636 -12.7)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 5.08 10.16 180)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 7.62 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 5.08 180)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 180)
-					(length 3.81)
-					(name "Pin_7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -7.62 180)
-					(length 3.81)
-					(name "Pin_8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -10.16 180)
-					(length 3.81)
-					(name "Pin_9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -12.7 180)
-					(length 3.81)
-					(name "Pin_10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3904,7 +3395,7 @@
 		)
 		(uuid "5151eb73-5196-4187-96f7-3ede8de7fc2b")
 	)
-	(text "MICROMOUSE PCB V1.3"
+	(text "MICROMOUSE PCB V1.3.1"
 		(exclude_from_sim no)
 		(at 230.124 172.72 0)
 		(effects
@@ -4137,14 +3628,6 @@
 		(uuid "0b14972a-0b8f-4d15-b3d2-539962d02eee")
 	)
 	(no_connect
-		(at 62.23 59.69)
-		(uuid "0c904e15-244e-4e0f-97cf-a99385408e06")
-	)
-	(no_connect
-		(at 62.23 62.23)
-		(uuid "42197136-ab7f-486a-b181-981f1546525f")
-	)
-	(no_connect
 		(at 224.79 74.93)
 		(uuid "4cb3b7d7-3647-449b-b600-668eddf40cb9")
 	)
@@ -4157,20 +3640,8 @@
 		(uuid "8fa5c9eb-e3bb-4281-96ff-178646073d51")
 	)
 	(no_connect
-		(at 62.23 49.53)
-		(uuid "bec128f8-ec37-4010-b07e-f00097747639")
-	)
-	(no_connect
-		(at 62.23 52.07)
-		(uuid "bf814c22-557b-436a-834c-4ef7186d5716")
-	)
-	(no_connect
 		(at 224.79 62.23)
 		(uuid "ca7a6765-c9cb-4ed5-9685-93ce9fbb51b6")
-	)
-	(no_connect
-		(at 62.23 57.15)
-		(uuid "da999c74-c819-498a-a645-f7c345c0da3d")
 	)
 	(wire
 		(pts
@@ -4265,16 +3736,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 34.29) (xy 73.66 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d58b432-280f-445e-9619-1e0d4369558c")
-	)
-	(wire
-		(pts
 			(xy 245.11 133.35) (xy 251.46 133.35)
 		)
 		(stroke
@@ -4295,26 +3756,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 41.91) (xy 87.63 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12ac42b1-fc07-436d-9b52-2553c60bd80c")
-	)
-	(wire
-		(pts
-			(xy 87.63 46.99) (xy 88.9 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12f9a170-a819-4617-95f3-789f7bfef82d")
-	)
-	(wire
-		(pts
 			(xy 251.46 143.51) (xy 251.46 146.05)
 		)
 		(stroke
@@ -4332,16 +3773,6 @@
 			(type default)
 		)
 		(uuid "1744700f-987a-4286-9b8e-98f23e20d879")
-	)
-	(wire
-		(pts
-			(xy 73.66 39.37) (xy 62.23 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1807c51a-33ad-41bf-8bd9-08873ebf6c34")
 	)
 	(wire
 		(pts
@@ -4698,16 +4129,6 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 44.45) (xy 68.58 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61962430-d0ac-4aa8-9424-397f30ca07d0")
-	)
-	(wire
-		(pts
 			(xy 100.33 101.6) (xy 102.87 101.6)
 		)
 		(stroke
@@ -4908,16 +4329,6 @@
 		)
 		(uuid "821c1ef9-e955-4c38-abfb-db508acf5559")
 	)
-	(wire
-		(pts
-			(xy 76.2 59.69) (xy 74.93 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82b349fe-04ee-4ed0-93ef-9e48f57f0137")
-	)
 	(polyline
 		(pts
 			(xy 38.1 190.5) (xy 171.45 190.5)
@@ -4948,16 +4359,6 @@
 			(type default)
 		)
 		(uuid "852d3010-b1f4-40fa-a548-404d3e4bd88a")
-	)
-	(wire
-		(pts
-			(xy 62.23 54.61) (xy 74.93 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85d0b9a8-114e-42ea-83b2-67df389e5d9f")
 	)
 	(wire
 		(pts
@@ -5103,16 +4504,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 34.29) (xy 73.66 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a00b5a66-51a7-4b0c-b416-cfac533c9c8b")
-	)
-	(wire
-		(pts
 			(xy 111.76 50.8) (xy 115.57 50.8)
 		)
 		(stroke
@@ -5222,16 +4613,6 @@
 			(type default)
 		)
 		(uuid "aef1d014-a5d5-471f-bc28-cc57a4a4e0b6")
-	)
-	(wire
-		(pts
-			(xy 62.23 46.99) (xy 68.58 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b19aab8c-22ec-4a7f-b23a-a809bb9933d8")
 	)
 	(wire
 		(pts
@@ -5530,16 +4911,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 41.91) (xy 62.23 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e62be8f8-cbe1-4a56-9d16-93dc5f2349d4")
-	)
-	(wire
-		(pts
 			(xy 132.08 43.18) (xy 132.08 52.07)
 		)
 		(stroke
@@ -5577,16 +4948,6 @@
 			(type default)
 		)
 		(uuid "eb6139ff-0029-41dc-aef5-391667963577")
-	)
-	(wire
-		(pts
-			(xy 74.93 54.61) (xy 74.93 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed0faa29-322c-4867-b923-81b8de545e71")
 	)
 	(wire
 		(pts
@@ -5741,17 +5102,6 @@
 		)
 		(uuid "100903bb-a204-4741-9213-b0650d58ecd2")
 	)
-	(hierarchical_label "SCL_I2CBUS1"
-		(shape input)
-		(at 68.58 44.45 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "172fec1c-7b7e-4592-b8e4-a56673639c02")
-	)
 	(hierarchical_label "LED_RED"
 		(shape input)
 		(at 82.55 168.91 0)
@@ -5818,28 +5168,6 @@
 		)
 		(uuid "6826408d-7db5-42da-b2ce-0e886b38773e")
 	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 88.9 46.99 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6b1f741f-7577-4124-b5f3-682f80e695a0")
-	)
-	(hierarchical_label "SDA_I2CBUS1"
-		(shape input)
-		(at 68.58 46.99 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "779c580b-5753-4d9b-806b-6155811cb4cb")
-	)
 	(hierarchical_label "BTN_3"
 		(shape output)
 		(at 158.75 167.64 0)
@@ -5861,17 +5189,6 @@
 			(justify left)
 		)
 		(uuid "8172b099-6e17-45de-8f56-17f32261245c")
-	)
-	(hierarchical_label "+3V3"
-		(shape input)
-		(at 76.2 34.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "82872cc5-98b2-42ad-9749-51a84b401200")
 	)
 	(hierarchical_label "+3V3"
 		(shape input)
@@ -6026,17 +5343,6 @@
 			(justify left)
 		)
 		(uuid "da8df2c5-c0ed-4a95-b042-b3377c59ee3b")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 76.2 59.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dc6a5ac6-8ff6-4f6a-81b6-27733599e218")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -7400,140 +6706,6 @@
 			(project "Micromouse"
 				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
 					(reference "C24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x10_Pin")
-		(at 57.15 52.07 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "71e963d2-4d70-491d-914c-ef5e7f361a35")
-		(property "Reference" "J4"
-			(at 58.928 32.512 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "MPU-9250 CONN"
-			(at 63.754 35.306 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical"
-			(at 57.15 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x10, script generated"
-			(at 57.15 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DigiKey_Part_Number" ""
-			(at 57.15 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 57.15 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7d0119f2-2736-4ae6-a048-ea364a26a4b5")
-		)
-		(pin "1"
-			(uuid "c81f9ffc-96bb-48c8-8c80-b1ab6252a31d")
-		)
-		(pin "4"
-			(uuid "7ebbf5e2-3cab-49a0-8b80-846dff93cf05")
-		)
-		(pin "7"
-			(uuid "28520c40-db7c-4cc8-88be-9e9fe478ddfa")
-		)
-		(pin "9"
-			(uuid "d4a76d1d-f075-429d-9c4c-274ee9a49107")
-		)
-		(pin "6"
-			(uuid "a32c408f-8d39-4ad6-9667-afd7ac99e6ae")
-		)
-		(pin "10"
-			(uuid "9041582f-e160-4135-971d-cfa56e61f1d6")
-		)
-		(pin "3"
-			(uuid "452068ca-6e53-46c7-ba4b-57233bf0f92b")
-		)
-		(pin "5"
-			(uuid "03886b0e-21ff-42a3-be94-e47961ace29f")
-		)
-		(pin "8"
-			(uuid "845cd5a5-177c-42fe-bf32-04086e570637")
-		)
-		(instances
-			(project "Micromouse"
-				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/5eb78848-6554-4478-8734-941645631b1e"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-			(project "Communication and Devices"
-				(path "/52daab9d-0f1d-41e1-ada4-c2c185e89d67"
-					(reference "J4")
 					(unit 1)
 				)
 			)

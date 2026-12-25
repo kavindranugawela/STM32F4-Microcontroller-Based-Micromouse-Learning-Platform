@@ -1,6 +1,6 @@
-# V1.3 sensor breakouts
+# V1.3.1 sensor breakouts
 
-**Before assembly** the [host](../Micromouse.kicad_pcb) still uses 3.00 mm pitch. These tabs use 2.54 mm. The outer contacts differ by 1.38 mm when centered. Update and check the four host footprints before ordering a matched set.
+The [host](../Micromouse.kicad_pcb) and sensor tabs use a 2.54 mm pitch. Fit each board from below and solder on the outside. The lower sheet names identify panel copies. Follow the host port table for assembly.
 
 ## Edit two layouts
 
@@ -8,8 +8,8 @@ Use the [source board](Sensor-Breakouts.kicad_pcb) with the [shared optical sche
 
 | Edit this board | Lower copy | Host ports | Fabrication columns |
 | --- | --- | --- | --- |
-| Top left J16, front right | J14, left | J12 and J10 | Odd rows 1 and 3, even rows 2 |
-| Top right J15, front left | J17, right | J11 and J13 | Odd rows 2, even rows 1 and 3 |
+| Top left J16, front right | J14, left | J12 and J13 | Odd rows 1 and 3, even rows 2 |
+| Top right J15, front left | J17, right | J11 and J10 | Odd rows 2, even rows 1 and 3 |
 
 ### Sync and export in one step
 
@@ -21,7 +21,7 @@ Keep the tab anchors, outlines, sheet names and 23.7 mm row spacing fixed. Apply
 
 ## Layout and fit
 
-Each body measures 24.9 Ã— 14.5 mm. The centered front slots give a nominal 2.8 mm gap between the two front modules, 45.8 mm receiver spacing and 0.8 mm clearance at the side corners. Verify fit with unpopulated samples. Keep the emitter above the receiver. The ToF sensor is 6.6 mm farther inboard and rotates 180 degrees between layouts. Check the zone orientation in firmware.
+Each body measures 24.9 Ã— 14.5 mm. Mount type B on J10 and J11 and type A on J12 and J13. Side IR pairs face rearward. Verify fit with unpopulated samples. Keep the emitter above the receiver. The ToF sensor is 6.6 mm farther inboard and rotates 180 degrees between layouts. Check the zone orientation in firmware.
 
 The 20.8 ? 4.2 mm tab carries seven 1.8 ? 3.1 mm rectangular pads on 2.54 mm centers. Each plated 0.9 mm hole is centered in its pad. Copper stops 0.5 mm from the tab tip. The extra 1 mm of tab height projects above the host after insertion. Check mechanical clearance before assembly.
 

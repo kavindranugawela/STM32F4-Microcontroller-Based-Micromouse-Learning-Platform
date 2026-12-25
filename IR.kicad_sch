@@ -7,314 +7,314 @@
 	(title_block
 		(title "SENSOR PORTS AND EMITTER DRIVERS")
 		(date "2026-02-17")
-		(rev "V1.3")
+		(rev "V1.3.1")
 		(comment 1 "DRAWN BY : KAVINDRA NUGAWELA")
 	)
 	(lib_symbols
-(symbol "Connector_Generic:Conn_01x07"
-		(pin_names
-			(offset 1.016)
-			(hide yes)
+		(symbol "Connector_Generic:Conn_01x07"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x07"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x07_1_1"
+				(rectangle
+					(start -1.27 8.89)
+					(end 1.27 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 7.747)
+					(end 0 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
 		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "J"
-			(at 0 10.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x07"
-			(at 0 -10.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "connector"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "Conn_01x07_1_1"
-			(rectangle
-				(start -1.27 8.89)
-				(end 1.27 -8.89)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(rectangle
-				(start -1.27 7.747)
-				(end 0 7.493)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 5.207)
-				(end 0 4.953)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 2.667)
-				(end 0 2.413)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 0.127)
-				(end 0 -0.127)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 -2.413)
-				(end 0 -2.667)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 -4.953)
-				(end 0 -5.207)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 -7.493)
-				(end 0 -7.747)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(pin passive line
-				(at -5.08 7.62 0)
-				(length 3.81)
-				(name "Pin_1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 5.08 0)
-				(length 3.81)
-				(name "Pin_2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 2.54 0)
-				(length 3.81)
-				(name "Pin_3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 0 0)
-				(length 3.81)
-				(name "Pin_4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -2.54 0)
-				(length 3.81)
-				(name "Pin_5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -5.08 0)
-				(length 3.81)
-				(name "Pin_6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -7.62 0)
-				(length 3.81)
-				(name "Pin_7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
-(symbol "Device:R"
+		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
 			)
@@ -454,7 +454,7 @@
 			)
 			(embedded_fonts no)
 		)
-(symbol "Transistor_FET:BSS138"
+		(symbol "Transistor_FET:BSS138"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -768,142 +768,3054 @@
 				)
 			)
 			(embedded_fonts no)
-		))
-(polyline (pts (xy 15.24 22.86) (xy 144.78 22.86)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "57911e01-c61b-44ac-8bae-381415efa231"))
-(polyline (pts (xy 144.78 22.86) (xy 144.78 81.28)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "00220032-ec09-46ca-80a0-c9ce303d9da9"))
-(polyline (pts (xy 144.78 81.28) (xy 15.24 81.28)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "1b23d993-a09b-4bc8-9d8b-a52963cb49bd"))
-(polyline (pts (xy 15.24 81.28) (xy 15.24 22.86)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "f1b2fb3e-2238-487a-9541-4136fcaa229a"))
-(text "LEFT   /   I2C2" (exclude_from_sim no) (at 80.01 20.32 0) (effects (font (size 2.54 2.54) (color 0 0 194 1)) (justify bottom)) (uuid "34b3476d-cd8e-429e-a438-84dcb407a51f"))
-(symbol(lib_id "Connector_Generic:Conn_01x07")(at 124.46 45.72 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "9374964f-c18a-425c-99f4-0c77f006f44d")(property "Reference" "J10" (at 128.46 43.72 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "Slot L" (at 128.46 46.26 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "ToF_Breakouts:Slot_1x07_P3.00mm" (at 129.54 49.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 129.54 52.07 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "" (at 129.54 54.61 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "Slot L" (at 129.54 57.15 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "b4240dd4-5601-4563-908f-6371762b6faa"))(pin "2"(uuid "db0d24a6-916c-43e9-b7cf-e40404335b0b"))(pin "3"(uuid "e80f8cf8-7bf2-46b0-9e6f-0343eccb9b17"))(pin "4"(uuid "cb837a2a-60ee-4088-87fa-34f59abcece4"))(pin "5"(uuid "f5c98ee3-b355-40d7-8448-131e6f886b5f"))(pin "6"(uuid "ec6df2c4-bc6c-4173-8197-f5cd1a6b84f8"))(pin "7"(uuid "c2c35463-95bd-4c33-8cae-729d15cadf3d"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "J10")(unit 1)))))
-(hierarchical_label "SUPPLY" (shape input) (at 111.76 38.1 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ea9ac254-7ebb-4c57-a9f6-d54c7b73f6f5"))
-(wire (pts (xy 111.76 38.1) (xy 119.38 38.1)) (stroke (width 0) (type default)) (uuid "0fd72e51-cc15-45b0-95f1-66abe33669b6"))
-(hierarchical_label "RETURN" (shape input) (at 111.76 40.64 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0ede620b-e93d-4fd0-b99a-63f1b30a3360"))
-(wire (pts (xy 111.76 40.64) (xy 119.38 40.64)) (stroke (width 0) (type default)) (uuid "c285d194-9111-46c7-b48b-10b9483a9294"))
-(hierarchical_label "SDA_I2CBUS2" (shape bidirectional) (at 111.76 43.18 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "9219e498-7182-44b6-8c31-19967d544ddb"))
-(wire (pts (xy 111.76 43.18) (xy 119.38 43.18)) (stroke (width 0) (type default)) (uuid "556962ed-430d-4aec-a514-943a5bbbe184"))
-(hierarchical_label "SCL_I2CBUS2" (shape bidirectional) (at 111.76 45.72 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0e07d78d-3a00-4ed3-a0a4-36ffe4e6731e"))
-(wire (pts (xy 111.76 45.72) (xy 119.38 45.72)) (stroke (width 0) (type default)) (uuid "e9b15088-ccfd-45a4-98d0-fd1b0f5ef892"))
-(hierarchical_label "SIDE_HOLD" (shape bidirectional) (at 111.76 48.26 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "add681b1-b16a-41bd-afd4-b99e491aba33"))
-(wire (pts (xy 111.76 48.26) (xy 119.38 48.26)) (stroke (width 0) (type default)) (uuid "1c35c8e2-d205-430d-998e-10ff13d814ae"))
-(hierarchical_label "L_Receiver" (shape input) (at 111.76 53.34 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "76ca8772-8008-4b0e-a5c6-8a2c26f74ee6"))
-(wire (pts (xy 111.76 53.34) (xy 119.38 53.34)) (stroke (width 0) (type default)) (uuid "3b8683ee-9b9d-4faf-965d-aa8a89466795"))
-(hierarchical_label "L_Emiiter" (shape input) (at 36.83 55.88 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f793f1b7-98fb-4376-a400-e248f665ae8c"))
-(symbol(lib_id "Device:R")(at 46.99 55.88 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "38e75ce7-295c-47c5-a35f-43a0650d88f4")(property "Reference" "R3" (at 49.53 49.53 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "100R" (at 49.53 52.07 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" (at 41.91 53.87 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 41.91 56.41 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "https://www.lcsc.com/product-detail/C105588.html" (at 41.91 58.95 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "100R" (at 41.91 61.49 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "9bf960e9-eb65-42e9-a771-a792b27666f0"))(pin "2"(uuid "824c896c-249c-49c7-b072-a99bb7f4ea41"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "R3")(unit 1)))))
-(wire (pts (xy 36.83 55.88) (xy 43.18 55.88)) (stroke (width 0) (type default)) (uuid "c35b60fd-8ce3-47aa-af92-42188e5d6fc4"))
-(wire (pts (xy 50.8 55.88) (xy 58.42 55.88)) (stroke (width 0) (type default)) (uuid "1acbe418-ff9b-42d7-b149-d830c9a1ab0d"))
-(wire (pts (xy 58.42 55.88) (xy 66.04 55.88)) (stroke (width 0) (type default)) (uuid "4615ca1f-cc33-4bdd-987b-2c3d5d1f2ddc"))
-(junction (at 58.42 55.88) (diameter 0) (color 0 0 0 0) (uuid "3d6c530a-587f-4fab-9234-d0355116a78b"))
-(label "L_G" (at 58.42 55.88 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b697e044-b161-4474-8159-ba6d47ab2cbf"))
-(symbol(lib_id "Transistor_FET:BSS138")(at 71.12 55.88 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "9390b014-8320-4f10-aa29-a20a42e045dd")(property "Reference" "Q1" (at 77.47 55.88 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "AO3400A" (at 77.47 58.42 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 77.47 59.69 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 77.47 62.23 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "https://www.lcsc.com/product-detail/C5224194.html" (at 77.47 64.77 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "AO3400A" (at 77.47 67.31 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "8a8eba24-c1c7-4bb4-9455-77d475de6afa"))(pin "2"(uuid "2db8667c-2b86-46bb-8918-89c33bfbc73a"))(pin "3"(uuid "f46d011c-7ff1-4333-b426-f9465dfcf227"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "Q1")(unit 1)))))
-(symbol(lib_id "Device:R")(at 58.42 64.77 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "329fd228-ce48-45a1-aad2-3d42718a2937")(property "Reference" "R2" (at 60.96 63.5 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10K" (at 60.96 66.04 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" (at 60.96 68.58 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 60.96 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "https://www.lcsc.com/product-detail/C98220.html" (at 60.96 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "10K" (at 60.96 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "4e88cdac-203e-4e8b-8eb9-1b0253792586"))(pin "2"(uuid "39d6a3e5-1ae7-4122-89fc-f422bd144d0b"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "R2")(unit 1)))))
-(wire (pts (xy 58.42 55.88) (xy 58.42 60.96)) (stroke (width 0) (type default)) (uuid "18b97cf5-ab3a-42d6-818e-5be0e134b490"))
-(wire (pts (xy 58.42 68.58) (xy 73.66 68.58)) (stroke (width 0) (type default)) (uuid "0476ebb6-2edd-4ab0-ad46-e4dc8e927cc1"))
-(wire (pts (xy 73.66 68.58) (xy 73.66 60.96)) (stroke (width 0) (type default)) (uuid "d1845cdd-e966-439c-a2ee-254286e6084e"))
-(label "RETURN" (at 73.66 68.58 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c51c0dcc-9cb8-4c26-bab7-016d6ae6a0a9"))
-(wire (pts (xy 73.66 50.8) (xy 119.38 50.8)) (stroke (width 0) (type default)) (uuid "60c89391-11b2-4737-8a1d-3c153b54ccb3"))
-(label "L_K" (at 76.2 50.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fd1f824e-f28f-4b89-b155-c111ef1d6b91"))
-(text "IR gate drive" (exclude_from_sim no) (at 22.86 33.02 0) (effects (font (size 1.778 1.778) (color 0 0 194 1)) (justify left top)) (uuid "943947a2-5c82-4905-bd0f-88b44c318b93"))
-(polyline (pts (xy 152.4 22.86) (xy 281.94 22.86)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "b3397425-a5be-46fb-8997-5666ac2e6c85"))
-(polyline (pts (xy 281.94 22.86) (xy 281.94 81.28)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "fa385ae5-99b5-4b56-b1eb-97dba363fb45"))
-(polyline (pts (xy 281.94 81.28) (xy 152.4 81.28)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "8f2f0c6a-b1c5-46c7-a874-f07ecf84bdbb"))
-(polyline (pts (xy 152.4 81.28) (xy 152.4 22.86)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "64b36b89-ddd1-4d26-9256-34390c9fe114"))
-(text "FRONT LEFT   /   I2C2" (exclude_from_sim no) (at 217.17 20.32 0) (effects (font (size 2.54 2.54) (color 0 0 194 1)) (justify bottom)) (uuid "56f1312a-2977-41dc-ad67-dc29f258bc0e"))
-(symbol(lib_id "Connector_Generic:Conn_01x07")(at 261.62 45.72 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "bd190e65-730f-405f-9d34-f3cef5c6b5be")(property "Reference" "J11" (at 265.62 43.72 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "Slot FL" (at 265.62 46.26 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "ToF_Breakouts:Slot_1x07_P3.00mm" (at 266.7 49.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 266.7 52.07 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "" (at 266.7 54.61 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "Slot FL" (at 266.7 57.15 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "b227e94b-5255-4e48-b124-f28e830036b9"))(pin "2"(uuid "825e2668-e8e0-4f6c-bec0-5eca4edbab7a"))(pin "3"(uuid "6fade8f6-4915-4ffb-b535-6942b2442816"))(pin "4"(uuid "1cc0260b-b783-4d1a-81f9-d11d89e0beff"))(pin "5"(uuid "db7cab5d-4eea-478e-af6f-e584b3158b2f"))(pin "6"(uuid "da2fd2b2-0ee1-4e5d-9f63-d8b607b8ed7a"))(pin "7"(uuid "ad2b7db9-c995-436f-a3bb-f71623f3a494"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "J11")(unit 1)))))
-(hierarchical_label "SUPPLY" (shape input) (at 248.92 38.1 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c1952a97-76af-4d5b-8268-7318ff5914b9"))
-(wire (pts (xy 248.92 38.1) (xy 256.54 38.1)) (stroke (width 0) (type default)) (uuid "dd87a356-f23c-483c-a29e-46f870912455"))
-(hierarchical_label "RETURN" (shape input) (at 248.92 40.64 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "295cb201-f91a-4c43-bb6b-ce0215b40dcd"))
-(wire (pts (xy 248.92 40.64) (xy 256.54 40.64)) (stroke (width 0) (type default)) (uuid "d50a9f74-df34-4b68-9cd3-8bcd5406a6bf"))
-(hierarchical_label "SDA_I2CBUS2" (shape bidirectional) (at 248.92 43.18 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5777042d-d9f6-4e2e-b8b0-0800022f881e"))
-(wire (pts (xy 248.92 43.18) (xy 256.54 43.18)) (stroke (width 0) (type default)) (uuid "be6cab18-052d-4044-89b7-1631d50e991c"))
-(hierarchical_label "SCL_I2CBUS2" (shape bidirectional) (at 248.92 45.72 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "97cfb649-ec0b-4643-b5b4-770c792c1a4c"))
-(wire (pts (xy 248.92 45.72) (xy 256.54 45.72)) (stroke (width 0) (type default)) (uuid "b427e2a3-5b70-49d3-b62e-f71491fc03a1"))
-(hierarchical_label "RETURN" (shape input) (at 248.92 48.26 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "631104cd-5b35-4848-93a0-373137f6dbc4"))
-(wire (pts (xy 248.92 48.26) (xy 256.54 48.26)) (stroke (width 0) (type default)) (uuid "b69850ef-baa5-4e69-8a25-4758079c4e18"))
-(hierarchical_label "FL_Receiver" (shape input) (at 248.92 53.34 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a7f486a5-ee54-4c15-9a81-48e0a3fa8a8f"))
-(wire (pts (xy 248.92 53.34) (xy 256.54 53.34)) (stroke (width 0) (type default)) (uuid "d6629b71-fcd9-42d1-8998-56008e0e20b4"))
-(hierarchical_label "FL_Emiiter" (shape input) (at 173.99 55.88 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0671629b-4224-4b16-94dd-30fb0b1a2a9b"))
-(symbol(lib_id "Device:R")(at 184.15 55.88 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "0bf81321-583a-4678-a58a-d9f4b1a5c6aa")(property "Reference" "R4" (at 186.69 49.53 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "100R" (at 186.69 52.07 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" (at 179.07 53.87 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 179.07 56.41 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "https://www.lcsc.com/product-detail/C105588.html" (at 179.07 58.95 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "100R" (at 179.07 61.49 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "9c444d13-c2d8-49d0-b2bc-f7a2c31bb90b"))(pin "2"(uuid "8add550a-f1ac-4ea2-b8ac-4cf1d683e43c"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "R4")(unit 1)))))
-(wire (pts (xy 173.99 55.88) (xy 180.34 55.88)) (stroke (width 0) (type default)) (uuid "d34ff041-9c6f-4f1a-ba34-cd2b694f821e"))
-(wire (pts (xy 187.96 55.88) (xy 195.58 55.88)) (stroke (width 0) (type default)) (uuid "400c7d87-86d3-4dda-af3b-74951503c8c6"))
-(wire (pts (xy 195.58 55.88) (xy 203.2 55.88)) (stroke (width 0) (type default)) (uuid "70309bd3-a244-4854-8649-e26d7471d50c"))
-(junction (at 195.58 55.88) (diameter 0) (color 0 0 0 0) (uuid "2a368125-5239-4e15-93a3-94f3fa262d46"))
-(label "FL_G" (at 195.58 55.88 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a1d64c0d-fa01-4096-a50e-d91d0581df2d"))
-(symbol(lib_id "Transistor_FET:BSS138")(at 208.28 55.88 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "1d7bf8e4-57e9-4b7f-ab3f-d20ff288d014")(property "Reference" "Q2" (at 214.63 55.88 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "AO3400A" (at 214.63 58.42 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 214.63 59.69 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 214.63 62.23 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "https://www.lcsc.com/product-detail/C5224194.html" (at 214.63 64.77 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "AO3400A" (at 214.63 67.31 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "9717d015-e216-4fbb-8428-c3696ff8baeb"))(pin "2"(uuid "7538cd06-1287-4805-8fb0-bd421cae8e8b"))(pin "3"(uuid "15e3026a-0b39-4073-be51-7ad5db3886ee"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "Q2")(unit 1)))))
-(symbol(lib_id "Device:R")(at 195.58 64.77 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "893b28db-7fbf-4d87-a149-21d4ea34978a")(property "Reference" "R5" (at 198.12 63.5 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10K" (at 198.12 66.04 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" (at 198.12 68.58 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 198.12 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "https://www.lcsc.com/product-detail/C98220.html" (at 198.12 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "10K" (at 198.12 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "ac3bbba7-9d5f-43ae-9cfe-1b90f1aef78f"))(pin "2"(uuid "4d1d2c7a-4098-43bf-addc-f5cb14c2e849"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "R5")(unit 1)))))
-(wire (pts (xy 195.58 55.88) (xy 195.58 60.96)) (stroke (width 0) (type default)) (uuid "b5de4e7f-b416-4b28-9df3-0eb7d90406c1"))
-(wire (pts (xy 195.58 68.58) (xy 210.82 68.58)) (stroke (width 0) (type default)) (uuid "0a16e268-a152-4342-b8fd-c0889619d2fd"))
-(wire (pts (xy 210.82 68.58) (xy 210.82 60.96)) (stroke (width 0) (type default)) (uuid "0ba26ec8-758e-4371-a8f6-c7baa27b2065"))
-(label "RETURN" (at 210.82 68.58 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4dea2b3e-aa83-4b90-acf0-d3e9940e0cd8"))
-(wire (pts (xy 210.82 50.8) (xy 256.54 50.8)) (stroke (width 0) (type default)) (uuid "677f7676-7c31-4a01-95db-67718a087d37"))
-(label "FL_K" (at 213.36 50.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1fe9fb6a-cca9-4882-93a4-1a2b35914d2a"))
-(text "IR gate drive" (exclude_from_sim no) (at 160.02 33.02 0) (effects (font (size 1.778 1.778) (color 0 0 194 1)) (justify left top)) (uuid "14aefc97-50bb-4245-923b-d815fdb544ff"))
-(polyline (pts (xy 15.24 93.98) (xy 144.78 93.98)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "4492e3a5-ac9d-49a1-b60a-dc1ff272af1b"))
-(polyline (pts (xy 144.78 93.98) (xy 144.78 152.4)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "b8eaf085-dad4-42f1-9210-86a6d96ad28c"))
-(polyline (pts (xy 144.78 152.4) (xy 15.24 152.4)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "10a62695-b941-40fe-80c4-b5e9c2c699b4"))
-(polyline (pts (xy 15.24 152.4) (xy 15.24 93.98)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "251bd3e2-1b2f-454c-958b-54dff2391c0a"))
-(text "FRONT RIGHT   /   I2C1" (exclude_from_sim no) (at 80.01 91.44 0) (effects (font (size 2.54 2.54) (color 0 0 194 1)) (justify bottom)) (uuid "4139ac6e-0c56-42df-90d0-288efdb4a0cd"))
-(symbol(lib_id "Connector_Generic:Conn_01x07")(at 124.46 116.84 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "3863079d-ce66-4aee-8ffe-b0b210d4621c")(property "Reference" "J12" (at 128.46 114.84 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "Slot FR" (at 128.46 117.38 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "ToF_Breakouts:Slot_1x07_P3.00mm" (at 129.54 120.65 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 129.54 123.19 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "" (at 129.54 125.73 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "Slot FR" (at 129.54 128.27 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "84f79d96-2d77-4c80-8935-b77431cac001"))(pin "2"(uuid "1032a992-66ba-441d-bd3e-4e0c2f5ff612"))(pin "3"(uuid "a381e94f-a256-4e62-8411-d21589e51e93"))(pin "4"(uuid "a96abcbc-ac8e-4d21-a1fe-0eb325f6b974"))(pin "5"(uuid "af126773-5056-42cb-9de2-9a7b2bd4d346"))(pin "6"(uuid "90902094-4dbb-4410-9b2a-3a2f511c7b11"))(pin "7"(uuid "07bb2965-b080-4e16-9515-c90963932ded"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "J12")(unit 1)))))
-(hierarchical_label "SUPPLY" (shape input) (at 111.76 109.22 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7983a917-3dce-465f-b193-4828f8ea536e"))
-(wire (pts (xy 111.76 109.22) (xy 119.38 109.22)) (stroke (width 0) (type default)) (uuid "c171afa9-cc74-4c8e-99f1-ea3a08228059"))
-(hierarchical_label "RETURN" (shape input) (at 111.76 111.76 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "bedffd16-ad76-4468-a620-aa31070fb3d2"))
-(wire (pts (xy 111.76 111.76) (xy 119.38 111.76)) (stroke (width 0) (type default)) (uuid "21512da2-6e8f-4359-afc4-8f26a90bad75"))
-(hierarchical_label "SDA_I2CBUS1" (shape bidirectional) (at 111.76 114.3 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6b2eda80-8e25-42bd-b6dd-b029c63b327d"))
-(wire (pts (xy 111.76 114.3) (xy 119.38 114.3)) (stroke (width 0) (type default)) (uuid "eccea3ba-bd72-4f58-8de9-63266c4c2628"))
-(hierarchical_label "SCL_I2CBUS1" (shape bidirectional) (at 111.76 116.84 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "95620567-19eb-4124-b9b8-e7e96f7ce08a"))
-(wire (pts (xy 111.76 116.84) (xy 119.38 116.84)) (stroke (width 0) (type default)) (uuid "37efbda3-81a1-4267-88bb-c5899f441270"))
-(hierarchical_label "RETURN" (shape input) (at 111.76 119.38 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d9e9e786-3a4b-44ca-9b3f-32b777207864"))
-(wire (pts (xy 111.76 119.38) (xy 119.38 119.38)) (stroke (width 0) (type default)) (uuid "2045abe4-85d3-4251-af51-1b655041769e"))
-(hierarchical_label "FR_Receiver" (shape input) (at 111.76 124.46 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "b732b242-2a3b-44eb-bf00-51fd7e54c9d2"))
-(wire (pts (xy 111.76 124.46) (xy 119.38 124.46)) (stroke (width 0) (type default)) (uuid "056565c0-bbe4-42a0-8edf-abea92b01a79"))
-(hierarchical_label "FR_Emiiter" (shape input) (at 36.83 127 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4b5627a1-4549-480f-98e9-ee0b6e8ee99f"))
-(symbol(lib_id "Device:R")(at 46.99 127 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "a2da3e2c-ae2f-4d59-82c4-4b1fb6d24eb0")(property "Reference" "R7" (at 49.53 120.65 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "100R" (at 49.53 123.19 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" (at 41.91 124.99 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 41.91 127.53 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "https://www.lcsc.com/product-detail/C105588.html" (at 41.91 130.07 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "100R" (at 41.91 132.61 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "d8b6a531-3f89-407d-b5c8-13be565c30c8"))(pin "2"(uuid "80b1de77-77ab-43a3-b383-1197207a3c50"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "R7")(unit 1)))))
-(wire (pts (xy 36.83 127) (xy 43.18 127)) (stroke (width 0) (type default)) (uuid "b1223677-f925-48b9-aef3-8c0b0914a555"))
-(wire (pts (xy 50.8 127) (xy 58.42 127)) (stroke (width 0) (type default)) (uuid "92f05ea2-d0ab-4450-a5a4-7056961b2130"))
-(wire (pts (xy 58.42 127) (xy 66.04 127)) (stroke (width 0) (type default)) (uuid "c883daa2-a992-40b3-b342-1da9ad4dae2f"))
-(junction (at 58.42 127) (diameter 0) (color 0 0 0 0) (uuid "cb514191-6c5f-4659-a40a-4ac859dd2948"))
-(label "FR_G" (at 58.42 127 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9a965bb0-d80b-4fa5-a697-c9b3c63126bd"))
-(symbol(lib_id "Transistor_FET:BSS138")(at 71.12 127 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "43b93d04-1d89-4499-a1a3-fdf4cf7d069c")(property "Reference" "Q3" (at 77.47 127 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "AO3400A" (at 77.47 129.54 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 77.47 130.81 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 77.47 133.35 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "https://www.lcsc.com/product-detail/C5224194.html" (at 77.47 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "AO3400A" (at 77.47 138.43 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "dd49d828-7cdc-4e62-b330-a924368db3ce"))(pin "2"(uuid "4e1fa6a4-80c3-42a1-af67-cf3a00947702"))(pin "3"(uuid "dd054a12-5608-49d9-94ae-42554b6da335"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "Q3")(unit 1)))))
-(symbol(lib_id "Device:R")(at 58.42 135.89 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "573c3673-29ec-4570-8e49-a41f7570ee1a")(property "Reference" "R8" (at 60.96 134.62 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10K" (at 60.96 137.16 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" (at 60.96 139.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 60.96 142.24 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "https://www.lcsc.com/product-detail/C98220.html" (at 60.96 144.78 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "10K" (at 60.96 147.32 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "938aa97e-140a-4241-9dc0-53137a3e42fc"))(pin "2"(uuid "d708c88e-4ae7-4262-95b6-f84642890357"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "R8")(unit 1)))))
-(wire (pts (xy 58.42 127) (xy 58.42 132.08)) (stroke (width 0) (type default)) (uuid "38283349-8bdc-426a-adf7-17d18b57c3eb"))
-(wire (pts (xy 58.42 139.7) (xy 73.66 139.7)) (stroke (width 0) (type default)) (uuid "77f4e007-69d2-4492-9d2b-530b78f2a455"))
-(wire (pts (xy 73.66 139.7) (xy 73.66 132.08)) (stroke (width 0) (type default)) (uuid "bdd02ce7-2a23-4d4e-9b5d-1072c5534cb8"))
-(label "RETURN" (at 73.66 139.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d2980676-371b-4ea9-9468-fe019cafc3de"))
-(wire (pts (xy 73.66 121.92) (xy 119.38 121.92)) (stroke (width 0) (type default)) (uuid "5c510faa-69f2-46a8-ad02-635d7516cc43"))
-(label "FR_K" (at 76.2 121.92 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ed0212a4-2822-4678-b994-98d2c8c2eeda"))
-(text "IR gate drive" (exclude_from_sim no) (at 22.86 104.14 0) (effects (font (size 1.778 1.778) (color 0 0 194 1)) (justify left top)) (uuid "e7781284-62a5-4791-a6ed-0945a04481c5"))
-(polyline (pts (xy 152.4 93.98) (xy 281.94 93.98)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "869203fe-4330-409a-a18f-1a6e50f6e506"))
-(polyline (pts (xy 281.94 93.98) (xy 281.94 152.4)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "a66ba538-9c5e-4da8-8388-5150bbf1dce2"))
-(polyline (pts (xy 281.94 152.4) (xy 152.4 152.4)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "f4e4c56c-4ab8-4d48-bee4-c5f2ab1a8cb0"))
-(polyline (pts (xy 152.4 152.4) (xy 152.4 93.98)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "c290b266-7391-45a2-8c5f-9358167dfdc4"))
-(text "RIGHT   /   I2C1" (exclude_from_sim no) (at 217.17 91.44 0) (effects (font (size 2.54 2.54) (color 0 0 194 1)) (justify bottom)) (uuid "36d8b51d-9c9c-49fd-941d-06d3b6a0541d"))
-(symbol(lib_id "Connector_Generic:Conn_01x07")(at 261.62 116.84 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "ad1b0c2c-df80-4a94-9ae8-e9653a266ee9")(property "Reference" "J13" (at 265.62 114.84 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "Slot R" (at 265.62 117.38 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "ToF_Breakouts:Slot_1x07_P3.00mm" (at 266.7 120.65 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 266.7 123.19 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "" (at 266.7 125.73 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "Slot R" (at 266.7 128.27 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "0567a885-5e09-4374-a04e-1c4188233d38"))(pin "2"(uuid "70df4c1b-1a11-4506-bdd2-fa320c7712de"))(pin "3"(uuid "9a06f0ad-ec27-405a-aa1c-edb6bdc741be"))(pin "4"(uuid "2a77da04-9c53-4b87-9a90-0dc0e9892b99"))(pin "5"(uuid "e69aa8d4-9baa-4583-827f-efd1d939b4b4"))(pin "6"(uuid "e4be2e79-52a5-47d2-837b-37d3dea55d91"))(pin "7"(uuid "7dbef258-fbf1-4eea-b5a7-d75784caa4b6"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "J13")(unit 1)))))
-(hierarchical_label "SUPPLY" (shape input) (at 248.92 109.22 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f7491844-b2f6-439d-b665-6cc129dd0e6a"))
-(wire (pts (xy 248.92 109.22) (xy 256.54 109.22)) (stroke (width 0) (type default)) (uuid "456bb778-8c6f-4474-af63-f6a47e4ff49d"))
-(hierarchical_label "RETURN" (shape input) (at 248.92 111.76 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5269d41f-d57d-44ed-878b-4daf10c9258d"))
-(wire (pts (xy 248.92 111.76) (xy 256.54 111.76)) (stroke (width 0) (type default)) (uuid "7a3b5038-a0c4-4ec3-903c-754e6ab311e3"))
-(hierarchical_label "SDA_I2CBUS1" (shape bidirectional) (at 248.92 114.3 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "12db3494-10c2-4105-a781-449ab41a4347"))
-(wire (pts (xy 248.92 114.3) (xy 256.54 114.3)) (stroke (width 0) (type default)) (uuid "d76b4e19-f2d6-43e4-b49e-3a5ed5688986"))
-(hierarchical_label "SCL_I2CBUS1" (shape bidirectional) (at 248.92 116.84 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e3f987fa-200a-4fac-b7fa-d433939f398c"))
-(wire (pts (xy 248.92 116.84) (xy 256.54 116.84)) (stroke (width 0) (type default)) (uuid "889bb51d-0334-4692-9a8d-fdda432e348f"))
-(hierarchical_label "SIDE_HOLD" (shape bidirectional) (at 248.92 119.38 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "dea43a9a-cc8a-4396-b6fa-7c4127ce25b1"))
-(wire (pts (xy 248.92 119.38) (xy 256.54 119.38)) (stroke (width 0) (type default)) (uuid "92041401-6d28-4bac-808a-ee73e0c588b7"))
-(hierarchical_label "R_Receiver" (shape input) (at 248.92 124.46 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "80e18ec9-af0d-4bfb-a59a-2179f3c9c1c1"))
-(wire (pts (xy 248.92 124.46) (xy 256.54 124.46)) (stroke (width 0) (type default)) (uuid "d7e0f36e-f449-477c-95f4-015e52553662"))
-(hierarchical_label "R_Emiiter" (shape input) (at 173.99 127 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "044cd3a4-7eb6-4423-97ae-98681fc67f51"))
-(symbol(lib_id "Device:R")(at 184.15 127 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "808a4aa8-7741-436c-9873-29edc046693b")(property "Reference" "R10" (at 186.69 120.65 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "100R" (at 186.69 123.19 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" (at 179.07 124.99 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 179.07 127.53 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "https://www.lcsc.com/product-detail/C105588.html" (at 179.07 130.07 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "100R" (at 179.07 132.61 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "233e4c85-5c04-4388-a727-88553b4937ba"))(pin "2"(uuid "5bed2f8b-3460-4c76-80be-a5ed6f496f8b"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "R10")(unit 1)))))
-(wire (pts (xy 173.99 127) (xy 180.34 127)) (stroke (width 0) (type default)) (uuid "912c2261-90c1-4be7-b146-4477ba9bb578"))
-(wire (pts (xy 187.96 127) (xy 195.58 127)) (stroke (width 0) (type default)) (uuid "9704c4a5-2486-4aab-b3eb-6eb647b41476"))
-(wire (pts (xy 195.58 127) (xy 203.2 127)) (stroke (width 0) (type default)) (uuid "6f388713-2c38-4fbd-8c56-738984f3a62d"))
-(junction (at 195.58 127) (diameter 0) (color 0 0 0 0) (uuid "3a6c0ddf-3245-4bf3-95a6-a777b938039b"))
-(label "R_G" (at 195.58 127 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ab0b0d87-c0c2-4187-9e7d-b2b32420dda4"))
-(symbol(lib_id "Transistor_FET:BSS138")(at 208.28 127 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "5e22013a-0acc-4583-aa60-6dd94255a0df")(property "Reference" "Q4" (at 214.63 127 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "AO3400A" (at 214.63 129.54 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 214.63 130.81 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 214.63 133.35 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "https://www.lcsc.com/product-detail/C5224194.html" (at 214.63 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "AO3400A" (at 214.63 138.43 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "196ec8a0-253b-4d48-9f12-d5033dfb8a20"))(pin "2"(uuid "d0614138-44f4-4652-957d-894deecd9183"))(pin "3"(uuid "e0456af4-8f82-4a98-b492-d2b0f0a9a101"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "Q4")(unit 1)))))
-(symbol(lib_id "Device:R")(at 195.58 135.89 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "5abf0098-0c09-40ee-a845-45c004394d64")(property "Reference" "R11" (at 198.12 134.62 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10K" (at 198.12 137.16 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" (at 198.12 139.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Datasheet" "" (at 198.12 142.24 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Supplier" "https://www.lcsc.com/product-detail/C98220.html" (at 198.12 144.78 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "MPN" "10K" (at 198.12 147.32 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(pin "1"(uuid "bcfdcc06-52d1-4097-ba9f-0af333d02d2d"))(pin "2"(uuid "1791d321-759c-4059-95d6-b6d70ed6267c"))(instances(project "Micromouse"(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"(reference "R11")(unit 1)))))
-(wire (pts (xy 195.58 127) (xy 195.58 132.08)) (stroke (width 0) (type default)) (uuid "b4d35182-a08b-4634-b875-9f4a68bb4a97"))
-(wire (pts (xy 195.58 139.7) (xy 210.82 139.7)) (stroke (width 0) (type default)) (uuid "a8c429d6-6d6f-4e49-8578-541cf3c4b115"))
-(wire (pts (xy 210.82 139.7) (xy 210.82 132.08)) (stroke (width 0) (type default)) (uuid "e81859af-5ee9-4353-894d-1ef269da47e9"))
-(label "RETURN" (at 210.82 139.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2af3613f-9d49-4f1c-a83f-afeaf42a8cf5"))
-(wire (pts (xy 210.82 121.92) (xy 256.54 121.92)) (stroke (width 0) (type default)) (uuid "90a4ea80-bb52-4fb6-8c03-c80b1a287e55"))
-(label "R_K" (at 213.36 121.92 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5ae63e67-cdbf-4551-83e0-53aaef8578ad"))
-(text "IR gate drive" (exclude_from_sim no) (at 160.02 104.14 0) (effects (font (size 1.778 1.778) (color 0 0 194 1)) (justify left top)) (uuid "11aaa6e5-b4ae-4006-a73d-f7330f7c1ee8"))
-(text "J11 and J12 share one front board. J10 and J13 are separate side boards." (exclude_from_sim no) (at 16 169 0) (effects (font (size 1.778 1.778) (color 0 0 194 1)) (justify left top)) (uuid "311ef8f5-bb3a-4507-808a-b4a06b80f3cb"))(text "PB2 high holds both side sensors off during address assignment." (exclude_from_sim no) (at 16 176 0) (effects (font (size 1.778 1.778) (color 0 0 194 1)) (justify left top)) (uuid "01ec2b6e-77d6-433d-9426-a30775e716f7"))(text "Solder inward. Match pad 1 on each 3 mm pitch tab." (exclude_from_sim no) (at 16 183 0) (effects (font (size 1.778 1.778) (color 0 0 194 1)) (justify left top)) (uuid "0404400b-578f-491a-a3de-dce70033241a"))
+		)
+	)
+	(text "PB2 high holds both side sensors off during address assignment."
+		(exclude_from_sim no)
+		(at 16 176 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "01ec2b6e-77d6-433d-9426-a30775e716f7")
+	)
+	(text "Solder outward. Match pad 1 on each 2.54 mm tab."
+		(exclude_from_sim no)
+		(at 16 183 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "0404400b-578f-491a-a3de-dce70033241a")
+	)
+	(text "IR gate drive"
+		(exclude_from_sim no)
+		(at 160.02 104.14 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "11aaa6e5-b4ae-4006-a73d-f7330f7c1ee8")
+	)
+	(text "IR gate drive"
+		(exclude_from_sim no)
+		(at 160.02 33.02 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "14aefc97-50bb-4245-923b-d815fdb544ff")
+	)
+	(text "Type B on J10 and J11. Type A on J12 and J13. Side IR pairs face rearward."
+		(exclude_from_sim no)
+		(at 16 169 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "311ef8f5-bb3a-4507-808a-b4a06b80f3cb")
+	)
+	(text "LEFT   /   I2C2"
+		(exclude_from_sim no)
+		(at 80.01 20.32 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(color 0 0 194 1)
+			)
+			(justify bottom)
+		)
+		(uuid "34b3476d-cd8e-429e-a438-84dcb407a51f")
+	)
+	(text "RIGHT   /   I2C1"
+		(exclude_from_sim no)
+		(at 217.17 91.44 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(color 0 0 194 1)
+			)
+			(justify bottom)
+		)
+		(uuid "36d8b51d-9c9c-49fd-941d-06d3b6a0541d")
+	)
+	(text "FRONT RIGHT   /   I2C1"
+		(exclude_from_sim no)
+		(at 80.01 91.44 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(color 0 0 194 1)
+			)
+			(justify bottom)
+		)
+		(uuid "4139ac6e-0c56-42df-90d0-288efdb4a0cd")
+	)
+	(text "FRONT LEFT   /   I2C2"
+		(exclude_from_sim no)
+		(at 217.17 20.32 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(color 0 0 194 1)
+			)
+			(justify bottom)
+		)
+		(uuid "56f1312a-2977-41dc-ad67-dc29f258bc0e")
+	)
+	(text "IR gate drive"
+		(exclude_from_sim no)
+		(at 22.86 33.02 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "943947a2-5c82-4905-bd0f-88b44c318b93")
+	)
+	(text "IR gate drive"
+		(exclude_from_sim no)
+		(at 22.86 104.14 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "e7781284-62a5-4791-a6ed-0945a04481c5")
+	)
+	(junction
+		(at 195.58 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a368125-5239-4e15-93a3-94f3fa262d46")
+	)
+	(junction
+		(at 195.58 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3a6c0ddf-3245-4bf3-95a6-a777b938039b")
+	)
+	(junction
+		(at 58.42 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3d6c530a-587f-4fab-9234-d0355116a78b")
+	)
+	(junction
+		(at 58.42 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb514191-6c5f-4659-a40a-4ac859dd2948")
+	)
+	(polyline
+		(pts
+			(xy 144.78 22.86) (xy 144.78 81.28)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "00220032-ec09-46ca-80a0-c9ce303d9da9")
+	)
+	(wire
+		(pts
+			(xy 58.42 68.58) (xy 73.66 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0476ebb6-2edd-4ab0-ad46-e4dc8e927cc1")
+	)
+	(wire
+		(pts
+			(xy 111.76 124.46) (xy 119.38 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "056565c0-bbe4-42a0-8edf-abea92b01a79")
+	)
+	(wire
+		(pts
+			(xy 195.58 68.58) (xy 210.82 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a16e268-a152-4342-b8fd-c0889619d2fd")
+	)
+	(wire
+		(pts
+			(xy 210.82 68.58) (xy 210.82 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ba26ec8-758e-4371-a8f6-c7baa27b2065")
+	)
+	(wire
+		(pts
+			(xy 111.76 38.1) (xy 119.38 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fd72e51-cc15-45b0-95f1-66abe33669b6")
+	)
+	(polyline
+		(pts
+			(xy 144.78 152.4) (xy 15.24 152.4)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "10a62695-b941-40fe-80c4-b5e9c2c699b4")
+	)
+	(wire
+		(pts
+			(xy 58.42 55.88) (xy 58.42 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18b97cf5-ab3a-42d6-818e-5be0e134b490")
+	)
+	(wire
+		(pts
+			(xy 50.8 55.88) (xy 58.42 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1acbe418-ff9b-42d7-b149-d830c9a1ab0d")
+	)
+	(polyline
+		(pts
+			(xy 144.78 81.28) (xy 15.24 81.28)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "1b23d993-a09b-4bc8-9d8b-a52963cb49bd")
+	)
+	(wire
+		(pts
+			(xy 111.76 48.26) (xy 119.38 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c35c8e2-d205-430d-998e-10ff13d814ae")
+	)
+	(wire
+		(pts
+			(xy 111.76 119.38) (xy 119.38 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2045abe4-85d3-4251-af51-1b655041769e")
+	)
+	(wire
+		(pts
+			(xy 111.76 111.76) (xy 119.38 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21512da2-6e8f-4359-afc4-8f26a90bad75")
+	)
+	(polyline
+		(pts
+			(xy 15.24 152.4) (xy 15.24 93.98)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "251bd3e2-1b2f-454c-958b-54dff2391c0a")
+	)
+	(wire
+		(pts
+			(xy 111.76 116.84) (xy 119.38 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37efbda3-81a1-4267-88bb-c5899f441270")
+	)
+	(wire
+		(pts
+			(xy 58.42 127) (xy 58.42 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38283349-8bdc-426a-adf7-17d18b57c3eb")
+	)
+	(wire
+		(pts
+			(xy 111.76 53.34) (xy 119.38 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b8683ee-9b9d-4faf-965d-aa8a89466795")
+	)
+	(wire
+		(pts
+			(xy 187.96 55.88) (xy 195.58 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "400c7d87-86d3-4dda-af3b-74951503c8c6")
+	)
+	(polyline
+		(pts
+			(xy 15.24 93.98) (xy 144.78 93.98)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "4492e3a5-ac9d-49a1-b60a-dc1ff272af1b")
+	)
+	(wire
+		(pts
+			(xy 248.92 109.22) (xy 256.54 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "456bb778-8c6f-4474-af63-f6a47e4ff49d")
+	)
+	(wire
+		(pts
+			(xy 58.42 55.88) (xy 66.04 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4615ca1f-cc33-4bdd-987b-2c3d5d1f2ddc")
+	)
+	(wire
+		(pts
+			(xy 111.76 43.18) (xy 119.38 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "556962ed-430d-4aec-a514-943a5bbbe184")
+	)
+	(polyline
+		(pts
+			(xy 15.24 22.86) (xy 144.78 22.86)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "57911e01-c61b-44ac-8bae-381415efa231")
+	)
+	(wire
+		(pts
+			(xy 73.66 121.92) (xy 119.38 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c510faa-69f2-46a8-ad02-635d7516cc43")
+	)
+	(wire
+		(pts
+			(xy 73.66 50.8) (xy 119.38 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60c89391-11b2-4737-8a1d-3c153b54ccb3")
+	)
+	(polyline
+		(pts
+			(xy 152.4 81.28) (xy 152.4 22.86)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "64b36b89-ddd1-4d26-9256-34390c9fe114")
+	)
+	(wire
+		(pts
+			(xy 210.82 50.8) (xy 256.54 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "677f7676-7c31-4a01-95db-67718a087d37")
+	)
+	(wire
+		(pts
+			(xy 195.58 127) (xy 203.2 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f388713-2c38-4fbd-8c56-738984f3a62d")
+	)
+	(wire
+		(pts
+			(xy 195.58 55.88) (xy 203.2 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70309bd3-a244-4854-8649-e26d7471d50c")
+	)
+	(wire
+		(pts
+			(xy 58.42 139.7) (xy 73.66 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77f4e007-69d2-4492-9d2b-530b78f2a455")
+	)
+	(wire
+		(pts
+			(xy 248.92 111.76) (xy 256.54 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a3b5038-a0c4-4ec3-903c-754e6ab311e3")
+	)
+	(polyline
+		(pts
+			(xy 152.4 93.98) (xy 281.94 93.98)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "869203fe-4330-409a-a18f-1a6e50f6e506")
+	)
+	(wire
+		(pts
+			(xy 248.92 116.84) (xy 256.54 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "889bb51d-0334-4692-9a8d-fdda432e348f")
+	)
+	(polyline
+		(pts
+			(xy 281.94 81.28) (xy 152.4 81.28)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "8f2f0c6a-b1c5-46c7-a874-f07ecf84bdbb")
+	)
+	(wire
+		(pts
+			(xy 210.82 121.92) (xy 256.54 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90a4ea80-bb52-4fb6-8c03-c80b1a287e55")
+	)
+	(wire
+		(pts
+			(xy 173.99 127) (xy 180.34 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "912c2261-90c1-4be7-b146-4477ba9bb578")
+	)
+	(wire
+		(pts
+			(xy 248.92 119.38) (xy 256.54 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92041401-6d28-4bac-808a-ee73e0c588b7")
+	)
+	(wire
+		(pts
+			(xy 50.8 127) (xy 58.42 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92f05ea2-d0ab-4450-a5a4-7056961b2130")
+	)
+	(wire
+		(pts
+			(xy 187.96 127) (xy 195.58 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9704c4a5-2486-4aab-b3eb-6eb647b41476")
+	)
+	(polyline
+		(pts
+			(xy 281.94 93.98) (xy 281.94 152.4)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "a66ba538-9c5e-4da8-8388-5150bbf1dce2")
+	)
+	(wire
+		(pts
+			(xy 195.58 139.7) (xy 210.82 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8c429d6-6d6f-4e49-8578-541cf3c4b115")
+	)
+	(wire
+		(pts
+			(xy 36.83 127) (xy 43.18 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1223677-f925-48b9-aef3-8c0b0914a555")
+	)
+	(polyline
+		(pts
+			(xy 152.4 22.86) (xy 281.94 22.86)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "b3397425-a5be-46fb-8997-5666ac2e6c85")
+	)
+	(wire
+		(pts
+			(xy 248.92 45.72) (xy 256.54 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b427e2a3-5b70-49d3-b62e-f71491fc03a1")
+	)
+	(wire
+		(pts
+			(xy 195.58 127) (xy 195.58 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4d35182-a08b-4634-b875-9f4a68bb4a97")
+	)
+	(wire
+		(pts
+			(xy 195.58 55.88) (xy 195.58 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5de4e7f-b416-4b28-9df3-0eb7d90406c1")
+	)
+	(wire
+		(pts
+			(xy 248.92 48.26) (xy 256.54 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b69850ef-baa5-4e69-8a25-4758079c4e18")
+	)
+	(polyline
+		(pts
+			(xy 144.78 93.98) (xy 144.78 152.4)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "b8eaf085-dad4-42f1-9210-86a6d96ad28c")
+	)
+	(wire
+		(pts
+			(xy 73.66 139.7) (xy 73.66 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdd02ce7-2a23-4d4e-9b5d-1072c5534cb8")
+	)
+	(wire
+		(pts
+			(xy 248.92 43.18) (xy 256.54 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be6cab18-052d-4044-89b7-1631d50e991c")
+	)
+	(wire
+		(pts
+			(xy 111.76 109.22) (xy 119.38 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c171afa9-cc74-4c8e-99f1-ea3a08228059")
+	)
+	(wire
+		(pts
+			(xy 111.76 40.64) (xy 119.38 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c285d194-9111-46c7-b48b-10b9483a9294")
+	)
+	(polyline
+		(pts
+			(xy 152.4 152.4) (xy 152.4 93.98)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "c290b266-7391-45a2-8c5f-9358167dfdc4")
+	)
+	(wire
+		(pts
+			(xy 36.83 55.88) (xy 43.18 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c35b60fd-8ce3-47aa-af92-42188e5d6fc4")
+	)
+	(wire
+		(pts
+			(xy 58.42 127) (xy 66.04 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c883daa2-a992-40b3-b342-1da9ad4dae2f")
+	)
+	(wire
+		(pts
+			(xy 73.66 68.58) (xy 73.66 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1845cdd-e966-439c-a2ee-254286e6084e")
+	)
+	(wire
+		(pts
+			(xy 173.99 55.88) (xy 180.34 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d34ff041-9c6f-4f1a-ba34-cd2b694f821e")
+	)
+	(wire
+		(pts
+			(xy 248.92 40.64) (xy 256.54 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d50a9f74-df34-4b68-9cd3-8bcd5406a6bf")
+	)
+	(wire
+		(pts
+			(xy 248.92 53.34) (xy 256.54 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6629b71-fcd9-42d1-8998-56008e0e20b4")
+	)
+	(wire
+		(pts
+			(xy 248.92 114.3) (xy 256.54 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d76b4e19-f2d6-43e4-b49e-3a5ed5688986")
+	)
+	(wire
+		(pts
+			(xy 248.92 124.46) (xy 256.54 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7e0f36e-f449-477c-95f4-015e52553662")
+	)
+	(wire
+		(pts
+			(xy 248.92 38.1) (xy 256.54 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd87a356-f23c-483c-a29e-46f870912455")
+	)
+	(wire
+		(pts
+			(xy 210.82 139.7) (xy 210.82 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e81859af-5ee9-4353-894d-1ef269da47e9")
+	)
+	(wire
+		(pts
+			(xy 111.76 45.72) (xy 119.38 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9b15088-ccfd-45a4-98d0-fd1b0f5ef892")
+	)
+	(wire
+		(pts
+			(xy 111.76 114.3) (xy 119.38 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eccea3ba-bd72-4f58-8de9-63266c4c2628")
+	)
+	(polyline
+		(pts
+			(xy 15.24 81.28) (xy 15.24 22.86)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "f1b2fb3e-2238-487a-9541-4136fcaa229a")
+	)
+	(polyline
+		(pts
+			(xy 281.94 152.4) (xy 152.4 152.4)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "f4e4c56c-4ab8-4d48-bee4-c5f2ab1a8cb0")
+	)
+	(polyline
+		(pts
+			(xy 281.94 22.86) (xy 281.94 81.28)
+		)
+		(stroke
+			(width 0.127)
+			(type dash)
+			(color 132 0 0 1)
+		)
+		(uuid "fa385ae5-99b5-4b56-b1eb-97dba363fb45")
+	)
+	(label "FL_K"
+		(at 213.36 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1fe9fb6a-cca9-4882-93a4-1a2b35914d2a")
+	)
+	(label "RETURN"
+		(at 210.82 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2af3613f-9d49-4f1c-a83f-afeaf42a8cf5")
+	)
+	(label "RETURN"
+		(at 210.82 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4dea2b3e-aa83-4b90-acf0-d3e9940e0cd8")
+	)
+	(label "R_K"
+		(at 213.36 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5ae63e67-cdbf-4551-83e0-53aaef8578ad")
+	)
+	(label "FR_G"
+		(at 58.42 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a965bb0-d80b-4fa5-a697-c9b3c63126bd")
+	)
+	(label "FL_G"
+		(at 195.58 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a1d64c0d-fa01-4096-a50e-d91d0581df2d")
+	)
+	(label "R_G"
+		(at 195.58 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ab0b0d87-c0c2-4187-9e7d-b2b32420dda4")
+	)
+	(label "L_G"
+		(at 58.42 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b697e044-b161-4474-8159-ba6d47ab2cbf")
+	)
+	(label "RETURN"
+		(at 73.66 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c51c0dcc-9cb8-4c26-bab7-016d6ae6a0a9")
+	)
+	(label "RETURN"
+		(at 73.66 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d2980676-371b-4ea9-9468-fe019cafc3de")
+	)
+	(label "FR_K"
+		(at 76.2 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed0212a4-2822-4678-b994-98d2c8c2eeda")
+	)
+	(label "L_K"
+		(at 76.2 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fd1f824e-f28f-4b89-b155-c111ef1d6b91")
+	)
+	(hierarchical_label "R_Emiiter"
+		(shape input)
+		(at 173.99 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "044cd3a4-7eb6-4423-97ae-98681fc67f51")
+	)
+	(hierarchical_label "FL_Emiiter"
+		(shape input)
+		(at 173.99 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0671629b-4224-4b16-94dd-30fb0b1a2a9b")
+	)
+	(hierarchical_label "SCL_I2CBUS2"
+		(shape bidirectional)
+		(at 111.76 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0e07d78d-3a00-4ed3-a0a4-36ffe4e6731e")
+	)
+	(hierarchical_label "RETURN"
+		(shape input)
+		(at 111.76 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0ede620b-e93d-4fd0-b99a-63f1b30a3360")
+	)
+	(hierarchical_label "SDA_I2CBUS1"
+		(shape bidirectional)
+		(at 248.92 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "12db3494-10c2-4105-a781-449ab41a4347")
+	)
+	(hierarchical_label "RETURN"
+		(shape input)
+		(at 248.92 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "295cb201-f91a-4c43-bb6b-ce0215b40dcd")
+	)
+	(hierarchical_label "FR_Emiiter"
+		(shape input)
+		(at 36.83 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4b5627a1-4549-480f-98e9-ee0b6e8ee99f")
+	)
+	(hierarchical_label "RETURN"
+		(shape input)
+		(at 248.92 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5269d41f-d57d-44ed-878b-4daf10c9258d")
+	)
+	(hierarchical_label "SDA_I2CBUS2"
+		(shape bidirectional)
+		(at 248.92 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5777042d-d9f6-4e2e-b8b0-0800022f881e")
+	)
+	(hierarchical_label "RETURN"
+		(shape input)
+		(at 248.92 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "631104cd-5b35-4848-93a0-373137f6dbc4")
+	)
+	(hierarchical_label "SDA_I2CBUS1"
+		(shape bidirectional)
+		(at 111.76 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6b2eda80-8e25-42bd-b6dd-b029c63b327d")
+	)
+	(hierarchical_label "L_Receiver"
+		(shape input)
+		(at 111.76 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "76ca8772-8008-4b0e-a5c6-8a2c26f74ee6")
+	)
+	(hierarchical_label "SUPPLY"
+		(shape input)
+		(at 111.76 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7983a917-3dce-465f-b193-4828f8ea536e")
+	)
+	(hierarchical_label "R_Receiver"
+		(shape input)
+		(at 248.92 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "80e18ec9-af0d-4bfb-a59a-2179f3c9c1c1")
+	)
+	(hierarchical_label "SDA_I2CBUS2"
+		(shape bidirectional)
+		(at 111.76 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9219e498-7182-44b6-8c31-19967d544ddb")
+	)
+	(hierarchical_label "SCL_I2CBUS1"
+		(shape bidirectional)
+		(at 111.76 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "95620567-19eb-4124-b9b8-e7e96f7ce08a")
+	)
+	(hierarchical_label "SCL_I2CBUS2"
+		(shape bidirectional)
+		(at 248.92 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "97cfb649-ec0b-4643-b5b4-770c792c1a4c")
+	)
+	(hierarchical_label "FL_Receiver"
+		(shape input)
+		(at 248.92 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a7f486a5-ee54-4c15-9a81-48e0a3fa8a8f")
+	)
+	(hierarchical_label "SIDE_HOLD"
+		(shape bidirectional)
+		(at 111.76 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "add681b1-b16a-41bd-afd4-b99e491aba33")
+	)
+	(hierarchical_label "FR_Receiver"
+		(shape input)
+		(at 111.76 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b732b242-2a3b-44eb-bf00-51fd7e54c9d2")
+	)
+	(hierarchical_label "RETURN"
+		(shape input)
+		(at 111.76 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bedffd16-ad76-4468-a620-aa31070fb3d2")
+	)
+	(hierarchical_label "SUPPLY"
+		(shape input)
+		(at 248.92 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c1952a97-76af-4d5b-8268-7318ff5914b9")
+	)
+	(hierarchical_label "RETURN"
+		(shape input)
+		(at 111.76 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d9e9e786-3a4b-44ca-9b3f-32b777207864")
+	)
+	(hierarchical_label "SIDE_HOLD"
+		(shape bidirectional)
+		(at 248.92 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dea43a9a-cc8a-4396-b6fa-7c4127ce25b1")
+	)
+	(hierarchical_label "SCL_I2CBUS1"
+		(shape bidirectional)
+		(at 248.92 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e3f987fa-200a-4fac-b7fa-d433939f398c")
+	)
+	(hierarchical_label "SUPPLY"
+		(shape input)
+		(at 111.76 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ea9ac254-7ebb-4c57-a9f6-d54c7b73f6f5")
+	)
+	(hierarchical_label "SUPPLY"
+		(shape input)
+		(at 248.92 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f7491844-b2f6-439d-b665-6cc129dd0e6a")
+	)
+	(hierarchical_label "L_Emiiter"
+		(shape input)
+		(at 36.83 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f793f1b7-98fb-4376-a400-e248f665ae8c")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 184.15 55.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0bf81321-583a-4678-a58a-d9f4b1a5c6aa")
+		(property "Reference" "R4"
+			(at 186.69 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100R"
+			(at 186.69 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 179.07 53.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 56.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 184.15 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C105588.html"
+			(at 179.07 58.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "100R"
+			(at 179.07 61.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "9c444d13-c2d8-49d0-b2bc-f7a2c31bb90b")
+		)
+		(pin "2"
+			(uuid "8add550a-f1ac-4ea2-b8ac-4cf1d683e43c")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:BSS138")
+		(at 208.28 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1d7bf8e4-57e9-4b7f-ab3f-d20ff288d014")
+		(property "Reference" "Q2"
+			(at 214.63 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 214.63 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 214.63 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C5224194.html"
+			(at 214.63 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "AO3400A"
+			(at 214.63 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "9717d015-e216-4fbb-8428-c3696ff8baeb")
+		)
+		(pin "2"
+			(uuid "7538cd06-1287-4805-8fb0-bd421cae8e8b")
+		)
+		(pin "3"
+			(uuid "15e3026a-0b39-4073-be51-7ad5db3886ee")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 58.42 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "329fd228-ce48-45a1-aad2-3d42718a2937")
+		(property "Reference" "R2"
+			(at 60.96 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 60.96 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 60.96 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C98220.html"
+			(at 60.96 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "10K"
+			(at 60.96 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "4e88cdac-203e-4e8b-8eb9-1b0253792586")
+		)
+		(pin "2"
+			(uuid "39d6a3e5-1ae7-4122-89fc-f422bd144d0b")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x07")
+		(at 124.46 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3863079d-ce66-4aee-8ffe-b0b210d4621c")
+		(property "Reference" "J12"
+			(at 128.46 114.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Slot FR"
+			(at 128.46 117.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ToF_Breakouts:Slot_1x07_P2.54mm_A"
+			(at 129.54 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 124.46 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" ""
+			(at 129.54 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "Slot FR"
+			(at 129.54 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "84f79d96-2d77-4c80-8935-b77431cac001")
+		)
+		(pin "2"
+			(uuid "1032a992-66ba-441d-bd3e-4e0c2f5ff612")
+		)
+		(pin "3"
+			(uuid "a381e94f-a256-4e62-8411-d21589e51e93")
+		)
+		(pin "4"
+			(uuid "a96abcbc-ac8e-4d21-a1fe-0eb325f6b974")
+		)
+		(pin "5"
+			(uuid "af126773-5056-42cb-9de2-9a7b2bd4d346")
+		)
+		(pin "6"
+			(uuid "90902094-4dbb-4410-9b2a-3a2f511c7b11")
+		)
+		(pin "7"
+			(uuid "07bb2965-b080-4e16-9515-c90963932ded")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 46.99 55.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "38e75ce7-295c-47c5-a35f-43a0650d88f4")
+		(property "Reference" "R3"
+			(at 49.53 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100R"
+			(at 49.53 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 41.91 53.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 56.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 46.99 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C105588.html"
+			(at 41.91 58.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "100R"
+			(at 41.91 61.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "9bf960e9-eb65-42e9-a771-a792b27666f0")
+		)
+		(pin "2"
+			(uuid "824c896c-249c-49c7-b072-a99bb7f4ea41")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:BSS138")
+		(at 71.12 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "43b93d04-1d89-4499-a1a3-fdf4cf7d069c")
+		(property "Reference" "Q3"
+			(at 77.47 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 77.47 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 77.47 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 71.12 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C5224194.html"
+			(at 77.47 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "AO3400A"
+			(at 77.47 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "dd49d828-7cdc-4e62-b330-a924368db3ce")
+		)
+		(pin "2"
+			(uuid "4e1fa6a4-80c3-42a1-af67-cf3a00947702")
+		)
+		(pin "3"
+			(uuid "dd054a12-5608-49d9-94ae-42554b6da335")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 58.42 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "573c3673-29ec-4570-8e49-a41f7570ee1a")
+		(property "Reference" "R8"
+			(at 60.96 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 60.96 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 60.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C98220.html"
+			(at 60.96 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "10K"
+			(at 60.96 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "938aa97e-140a-4241-9dc0-53137a3e42fc")
+		)
+		(pin "2"
+			(uuid "d708c88e-4ae7-4262-95b6-f84642890357")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 195.58 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5abf0098-0c09-40ee-a845-45c004394d64")
+		(property "Reference" "R11"
+			(at 198.12 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 198.12 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 198.12 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 195.58 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C98220.html"
+			(at 198.12 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "10K"
+			(at 198.12 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "bcfdcc06-52d1-4097-ba9f-0af333d02d2d")
+		)
+		(pin "2"
+			(uuid "1791d321-759c-4059-95d6-b6d70ed6267c")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:BSS138")
+		(at 208.28 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e22013a-0acc-4583-aa60-6dd94255a0df")
+		(property "Reference" "Q4"
+			(at 214.63 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 214.63 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 214.63 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C5224194.html"
+			(at 214.63 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "AO3400A"
+			(at 214.63 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "196ec8a0-253b-4d48-9f12-d5033dfb8a20")
+		)
+		(pin "2"
+			(uuid "d0614138-44f4-4652-957d-894deecd9183")
+		)
+		(pin "3"
+			(uuid "e0456af4-8f82-4a98-b492-d2b0f0a9a101")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "Q4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 184.15 127 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "808a4aa8-7741-436c-9873-29edc046693b")
+		(property "Reference" "R10"
+			(at 186.69 120.65 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100R"
+			(at 186.69 123.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 179.07 124.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 127.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 184.15 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C105588.html"
+			(at 179.07 130.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "100R"
+			(at 179.07 132.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "233e4c85-5c04-4388-a727-88553b4937ba")
+		)
+		(pin "2"
+			(uuid "5bed2f8b-3460-4c76-80be-a5ed6f496f8b")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 195.58 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "893b28db-7fbf-4d87-a149-21d4ea34978a")
+		(property "Reference" "R5"
+			(at 198.12 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 198.12 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 198.12 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 195.58 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C98220.html"
+			(at 198.12 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "10K"
+			(at 198.12 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "ac3bbba7-9d5f-43ae-9cfe-1b90f1aef78f")
+		)
+		(pin "2"
+			(uuid "4d1d2c7a-4098-43bf-addc-f5cb14c2e849")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x07")
+		(at 124.46 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9374964f-c18a-425c-99f4-0c77f006f44d")
+		(property "Reference" "J10"
+			(at 128.46 43.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Slot L"
+			(at 128.46 46.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ToF_Breakouts:Slot_1x07_P2.54mm_B"
+			(at 129.54 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 124.46 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" ""
+			(at 129.54 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "Slot L"
+			(at 129.54 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "b4240dd4-5601-4563-908f-6371762b6faa")
+		)
+		(pin "2"
+			(uuid "db0d24a6-916c-43e9-b7cf-e40404335b0b")
+		)
+		(pin "3"
+			(uuid "e80f8cf8-7bf2-46b0-9e6f-0343eccb9b17")
+		)
+		(pin "4"
+			(uuid "cb837a2a-60ee-4088-87fa-34f59abcece4")
+		)
+		(pin "5"
+			(uuid "f5c98ee3-b355-40d7-8448-131e6f886b5f")
+		)
+		(pin "6"
+			(uuid "ec6df2c4-bc6c-4173-8197-f5cd1a6b84f8")
+		)
+		(pin "7"
+			(uuid "c2c35463-95bd-4c33-8cae-729d15cadf3d")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:BSS138")
+		(at 71.12 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9390b014-8320-4f10-aa29-a20a42e045dd")
+		(property "Reference" "Q1"
+			(at 77.47 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 77.47 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 77.47 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 71.12 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C5224194.html"
+			(at 77.47 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "AO3400A"
+			(at 77.47 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "8a8eba24-c1c7-4bb4-9455-77d475de6afa")
+		)
+		(pin "2"
+			(uuid "2db8667c-2b86-46bb-8918-89c33bfbc73a")
+		)
+		(pin "3"
+			(uuid "f46d011c-7ff1-4333-b426-f9465dfcf227")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 46.99 127 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a2da3e2c-ae2f-4d59-82c4-4b1fb6d24eb0")
+		(property "Reference" "R7"
+			(at 49.53 120.65 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100R"
+			(at 49.53 123.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 41.91 124.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 127.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 46.99 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "https://www.lcsc.com/product-detail/C105588.html"
+			(at 41.91 130.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "100R"
+			(at 41.91 132.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "d8b6a531-3f89-407d-b5c8-13be565c30c8")
+		)
+		(pin "2"
+			(uuid "80b1de77-77ab-43a3-b383-1197207a3c50")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x07")
+		(at 261.62 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ad1b0c2c-df80-4a94-9ae8-e9653a266ee9")
+		(property "Reference" "J13"
+			(at 265.62 114.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Slot R"
+			(at 265.62 117.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ToF_Breakouts:Slot_1x07_P2.54mm_A"
+			(at 266.7 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 261.62 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" ""
+			(at 266.7 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "Slot R"
+			(at 266.7 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "0567a885-5e09-4374-a04e-1c4188233d38")
+		)
+		(pin "2"
+			(uuid "70df4c1b-1a11-4506-bdd2-fa320c7712de")
+		)
+		(pin "3"
+			(uuid "9a06f0ad-ec27-405a-aa1c-edb6bdc741be")
+		)
+		(pin "4"
+			(uuid "2a77da04-9c53-4b87-9a90-0dc0e9892b99")
+		)
+		(pin "5"
+			(uuid "e69aa8d4-9baa-4583-827f-efd1d939b4b4")
+		)
+		(pin "6"
+			(uuid "e4be2e79-52a5-47d2-837b-37d3dea55d91")
+		)
+		(pin "7"
+			(uuid "7dbef258-fbf1-4eea-b5a7-d75784caa4b6")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x07")
+		(at 261.62 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bd190e65-730f-405f-9d34-f3cef5c6b5be")
+		(property "Reference" "J11"
+			(at 265.62 43.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Slot FL"
+			(at 265.62 46.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ToF_Breakouts:Slot_1x07_P2.54mm_B"
+			(at 266.7 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 261.62 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" ""
+			(at 266.7 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "Slot FL"
+			(at 266.7 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "b227e94b-5255-4e48-b124-f28e830036b9")
+		)
+		(pin "2"
+			(uuid "825e2668-e8e0-4f6c-bec0-5eca4edbab7a")
+		)
+		(pin "3"
+			(uuid "6fade8f6-4915-4ffb-b535-6942b2442816")
+		)
+		(pin "4"
+			(uuid "1cc0260b-b783-4d1a-81f9-d11d89e0beff")
+		)
+		(pin "5"
+			(uuid "db7cab5d-4eea-478e-af6f-e584b3158b2f")
+		)
+		(pin "6"
+			(uuid "da2fd2b2-0ee1-4e5d-9f63-d8b607b8ed7a")
+		)
+		(pin "7"
+			(uuid "ad2b7db9-c995-436f-a3bb-f71623f3a494")
+		)
+		(instances
+			(project "Micromouse"
+				(path "/3b699167-54ac-4dc9-bd65-9a3f5898ee16/54e16722-a1a0-4f96-8225-6d53e7c4ac97"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
 )

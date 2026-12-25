@@ -272,7 +272,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "V1.2"
+      "sch_revision": "V1.3.1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -842,7 +842,7 @@
     ],
     [
       "54e16722-a1a0-4f96-8225-6d53e7c4ac97",
-      "IR Emitter Reciever"
+      "Sensor ports"
     ],
     [
       "5056fa1b-d9e4-43c5-adec-0ed9ff2b3fe6",

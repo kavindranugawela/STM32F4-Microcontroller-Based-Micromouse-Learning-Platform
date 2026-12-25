@@ -74,10 +74,11 @@ def frame(X,Y,cols,rows):
         xx=X+j*24.9
         line((xx,Y),(xx,bottom),p.User_1)
         text("V-CUT",xx,Y-2)
-    for j,(xx,yy) in enumerate([(X+5,Y+2.5),(end-5,Y+2.5),(X+5,bottom-2.5),(end-5,bottom-2.5)]):
+    # Keep tooling clear of the right-angle header bodies.
+    for j,(xx,yy) in enumerate([(X-2.5,Y+2.5),(end+2.5,Y+2.5),(X-2.5,bottom-2.5),(end+2.5,bottom-2.5)]):
         tooling('MountingHole','MountingHole_2mm',f'H{j+1}',xx,yy)
         if j<3:
-            tooling('Fiducial','Fiducial_1mm_Mask2mm',f'FID{j+1}',xx+(6 if j%2==0 else -6),yy)
+            tooling('Fiducial','Fiducial_1mm_Mask2mm',f'FID{j+1}',xx,Y+14 if j<2 else bottom-10)
     for row in range(rows):
         tip=Y+5+row*23.7
         tabs=[X+24.9*j+(11.8 if (row+j)%2==0 else 13.1) for j in range(cols)]

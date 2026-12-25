@@ -17,3 +17,4 @@ C25803,0603WAF1003T5E,100k,Resistor_SMD:R_0603_1608Metric,4,R48 R59 R70 R81,9135
 C82942,ME6211C33M5G-N,ME6211C33M5,Package_TO_SOT_SMD:SOT-23-5,4,U11 U15 U19 U23,175030,yesterday,https://www.lcsc.com/product-image/C82942.html?whichImg=pcb
 C236671,ME6211C18M5G-N,ME6211C18M5,Package_TO_SOT_SMD:SOT-23-5,4,U12 U16 U20 U24,74890,3 months ago,https://www.lcsc.com/product-image/C236671.html
 C14858,CL10C101JB8NNNC,100pF,Capacitor_SMD:C_0603_1608Metric,4,C48 C49 C50 C51,,,https://www.lcsc.com/product-detail/C14858.html
+,,1x07 male right-angle header 2.54 mm,ToF_Headers:Sensor_1x07_P2.54mm_RA,4,J14 J15 J16 J17,Unverified,,

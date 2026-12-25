@@ -7,7 +7,7 @@
 	(title_block
 		(title "MAIN SHEET (STM32F411CEU MCU DEVBOARD BASED)")
 		(date "2026-02-17")
-		(rev "V1.3.1")
+		(rev "V1.3.2")
 		(comment 1 "DRAWN BY : KAVINDRA NUGAWELA")
 	)
 	(lib_symbols
@@ -2906,7 +2906,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "MICROMOUSE PCB V1.3.1"
+	(text "MICROMOUSE PCB V1.3.2"
 		(exclude_from_sim no)
 		(at 231.14 172.466 0)
 		(effects

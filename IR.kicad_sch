@@ -7,7 +7,7 @@
 	(title_block
 		(title "SENSOR PORTS AND EMITTER DRIVERS")
 		(date "2026-02-17")
-		(rev "V1.3.1")
+		(rev "V1.3.2")
 		(comment 1 "DRAWN BY : KAVINDRA NUGAWELA")
 	)
 	(lib_symbols
@@ -782,7 +782,7 @@
 		)
 		(uuid "01ec2b6e-77d6-433d-9426-a30775e716f7")
 	)
-	(text "Solder outward. Match pad 1 on each 2.54 mm tab."
+	(text "Solder 1x7 right-angle headers from below. Align pin 1."
 		(exclude_from_sim no)
 		(at 16 183 0)
 		(effects
@@ -2393,7 +2393,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Slot FR"
+		(property "Value" "Header FR"
 			(at 128.46 117.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2404,7 +2404,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ToF_Breakouts:Slot_1x07_P2.54mm_A"
+		(property "Footprint" "ToF_Headers:Host_1x07_P2.54mm_A"
 			(at 129.54 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -2450,7 +2450,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN" "Slot FR"
+		(property "MPN" "Header FR"
 			(at 129.54 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -3262,7 +3262,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Slot L"
+		(property "Value" "Header L"
 			(at 128.46 46.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3273,7 +3273,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ToF_Breakouts:Slot_1x07_P2.54mm_B"
+		(property "Footprint" "ToF_Headers:Host_1x07_P2.54mm_B"
 			(at 129.54 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -3319,7 +3319,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN" "Slot L"
+		(property "MPN" "Header L"
 			(at 129.54 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3598,7 +3598,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Slot R"
+		(property "Value" "Header R"
 			(at 265.62 117.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3609,7 +3609,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ToF_Breakouts:Slot_1x07_P2.54mm_A"
+		(property "Footprint" "ToF_Headers:Host_1x07_P2.54mm_A"
 			(at 266.7 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -3655,7 +3655,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN" "Slot R"
+		(property "MPN" "Header R"
 			(at 266.7 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -3719,7 +3719,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Slot FL"
+		(property "Value" "Header FL"
 			(at 265.62 46.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3730,7 +3730,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ToF_Breakouts:Slot_1x07_P2.54mm_B"
+		(property "Footprint" "ToF_Headers:Host_1x07_P2.54mm_B"
 			(at 266.7 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -3776,7 +3776,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN" "Slot FL"
+		(property "MPN" "Header FL"
 			(at 266.7 57.15 0)
 			(hide yes)
 			(show_name no)

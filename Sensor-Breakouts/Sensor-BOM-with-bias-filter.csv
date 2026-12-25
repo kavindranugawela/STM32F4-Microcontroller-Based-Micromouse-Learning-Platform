@@ -1,0 +1,19 @@
+﻿LCSC,MPN,Value,Footprint,Qty per robot,References,"Listed stock (indexed, not live)",Listing crawl age when checked,Source
+C7386355,VL53L8CXV0GC/1,VL53L8CX,ToF_Breakouts:VL53L8CX_LGA_6.4x3mm,4,U13 U17 U21 U25,175,last week,https://www.lcsc.com/product-image/C7386355.html?whichImg=0
+C123752,PCA9306DCTR,PCA9306,Package_SO:SSOP-8_2.95x2.8mm_P0.65mm,4,U14 U18 U22 U26,6515,3 months ago,https://www.lcsc.com/product-image/C123752.html
+C20917,AO3400A,AO3400A,Package_TO_SOT_SMD:SOT-23,4,Q14 Q15 Q16 Q17,604680,today,https://www.lcsc.com/product-image/C20917.html
+C111836,TSAL6100,TSAL6100,LED_THT:LED_D5.0mm,4,D1 D2 D3 D4,4005,last week,https://www.lcsc.com/product-image/C111836.html?whichImg=sch
+C369188,PT334-6B,PT334-6B,LED_THT:LED_D5.0mm_Clear,4,Q5 Q6 Q7 Q8,15780,2 months ago,https://www.lcsc.com/product-image/C369188.html
+C19702,CL10A106KP8NNNC,10uF,Capacitor_SMD:C_0603_1608Metric,4,C3 C7 C9 C11,662820,2 days ago,https://www.lcsc.com/product-image/C19702.html
+C19666,CL10A475KO8NNNC,4.7uF,Capacitor_SMD:C_0603_1608Metric,12,C28 C29 C30 C33 C34 C35 C38 C39 C40 C43 C44 C45,1077600,last week,https://www.lcsc.com/product-image/C19666.html?whichImg=sch
+C1591,CL10B104KB8NNNC,100nF,Capacitor_SMD:C_0603_1608Metric,12,C6 C31 C32 C8 C36 C37 C10 C41 C42 C12 C46 C47,745800,3 months ago,https://www.lcsc.com/product-image/C1591.html
+C25819,0603WAF4702T5E,47k,Resistor_SMD:R_0603_1608Metric,20,R38 R39 R40 R41 R42 R49 R50 R51 R52 R53 R60 R61 R62 R63 R64 R71 R72 R73 R74 R75,2255400,3 days ago,https://www.lcsc.com/product-image/C25819.html
+C25804,0603WAF1002T5E,10k,Resistor_SMD:R_0603_1608Metric,8,R45 R46 R56 R57 R67 R68 R78 R79,4429400,yesterday,https://www.lcsc.com/product-image/C25804.html
+C4190,0603WAF2201T5E,2k2,Resistor_SMD:R_0603_1608Metric,8,R43 R44 R54 R55 R65 R66 R76 R77,2432500,2 days ago,https://www.lcsc.com/product-image/C4190.html
+C25811,0603WAF2003T5E,200k,Resistor_SMD:R_0603_1608Metric,4,R47 R58 R69 R80,1623300,3 months ago,https://www.lcsc.com/product-image/C25811.html
+C23197,0603WAF510JT5E,51R,Resistor_SMD:R_0603_1608Metric,4,R1 R6 R9 R12,192300,2 months ago,https://www.lcsc.com/fr/product-detail/Chip-Resistor-Surface-Mount-UniOhm_51R-51R0-1_C23197.html
+C110776,RT0603BRD071KL,1k,Resistor_SMD:R_0603_1608Metric,4,R13 R14 R15 R16,680700,2 months ago,https://www.lcsc.com/fr/product-detail/C110776.html?is_substitute=1&original_product_code=C705897&original_unit_price=0.0211
+C25803,0603WAF1003T5E,100k,Resistor_SMD:R_0603_1608Metric,4,R48 R59 R70 R81,9135400,6 days ago,https://www.lcsc.com/product-image/C25803.html
+C82942,ME6211C33M5G-N,ME6211C33M5,Package_TO_SOT_SMD:SOT-23-5,4,U11 U15 U19 U23,175030,yesterday,https://www.lcsc.com/product-image/C82942.html?whichImg=pcb
+C236671,ME6211C18M5G-N,ME6211C18M5,Package_TO_SOT_SMD:SOT-23-5,4,U12 U16 U20 U24,74890,3 months ago,https://www.lcsc.com/product-image/C236671.html
+C14858,CL10C101JB8NNNC,100pF,Capacitor_SMD:C_0603_1608Metric,4,C48 C49 C50 C51,,,https://www.lcsc.com/product-detail/C14858.html

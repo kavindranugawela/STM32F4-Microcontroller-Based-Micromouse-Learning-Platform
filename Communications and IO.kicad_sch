@@ -7,7 +7,7 @@
 	(title_block
 		(title "COMMUNICATIONS AND I/O")
 		(date "2026-02-17")
-		(rev "V1.2")
+		(rev "V1.3")
 		(comment 1 "DRAWN BY : KAVINDRA NUGAWELA")
 	)
 	(lib_symbols
@@ -3904,7 +3904,7 @@
 		)
 		(uuid "5151eb73-5196-4187-96f7-3ede8de7fc2b")
 	)
-	(text "MICROMOUSE PCB V1.2"
+	(text "MICROMOUSE PCB V1.3"
 		(exclude_from_sim no)
 		(at 230.124 172.72 0)
 		(effects

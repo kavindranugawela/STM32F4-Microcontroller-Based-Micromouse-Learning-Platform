@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "POWER")
-		(rev "V1.3.1")
+		(rev "V1.3.3")
 		(comment 1 "DRAWN BY : KAVINDRA NUGAWELA")
 	)
 	(lib_symbols
@@ -3557,16 +3557,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 187.96) (xy 152.4 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "138608ca-03d5-4a90-b348-5be7e36b1e8a")
-	)
-	(wire
-		(pts
 			(xy 228.6 24.13) (xy 228.6 30.48)
 		)
 		(stroke
@@ -3664,16 +3654,6 @@
 			(type default)
 		)
 		(uuid "26952edc-d493-422b-8526-2127996947a7")
-	)
-	(wire
-		(pts
-			(xy 97.79 185.42) (xy 97.79 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26bd9e8f-bd18-4732-8926-2d7959ddd5bd")
 	)
 	(wire
 		(pts
@@ -3931,7 +3911,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 180.34) (xy 127 180.34)
+			(xy 142.24 172.72) (xy 142.24 165.1)
 		)
 		(stroke
 			(width 0)
@@ -4039,16 +4019,6 @@
 			(type default)
 		)
 		(uuid "5c15e725-ea4a-4ac5-8168-21b9473a8a9b")
-	)
-	(wire
-		(pts
-			(xy 142.24 170.18) (xy 142.24 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5deca3d4-4bfd-4b90-8c72-edbdc67a1991")
 	)
 	(wire
 		(pts
@@ -4183,7 +4153,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 177.8) (xy 72.39 177.8)
+			(xy 50.8 180.34) (xy 90.17 180.34)
 		)
 		(stroke
 			(width 0)
@@ -4408,7 +4378,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 180.34) (xy 82.55 180.34)
+			(xy 95.25 172.72) (xy 95.25 165.1)
 		)
 		(stroke
 			(width 0)
@@ -4734,7 +4704,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 175.26) (xy 97.79 170.18)
+			(xy 100.33 180.34) (xy 137.16 180.34)
 		)
 		(stroke
 			(width 0)
@@ -4751,16 +4721,6 @@
 			(type default)
 		)
 		(uuid "cb3364d1-26d5-4845-bf1a-85b36ea6aae5")
-	)
-	(wire
-		(pts
-			(xy 97.79 170.18) (xy 142.24 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbb28971-f3f2-4e67-8bd4-805ab177f7e2")
 	)
 	(wire
 		(pts
@@ -4864,7 +4824,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 185.42) (xy 142.24 187.96)
+			(xy 147.32 180.34) (xy 154.94 180.34)
 		)
 		(stroke
 			(width 0)
@@ -4916,7 +4876,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 177.8) (xy 36.83 177.8)
+			(xy 31.75 180.34) (xy 43.18 180.34)
 		)
 		(stroke
 			(width 0)
@@ -5054,16 +5014,6 @@
 		)
 		(uuid "488a1fcd-9b89-467b-95d1-2bf5405e07b2")
 	)
-	(label "NDRAIN"
-		(at 116.84 170.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4e3246d8-c1b4-485a-a420-91850cc8ffb7")
-	)
 	(label "OD"
 		(at 271.78 46.99 180)
 		(effects
@@ -5095,17 +5045,17 @@
 		(uuid "69003f6f-ec5c-4b49-a0be-5092bb0562fc")
 	)
 	(label "OD"
-		(at 82.55 180.34 0)
+		(at 95.25 165.1 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "6db87385-1bda-48c0-9986-4a443a00780e")
 	)
 	(label "B-"
-		(at 25.4 177.8 0)
+		(at 31.75 180.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5145,7 +5095,7 @@
 		(uuid "7e9b3cba-2df3-480c-8271-e89136cffa96")
 	)
 	(label "NSENSE"
-		(at 72.39 177.8 180)
+		(at 78.74 180.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5153,16 +5103,6 @@
 			(justify right bottom)
 		)
 		(uuid "8ef4ef69-448f-4eb2-9140-19793e41d6d6")
-	)
-	(label "NSENSE"
-		(at 97.79 187.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9baa6c2b-be36-4d4f-ac86-b9e76c7d6fc0")
 	)
 	(label "VC"
 		(at 220.98 55.88 180)
@@ -5225,12 +5165,12 @@
 		(uuid "c7a9c98e-45b4-48dd-a892-be81c86e5dd8")
 	)
 	(label "OC"
-		(at 127 180.34 0)
+		(at 142.24 165.1 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "ca34bd34-c4df-43f9-a5f4-744395d04361")
 	)
@@ -5273,6 +5213,16 @@
 			(justify left bottom)
 		)
 		(uuid "e5f390f4-a213-4900-9d13-514bdbcf8c7d")
+	)
+	(label "NDRAIN"
+		(at 114.3 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f102213a-09a9-4213-aae7-516cc0e8ce43")
 	)
 	(hierarchical_label "+5V"
 		(shape output)
@@ -5342,7 +5292,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 152.4 187.96 0)
+		(at 154.94 180.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5667,7 +5617,8 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:IRF8721PBF-1")
-		(at 139.7 180.34 0)
+		(at 142.24 177.8 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5677,7 +5628,7 @@
 		(dnp no)
 		(uuid "214aadf5-229e-4293-9a4c-1ca89c5974fe")
 		(property "Reference" "Q11"
-			(at 146.05 179.07 0)
+			(at 138.684 185.928 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5688,7 +5639,7 @@
 			)
 		)
 		(property "Value" "AO4406A"
-			(at 146.05 181.61 0)
+			(at 138.684 183.388 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5699,7 +5650,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 139.7 180.34 0)
+			(at 142.24 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5710,7 +5661,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.aosmd.com/sites/default/files/res/datasheets/AO4406A.pdf"
-			(at 139.7 180.34 0)
+			(at 142.24 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5721,7 +5672,7 @@
 			)
 		)
 		(property "Description" "S=1,2,3; G=4; D=5,6,7,8."
-			(at 139.7 180.34 0)
+			(at 142.24 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5732,7 +5683,7 @@
 			)
 		)
 		(property "Supplier" "https://www.lcsc.com/product-detail/C3279852.html"
-			(at 139.7 180.34 0)
+			(at 142.24 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5743,7 +5694,7 @@
 			)
 		)
 		(property "LCSC" "C3279852"
-			(at 139.7 180.34 0)
+			(at 142.24 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5754,7 +5705,7 @@
 			)
 		)
 		(property "MPN" "AO4406A"
-			(at 139.7 180.34 0)
+			(at 142.24 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5765,7 +5716,7 @@
 			)
 		)
 		(property "Manufacturer" "AOS"
-			(at 139.7 180.34 0)
+			(at 142.24 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7294,7 +7245,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:IRF8721PBF-1")
-		(at 95.25 180.34 0)
+		(at 95.25 177.8 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7304,29 +7255,29 @@
 		(dnp no)
 		(uuid "4937b838-f5c9-4cf8-99a0-f6693a928f4d")
 		(property "Reference" "Q10"
-			(at 101.6 179.07 0)
+			(at 98.298 187.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "AO4406A"
-			(at 101.6 181.61 0)
+			(at 98.298 185.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 95.25 180.34 0)
+			(at 95.25 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7337,7 +7288,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.aosmd.com/sites/default/files/res/datasheets/AO4406A.pdf"
-			(at 95.25 180.34 0)
+			(at 95.25 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7348,7 +7299,7 @@
 			)
 		)
 		(property "Description" "S=1,2,3; G=4; D=5,6,7,8."
-			(at 95.25 180.34 0)
+			(at 95.25 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7359,7 +7310,7 @@
 			)
 		)
 		(property "Supplier" "https://www.lcsc.com/product-detail/C3279852.html"
-			(at 95.25 180.34 0)
+			(at 95.25 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7370,7 +7321,7 @@
 			)
 		)
 		(property "LCSC" "C3279852"
-			(at 95.25 180.34 0)
+			(at 95.25 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7381,7 +7332,7 @@
 			)
 		)
 		(property "MPN" "AO4406A"
-			(at 95.25 180.34 0)
+			(at 95.25 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7392,7 +7343,7 @@
 			)
 		)
 		(property "Manufacturer" "AOS"
-			(at 95.25 180.34 0)
+			(at 95.25 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9249,7 +9200,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 40.64 177.8 90)
+		(at 46.99 180.34 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9259,7 +9210,7 @@
 		(dnp no)
 		(uuid "a60cc18d-80e0-4877-b92e-bce704fe1f01")
 		(property "Reference" "R33"
-			(at 40.64 170.18 90)
+			(at 46.99 172.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9269,7 +9220,7 @@
 			)
 		)
 		(property "Value" "5mR / 1W"
-			(at 40.64 172.72 90)
+			(at 46.99 175.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9279,7 +9230,7 @@
 			)
 		)
 		(property "Footprint" "BMS:R_Milliohm_HoLR1206_5mR"
-			(at 40.64 177.8 90)
+			(at 46.99 180.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9290,7 +9241,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200610/C601093_EE954A94E2798ED636805435EC733BE6.pdf"
-			(at 40.64 177.8 90)
+			(at 46.99 180.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9301,7 +9252,7 @@
 			)
 		)
 		(property "Description" "Single 5 mΩ shunt. 0.020 W at 2 A. Manufacturer HoLR1206-75ppm datasheet; not the different low-TCR series."
-			(at 40.64 177.8 90)
+			(at 46.99 180.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9312,7 +9263,7 @@
 			)
 		)
 		(property "Supplier" "https://www.lcsc.com/product-detail/C601096.html"
-			(at 40.64 177.8 90)
+			(at 46.99 180.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9323,7 +9274,7 @@
 			)
 		)
 		(property "LCSC" "C601096"
-			(at 40.64 177.8 90)
+			(at 46.99 180.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9334,7 +9285,7 @@
 			)
 		)
 		(property "MPN" "HoLR1206-1W-5mR-1%-75ppm"
-			(at 40.64 177.8 90)
+			(at 46.99 180.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9345,7 +9296,7 @@
 			)
 		)
 		(property "Manufacturer" "Milliohm"
-			(at 40.64 177.8 90)
+			(at 46.99 180.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9356,7 +9307,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 40.64 177.8 90)
+			(at 46.99 180.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9367,7 +9318,7 @@
 			)
 		)
 		(property "Power" "1W"
-			(at 40.64 177.8 90)
+			(at 46.99 180.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9378,7 +9329,7 @@
 			)
 		)
 		(property "TCR" "75ppm/K"
-			(at 40.64 177.8 90)
+			(at 46.99 180.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

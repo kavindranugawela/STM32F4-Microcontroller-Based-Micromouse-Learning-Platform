@@ -7,7 +7,7 @@
 	(title_block
 		(title "MAIN SHEET (STM32F411CEU MCU DEVBOARD BASED)")
 		(date "2026-02-17")
-		(rev "V1.3.1")
+		(rev "V1.3.3")
 		(comment 1 "DRAWN BY : KAVINDRA NUGAWELA")
 	)
 	(lib_symbols
@@ -2947,6 +2947,12 @@
 		(uuid "27874f49-3b34-4bd5-ae11-36b877a165d6")
 	)
 	(junction
+		(at 85.09 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3bffebb3-ed08-4111-8312-899f3e789c2b")
+	)
+	(junction
 		(at 68.58 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2955,10 +2961,6 @@
 	(no_connect
 		(at 50.8 96.52)
 		(uuid "0c501bb0-4876-44ae-89bc-a2125ad2a572")
-	)
-	(no_connect
-		(at 81.28 53.34)
-		(uuid "2434504f-2c08-4546-ba1a-c7bd023172d9")
 	)
 	(no_connect
 		(at 50.8 99.06)
@@ -2979,6 +2981,16 @@
 	(no_connect
 		(at 50.8 55.88)
 		(uuid "c73e1845-2c9f-4018-a1de-7880b47eb2cf")
+	)
+	(wire
+		(pts
+			(xy 85.09 55.88) (xy 101.6 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00d291df-3bbd-4167-a5be-6fb830d75c38")
 	)
 	(wire
 		(pts
@@ -3102,7 +3114,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 55.88) (xy 101.6 55.88)
+			(xy 81.28 55.88) (xy 85.09 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3189,6 +3201,16 @@
 			(type default)
 		)
 		(uuid "2b281d8f-f8b5-4777-ac6f-496dc1e63eda")
+	)
+	(wire
+		(pts
+			(xy 81.28 53.34) (xy 85.09 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c405c48-642f-45b9-8ed9-452b486a224a")
 	)
 	(wire
 		(pts
@@ -3565,6 +3587,16 @@
 			(type default)
 		)
 		(uuid "9df600d7-20cd-4b77-a0b7-43dd64497dc7")
+	)
+	(wire
+		(pts
+			(xy 85.09 53.34) (xy 85.09 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a272a719-954f-4dd3-800d-8e9dad80ec86")
 	)
 	(wire
 		(pts

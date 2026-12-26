@@ -7,6 +7,7 @@ base = Path(__file__).resolve().parent
 target = base / "Fabrication"
 target.mkdir(exist_ok=True)
 name = "Sensor-Panel"
+TAB_HALF_WIDTH = 5.5  # Tab_1x07_P1.50mm_H3.0 sits on an 11.0 mm FR-4 tab.
 source = p.LoadBoard(str(base / "Sensor-Breakouts.kicad_pcb"))
 b = p.BOARD()
 m = p.ToMM
@@ -90,7 +91,7 @@ def frame(X,Y,cols,rows):
         start=X-1.2
         line((start,tip-1),(start,shoulder))
         for j,tab in enumerate(tabs):
-            a,c=tab-10.4,tab+10.4
+            a,c=tab-TAB_HALF_WIDTH,tab+TAB_HALF_WIDTH
             line((start,tip-1),(a,tip-1))
             line((a,tip-1),(a,shoulder-.2))
             arc((a,shoulder-.2),(a+.2,shoulder),(a-.2,shoulder))
@@ -146,7 +147,7 @@ for row,tabs in enumerate(frame(X,Y,3,4)):
                 b.Add(q)
                 q.SetNet(mapped(t.GetNetname()))
         for d in source.GetDrawings():
-            if isinstance(d,p.PCB_TEXT) and d.GetText() in ["J16","J15"] and abs(m(d.GetPosition())[1]-68)<.5 and d.GetText()==["J16","J15"][(row+col)%2]:
+            if isinstance(d,p.PCB_TEXT) and d.GetText()==["J16","J15"][(row+col)%2] and m(d.GetPosition())[1]<80:
                 q=d.Duplicate()
                 q.Move(delta)
                 b.Add(q)

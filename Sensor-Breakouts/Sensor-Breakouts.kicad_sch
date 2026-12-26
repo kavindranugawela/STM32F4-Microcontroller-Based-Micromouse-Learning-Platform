@@ -1,4 +1,4 @@
-(kicad_sch (version 20260306)(generator "eeschema")(uuid "2dd4e928-7ebd-46c7-9cb4-b40a13af2348")(paper "A4")(title_block(title "OPTICAL SENSOR PANEL")(rev "V1.3.1"))(lib_symbols)
+(kicad_sch (version 20260306)(generator "eeschema")(uuid "2dd4e928-7ebd-46c7-9cb4-b40a13af2348")(paper "A4")(title_block(title "OPTICAL SENSOR PANEL")(rev "V1.3.3"))(lib_symbols)
 (polyline (pts (xy 18 35) (xy 278 35)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "02b6afa8-55cb-41f8-aa7d-988415eb0ab5"))
 (polyline (pts (xy 278 35) (xy 278 87)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "470309d6-b6f0-4796-92dd-af0c4cf37c91"))
 (polyline (pts (xy 278 87) (xy 18 87)) (stroke (width 0.127) (type dash) (color 132 0 0 1)) (fill (type none)) (uuid "7347b560-07f1-44b5-866e-804cc1df3fd1"))

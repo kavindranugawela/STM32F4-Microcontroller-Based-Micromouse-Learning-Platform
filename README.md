@@ -1,5 +1,9 @@
 # STM32F4 Micromouse Learning Platform
 
+## Current development version
+
+**V1.3.3** preserves the latest 1.50 mm pitch slot-mounted sensor design, above the separate V1.3.2 right-angle-header experiment. See [development notes](docs/hardware/V1.3.3-notes.md) for the saved changes, included files and verification limits. This is a branch snapshot with no new release or tag. The published releases below remain unchanged.
+
 ## Releases
 
 | Version | Main changes | Status |

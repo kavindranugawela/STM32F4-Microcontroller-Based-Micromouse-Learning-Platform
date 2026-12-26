@@ -1,6 +1,6 @@
-# V1.3.1 sensor breakouts
+# V1.3.3 sensor breakouts
 
-The [host](../Micromouse.kicad_pcb) and sensor tabs use a 2.54 mm pitch. Fit each board from below and solder on the outside. The lower sheet names identify panel copies. Follow the host port table for assembly.
+The [host](../Micromouse.kicad_pcb) and sensor tabs use a 1.50 mm pitch. Fit each board from below and solder on the outside. The lower sheet names identify panel copies. Follow the host port table for assembly.
 
 ## Edit two layouts
 
@@ -23,11 +23,11 @@ Keep the tab anchors, outlines, sheet names and 23.7 mm row spacing fixed. Apply
 
 Each body measures 24.9 Ã— 14.5 mm. Mount type B on J10 and J11 and type A on J12 and J13. Side IR pairs face rearward. Verify fit with unpopulated samples. Keep the emitter above the receiver. The ToF sensor is 6.6 mm farther inboard and rotates 180 degrees between layouts. Check the zone orientation in firmware.
 
-The 20.8 ? 4.2 mm tab carries seven 1.8 ? 3.1 mm rectangular pads on 2.54 mm centers. Each plated 0.9 mm hole is centered in its pad. Copper stops 0.5 mm from the tab tip. The extra 1 mm of tab height projects above the host after insertion. Check mechanical clearance before assembly.
+The narrowed tab is 11 x 4.2 mm. Its seven pads use 1.50 mm pitch, 1 x 3 mm copper and centered 0.5 mm plated holes. The host uses separate 1 x 1.8 mm pads with a nominal 0.5 mm copper gap to the routed slot. Verify mechanical fit, solder access and the current fabrication plots before assembly.
 
 ## Fabrication
 
-Order from the [12-board panel](Fabrication/Sensor-Panel.kicad_pcb). The editable four-board layout is below the V-cut minimum size. The production panel measures 109.6 Ã— 86.1 mm and provides six matched pairs, enough for three robots. Use 1.6 mm FR-4.
+Order from the [12-board panel](Fabrication/Sensor-Panel.kicad_pcb). The editable four-board layout is below the V-cut minimum size. The production panel measures 84.7 x 99.8 mm nominal and provides six matched pairs, enough for three robots. Use 1.6 mm FR-4.
 
 - Double-side V-score full height at 5, 29.9, 54.8 and 79.7 mm from the left. Score full width at 5, 23.7, 28.7, 47.4, 52.4, 71.1, 76.1 and 94.8 mm from the top. The 5 mm intermediate strips are scrap. Separate the bare modules before fitting the optics.
 - Mill the tab recesses through the score into the adjacent strip. Each shoulder includes a 0.4 mm diameter circular relief in Edge.Cuts. Ask CAM to predrill these nonplated reliefs before routing if needed. Confirm this small relief diameter and the scores across the tab tips before ordering. Use the combined [outline and score plot](Fabrication/Sensor-Panel-Edge_Cuts.gm1) with matching copper, mask, silk and drill files.

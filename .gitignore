@@ -2,6 +2,18 @@
 # Format documentation: https://kicad.org/help/file-formats/
 
 # Temporary files
+# Saved AI handoff and task prompts.
+*.[pP][rR][oO][mM][pP][tT].[mM][dD]
+*[pP][rR][oO][mM][pP][tT]*.[mM][dD]
+*[pP][rR][oO][mM][pP][tT]*.[tT][xX][tT]
+
+# Native SolidWorks documents, templates and macros. STEP/STP models stay allowed.
+*.[sS][lL][dD]*
+*.[eE][aA][sS][mM]
+*.[eE][pP][rR][tT]
+*.[eE][dD][rR][wW]
+*.[sS][wW][pPbB]
+
 *.000
 *.bak
 *.bck

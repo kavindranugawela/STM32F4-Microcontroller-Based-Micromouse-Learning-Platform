@@ -1,0 +1,7 @@
+(version 1)
+
+# Sensor slot lands reach 0.25 mm from their routed slot to shorten the solder bridge.
+# JLCPCB minimum is 0.2 mm. Everything else keeps the 0.5 mm board setting.
+(rule "Sensor slot lands"
+  (condition "A.Type == 'Pad' && (A.memberOfFootprint('J10') || A.memberOfFootprint('J11') || A.memberOfFootprint('J12') || A.memberOfFootprint('J13'))")
+  (constraint edge_clearance (min 0.25mm)))

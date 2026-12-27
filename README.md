@@ -1,24 +1,38 @@
 # STM32F4 Micromouse Learning Platform
 
-## Current development version
-
-**V1.3.3** preserves the latest 1.50 mm pitch slot-mounted sensor design, above the separate V1.3.2 right-angle-header experiment. See [development notes](docs/hardware/V1.3.3-notes.md) for the saved changes, included files and verification limits. This is a branch snapshot with no new release or tag. The published releases below remain unchanged.
-
 ## Releases
 
 | Version | Main changes | Status |
 |---|---|---|
-| [V1.2](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.2) | Added BMS and magnetometer, updated motor driver, component placement and routing | Latest release |
+| [V1.3.3](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.3.3) | Compact 1.50 mm slots, narrower sensor tabs and restored housing outlines | Latest release |
+| [V1.3.2](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.3.2) | Permanent 2.54 mm right-angle sensor headers | Previous release |
+| [V1.3.1](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.3.1) | Matched 2.54 mm tabs to four angled slots and rerouted the motherboard | Previous release |
+| [V1.3.0](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.3.0) | Introduced VL53L8CX and IR breakouts with a separate fabrication panel | Previous release |
+| [V1.2](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.2) | Added BMS and magnetometer, updated motor driver, component placement and routing | Previous release |
 | [V1.1](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.1) | Single-sided SMT components, improved placement and routing | Previous release |
 | [V1.0](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.0) | Initial repository and original PCB | First release |
 
 [All releases](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases) · [V1.1 source](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/tree/v1.1) · [V1.0 source](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/tree/v1.0)
 
+## V1.3.3
+
+This STM32F411 micromouse is a learning platform for PCB design, soldering and sensor fusion. Four sensor boards combine VL53L8CX time-of-flight sensing with IR emitters and phototransistors. Each board solders into an angled slot on the motherboard.
+
+The seven contacts now use **1.50 mm pitch**. The shorter slots leave more room for ground copper. The battery compartment and display housing outlines are back on the front silkscreen.
+
+| Top view | Angled view |
+|---|---|
+| ![V1.3.3 sensor slots and housing outlines](Assembly/V1.3.3-top.png) | ![V1.3.3 with four fitted sensor boards](Assembly/V1.3.3-angle.png) |
+
+**Hardware testing is pending.** KiCad reported zero ERC and DRC errors on the motherboard and editable breakouts. The motherboard has 50 warnings. Check the [validation notes](docs/hardware/V1.3.3-notes.md) before fabrication.
+
+[Motherboard](Micromouse.kicad_pro) · [Schematics](docs/hardware/V1.3-schematics.pdf) · [Sensor boards and panel](Sensor-Breakouts/README.md) · [Assembly guide](docs/hardware/V1.3-breakouts.md)
+
 ## V1.2
 
 The **70 × 100 mm** STM32F411 platform is for learning PCB design, electronics, sensors and sensor fusion. Component and footprint choices prioritize approachable SMT soldering, easy assembly and straightforward implementation. It is not intended for competitive micromouse use.
 
-**By Kavindra Nugawela** · Current hardware on `main` · KiCad 10
+**By Kavindra Nugawela** · Archived V1.2 hardware · KiCad 10
 
 ### 3D board views
 
@@ -84,7 +98,7 @@ Custom symbols, footprints and STEP models are archived in `Library`. Install th
 
 - [Complete schematics — PDF](docs/hardware/Micromouse-Schematics.pdf)
 - [STM32CubeIDE Setup Guide v5.0 — PDF](docs/STM32CubeIDE-Setup-Guide-v5.0.pdf) · [Editable Word document](STM32CubeIDE%20Setup%20Guide.docx)
-- [KiCad project](Micromouse.kicad_pro) · [PCB layout](Micromouse.kicad_pcb)
+- [KiCad project](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/blob/v1.2/Micromouse.kicad_pro) · [PCB layout](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/blob/v1.2/Micromouse.kicad_pcb)
 - [Front copper and silkscreen](docs/images/pcb/pcb-front.svg) · [Back copper and silkscreen](docs/images/pcb/pcb-back.svg)
 - [V1.2 design checks and remaining warnings](docs/hardware/V1.2-validation.md)
 

@@ -1,4 +1,4 @@
-# V1.3.3 sensor breakouts
+# STM32F411 Mobile Robot sensor breakouts (V1.3.3)
 
 The [host](../Micromouse.kicad_pcb) and sensor tabs use a 1.50 mm pitch. Fit each board from below and solder on the outside. The lower sheet names identify panel copies. Follow the host port table for assembly.
 

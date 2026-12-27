@@ -1,4 +1,4 @@
-# KiCad 10 library backup
+# STM32F411 Mobile Robot KiCad 10 libraries
 
 The project uses global library nicknames. This directory contains copies for distribution. Keep the installed files outside the checkout.
 

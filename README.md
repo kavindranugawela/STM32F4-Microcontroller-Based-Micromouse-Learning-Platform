@@ -1,36 +1,36 @@
-# STM32F4 Micromouse Learning Platform
+# STM32F411 Mobile Robot
 
-## Built for learning electronics and PCB design
+The **STM32F411 Mobile Robot** is a mini mobile robot for learning embedded systems, electronics and autonomous navigation. The KiCad design combines a Black Pill development board, dual DC motor control, wheel encoder inputs and four optical sensor boards on a 70 × 100 mm motherboard.
 
-This project is an educational platform for learning electronics, embedded systems and the complete PCB workflow, from schematic design and component selection to PCB layout, assembly and testing. These learning goals apply across all versions.
+[Explore the hardware](#v133) | [View the schematics](docs/hardware/V1.3-schematics.pdf) | [Set up STM32CubeIDE](docs/STM32CubeIDE-Setup-Guide-v5.0.pdf)
 
-Component selection aims to keep parts affordable and easy to source, with supplier links provided for purchasing. Components and footprints favor beginner-friendly hand soldering. More challenging SMD packages are also included so learners can develop their soldering skills through practice. The hardware brings together sensors, motor control and power circuits, with battery protection included in the BMS-equipped versions.
+## What you can learn
 
-The STM32F411 provides a way to learn STM32CubeIDE workflows, peripheral configuration, timers and PWM, firmware development and debugging. Learners can combine encoder, IMU, magnetometer, infrared and ToF measurements to explore sensor fusion, wall following, path planning and other navigation algorithms.
+- **PCB design and assembly.** Follow the KiCad workflow from schematic design and component selection through PCB layout, fabrication and hand soldering. The design favors affordable, easy-to-source parts and includes more challenging SMD packages for practice. Supplier links in the schematics help with sourcing.
+- **STM32 programming and motor control.** Use STM32CubeIDE to configure timers, generate PWM for the DRV8411 motor driver and read wheel encoders. The UART port supports serial debugging and telemetry with an optional Bluetooth serial module.
+- **Sensor fusion and navigation.** Combine wheel encoder readings with the LSM6DSV IMU and LIS2MDL magnetometer to estimate heading and motion. Compare infrared and time-of-flight (ToF) measurements for wall following, obstacle detection and path planning.
+- **Mapping.** Explore simultaneous localization and mapping (SLAM) using the 8 × 8 distance measurements from the VL53L8CX sensors. ST lists SLAM among the [VL53L8CX applications](https://www.st.com/resource/en/datasheet/vl53l8cx.pdf). SLAM remains a firmware experiment to develop and test.
+- **Battery management.** Trace how the 2S LiPo protection circuit monitors both cells and how passive balancing works in the released design.
 
-Additional interfaces include a UART port for an external Bluetooth serial module, serial telemetry or debugging, giving learners another way to communicate with and inspect the robot.
-
-The VL53L8CX multizone ToF sensors also provide distance data for experiments in mapping, obstacle detection and simultaneous localization and mapping (SLAM). ST lists SLAM among the sensor's [robotics applications](https://www.st.com/resource/en/datasheet/vl53l8cx.pdf). These are learning and firmware development opportunities. This project has not yet demonstrated or validated SLAM.
-
-**This platform is intended for learning and experimentation. It is not intended for competitive micromouse use.**
+This platform is designed for education and experimentation. It is not intended for competitive robotics.
 
 ## Releases
 
 | Version | Main changes | Status |
 |---|---|---|
-| [V1.3.3](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.3.3) | Compact 1.50 mm slots, narrower sensor tabs and restored housing outlines | Latest release |
-| [V1.3.2](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.3.2) | Permanent 2.54 mm right-angle sensor headers | Previous release |
-| [V1.3.1](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.3.1) | Matched 2.54 mm tabs to four angled slots and rerouted the motherboard | Previous release |
-| [V1.3.0](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.3.0) | Introduced VL53L8CX and IR breakouts with a separate fabrication panel | Previous release |
-| [V1.2](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.2) | Added BMS and magnetometer, updated motor driver, component placement and routing | Previous release |
-| [V1.1](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.1) | Single-sided SMT components, improved placement and routing | Previous release |
-| [V1.0](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases/tag/v1.0) | Initial repository and original PCB | First release |
+| [V1.3.3](https://github.com/kavindranugawela/STM32F411-Mobile-Robot/releases/tag/v1.3.3) | Compact 1.50 mm slots, narrower sensor tabs and restored housing outlines | Latest release |
+| [V1.3.2](https://github.com/kavindranugawela/STM32F411-Mobile-Robot/releases/tag/v1.3.2) | Permanent 2.54 mm right-angle sensor headers | Previous release |
+| [V1.3.1](https://github.com/kavindranugawela/STM32F411-Mobile-Robot/releases/tag/v1.3.1) | Matched 2.54 mm tabs to four angled slots and rerouted the motherboard | Previous release |
+| [V1.3.0](https://github.com/kavindranugawela/STM32F411-Mobile-Robot/releases/tag/v1.3.0) | Introduced VL53L8CX and IR breakouts with a separate fabrication panel | Previous release |
+| [V1.2](https://github.com/kavindranugawela/STM32F411-Mobile-Robot/releases/tag/v1.2) | Added BMS and magnetometer, updated motor driver, component placement and routing | Previous release |
+| [V1.1](https://github.com/kavindranugawela/STM32F411-Mobile-Robot/releases/tag/v1.1) | Single-sided SMT components, improved placement and routing | Previous release |
+| [V1.0](https://github.com/kavindranugawela/STM32F411-Mobile-Robot/releases/tag/v1.0) | Initial repository and original PCB | First release |
 
-[All releases](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/releases) · [V1.1 source](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/tree/v1.1) · [V1.0 source](https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform/tree/v1.0)
+[All releases](https://github.com/kavindranugawela/STM32F411-Mobile-Robot/releases) · [V1.1 source](https://github.com/kavindranugawela/STM32F411-Mobile-Robot/tree/v1.1) · [V1.0 source](https://github.com/kavindranugawela/STM32F411-Mobile-Robot/tree/v1.0)
 
 ## V1.3.3
 
-This STM32F411 micromouse is a learning platform for PCB design, soldering and sensor fusion. Four sensor boards combine VL53L8CX time-of-flight sensing with IR emitters and phototransistors. Each board solders into an angled slot on the motherboard.
+Four sensor boards combine VL53L8CX time-of-flight sensing with IR emitters and phototransistors. Each board solders into an angled slot on the motherboard.
 
 The seven contacts now use **1.50 mm pitch**. The shorter slots leave more room for ground copper. The battery compartment and display housing outlines are back on the front silkscreen.
 

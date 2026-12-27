@@ -1,5 +1,13 @@
 # STM32F4 Micromouse Learning Platform
 
+## Built for learning electronics and PCB design
+
+This project is an educational platform for learning electronics, embedded systems and the complete PCB workflow, from schematic design and component selection to PCB layout, assembly and testing. These learning goals apply across all versions.
+
+Components and footprints favor beginner-friendly hand soldering. More challenging SMD packages are also included so learners can develop their soldering skills through practice. The hardware brings together sensors, motor control and power circuits, with battery protection included in the BMS-equipped versions.
+
+**This platform is intended for learning and experimentation. It is not intended for competitive micromouse use.**
+
 ## Releases
 
 | Version | Main changes | Status |

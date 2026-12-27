@@ -4,7 +4,13 @@
 
 This project is an educational platform for learning electronics, embedded systems and the complete PCB workflow, from schematic design and component selection to PCB layout, assembly and testing. These learning goals apply across all versions.
 
-Components and footprints favor beginner-friendly hand soldering. More challenging SMD packages are also included so learners can develop their soldering skills through practice. The hardware brings together sensors, motor control and power circuits, with battery protection included in the BMS-equipped versions.
+Component selection aims to keep parts affordable and easy to source, with supplier links provided for purchasing. Components and footprints favor beginner-friendly hand soldering. More challenging SMD packages are also included so learners can develop their soldering skills through practice. The hardware brings together sensors, motor control and power circuits, with battery protection included in the BMS-equipped versions.
+
+The STM32F411 provides a way to learn STM32CubeIDE workflows, peripheral configuration, timers and PWM, firmware development and debugging. Learners can combine encoder, IMU, magnetometer, infrared and ToF measurements to explore sensor fusion, wall following, path planning and other navigation algorithms.
+
+Additional interfaces include a UART port for an external Bluetooth serial module, serial telemetry or debugging, giving learners another way to communicate with and inspect the robot.
+
+The VL53L8CX multizone ToF sensors also provide distance data for experiments in mapping, obstacle detection and simultaneous localization and mapping (SLAM). ST lists SLAM among the sensor's [robotics applications](https://www.st.com/resource/en/datasheet/vl53l8cx.pdf). These are learning and firmware development opportunities. This project has not yet demonstrated or validated SLAM.
 
 **This platform is intended for learning and experimentation. It is not intended for competitive micromouse use.**
 
@@ -31,6 +37,10 @@ The seven contacts now use **1.50 mm pitch**. The shorter slots leave more room 
 | Top view | Angled view |
 |---|---|
 | ![V1.3.3 sensor slots and housing outlines](Assembly/V1.3.3-top.png) | ![V1.3.3 with four fitted sensor boards](Assembly/V1.3.3-angle.png) |
+
+| Sensor-facing isometric view | Front sensor view |
+|---|---|
+| ![Isometric view showing the sensor faces](Assembly/V1.3.3-sensor-isometric.png) | ![Front view showing the sensor modules](Assembly/V1.3.3-sensor-front.png) |
 
 **Hardware testing is pending.** KiCad reported zero ERC and DRC errors on the motherboard and editable breakouts. The motherboard has 50 warnings. Check the [validation notes](docs/hardware/V1.3.3-notes.md) before fabrication.
 
